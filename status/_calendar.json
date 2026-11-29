@@ -1933,7 +1933,14 @@
     "graduation": "MANUAL",
     "cover_ms": 1000
    },
-   "st": {}
+   "st": {
+    "state": "uploading",
+    "container_id": "18661491481015498",
+    "updated": "2026-11-29T15:09:55+00:00",
+    "history": [
+     "29.11 22:09:55 видео отдано в Instagram"
+    ]
+   }
   },
   {
    "id": "odin-podhod-otkaz-2411",
