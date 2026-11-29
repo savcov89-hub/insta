@@ -1,8 +1,12 @@
 {
-  "state": "uploading",
+  "state": "published",
   "container_id": "18661627327015498",
-  "updated": "2026-11-29T22:49:06+00:00",
+  "updated": "2026-11-29T22:50:18+00:00",
   "history": [
-    "30.11 05:49:06 видео отдано в Instagram"
-  ]
+    "30.11 05:49:06 видео отдано в Instagram",
+    "30.11 05:50:18 опубликован https://www.instagram.com/reel/DgV8LTVhkaL/"
+  ],
+  "media_id": "17995757841113300",
+  "permalink": "https://www.instagram.com/reel/DgV8LTVhkaL/",
+  "published_at": "2026-11-29T22:50:18+00:00"
 }
