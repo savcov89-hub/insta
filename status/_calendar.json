@@ -858,12 +858,16 @@
     "media_branch": "media/heels-cop-v2-2911"
    },
    "st": {
-    "state": "uploading",
+    "state": "published",
     "container_id": "18661387558015498",
-    "updated": "2026-11-29T06:20:28+00:00",
+    "updated": "2026-11-29T07:00:05+00:00",
     "history": [
-     "29.11 13:20:28 видео отдано в Instagram"
-    ]
+     "29.11 13:20:28 видео отдано в Instagram",
+     "29.11 14:00:05 опубликован https://www.instagram.com/reel/DgULCDbSrD8/"
+    ],
+    "media_id": "18112076300213691",
+    "permalink": "https://www.instagram.com/reel/DgULCDbSrD8/",
+    "published_at": "2026-11-29T07:00:05+00:00"
    }
   },
   {
