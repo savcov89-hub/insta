@@ -2595,6 +2595,18 @@
    }
   },
   {
+   "id": "shagi-10000-gemini-v2-0312",
+   "q": {
+    "publish_at": "2026-12-03T14:18:40.788Z",
+    "video_url": "https://drive.usercontent.google.com/download?id=1kZfoGBOwI2zbeagrU3zmu4xFdFArEdwF&export=download&confirm=t",
+    "caption": "Нужно ли обязательно ходить 10 000 шагов в день? Откуда взялась эта цифра и что показал большой обзор исследований ходьбы.\n\nDing и соавт., The Lancet Public Health, 2025. DOI: 10.1016/S2468-2667(25)00164-1.\n\n#ходьба #шаги #фитнес",
+    "trial": true,
+    "graduation": "MANUAL",
+    "cover_ms": 1700
+   },
+   "st": {}
+  },
+  {
    "id": "shagi-6800-2311",
    "q": {
     "publish_at": "2026-11-23T22:04:10+07:00",
@@ -3132,6 +3144,18 @@
     "permalink": "https://www.instagram.com/reel/DfwH9Rik_aa/",
     "published_at": "2026-11-15T07:00:06+00:00"
    }
+  },
+  {
+   "id": "triceps-overhead-gemini-v3-0312",
+   "q": {
+    "publish_at": "2026-12-03T14:18:40.788Z",
+    "video_url": "https://drive.usercontent.google.com/download?id=1P_8FseQIHsbXdspDT56rTAZR1DcPQL4T&export=download&confirm=t",
+    "caption": "Разгибания на трицепс: вниз или из-за головы? Смотри, как положение плеча меняет длину длинной головки трицепса и что получилось, когда два варианта сравнили в тренировках.\n\n#трицепс #силовыетренировки #биомеханика",
+    "trial": true,
+    "graduation": "MANUAL",
+    "cover_ms": 650
+   },
+   "st": {}
   },
   {
    "id": "tyazheloatleticheskiy-poyas-3011",
