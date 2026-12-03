@@ -2604,7 +2604,14 @@
     "graduation": "MANUAL",
     "cover_ms": 1700
    },
-   "st": {}
+   "st": {
+    "state": "uploading",
+    "container_id": "18662699683015498",
+    "updated": "2026-12-03T14:20:32+00:00",
+    "history": [
+     "03.12 21:20:32 видео отдано в Instagram"
+    ]
+   }
   },
   {
    "id": "shagi-6800-2311",
