@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "updated": "2026-12-01T18:58:34+00:00",
+ "updated": "2026-12-03T00:10:29+00:00",
  "username": "fitness_savtsov",
- "waiting": 299,
+ "waiting": 306,
  "empty_reels": 0,
  "seen": {
-  "18085714175706744": 5,
+  "18085714175706744": 6,
   "18100001522643847": 2,
   "18339556618272938": 18,
   "18104971559041163": 3,
@@ -25,7 +25,7 @@
   "17998294266044444": 6,
   "18119738714102770": 16,
   "17915943825520164": 143,
-  "18400429009161282": 114,
+  "18400429009161282": 115,
   "18092217167692834": 5,
   "17993113905113970": 5,
   "18096204581667872": 9,
@@ -88,14 +88,193 @@
   "18058925891805829": 2,
   "18099731225441133": 1,
   "18111012959349698": 2,
-  "18124030310083477": 31,
+  "18124030310083477": 32,
   "18121483565050181": 1,
   "17995757841113300": 4,
   "17979607062154796": 1,
-  "18156056971540498": 2,
-  "18121168394045108": 1
+  "18156056971540498": 6,
+  "18121168394045108": 1,
+  "18457753975127898": 2,
+  "17956302450341692": 1
  },
  "comments": {
+  "18116182319137961": {
+   "id": "18116182319137961",
+   "username": "sanya_leoniduch",
+   "text": "Не совсем согласен. Со 107 до 82 только на дифиците калорий и регулярном беге каждый вечер за 3 месяца",
+   "timestamp": "2026-12-02T15:19:27+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18116182319137961",
+   "last_from": "sanya_leoniduch",
+   "media_id": "18457753975127898",
+   "permalink": "https://www.instagram.com/reel/DgaV2zzvQIz/",
+   "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
+   "queue_id": "10kg-fat-reel-v3",
+   "reel_time": "2026-12-01T15:51:22+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "18150579952578025": {
+   "id": "18150579952578025",
+   "username": "jenya__2107",
+   "text": "Гликоген из мышц и печени уйти не может это противоречит механизму выживания ,он может снизится но не уйти в ноль",
+   "timestamp": "2026-12-02T14:46:35+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18150579952578025",
+   "last_from": "jenya__2107",
+   "media_id": "18457753975127898",
+   "permalink": "https://www.instagram.com/reel/DgaV2zzvQIz/",
+   "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
+   "queue_id": "10kg-fat-reel-v3",
+   "reel_time": "2026-12-01T15:51:22+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "17919243786538785": {
+   "id": "17919243786538785",
+   "username": "genzekminaev",
+   "text": "Можно",
+   "timestamp": "2026-12-02T11:05:28+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [
+    {
+     "id": "18120966070808086",
+     "username": "fitness_savtsov",
+     "text": "Жира, нет. Мышц, легко🙂",
+     "timestamp": "2026-12-02T14:27:55+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18120966070808086",
+   "last_from": "fitness_savtsov",
+   "media_id": "18457753975127898",
+   "permalink": "https://www.instagram.com/reel/DgaV2zzvQIz/",
+   "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
+   "queue_id": "10kg-fat-reel-v3",
+   "reel_time": "2026-12-01T15:51:22+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "17954105553057879": {
+   "id": "17954105553057879",
+   "username": "sergei.v.polivanov",
+   "text": "Минус 18 кг полгода",
+   "timestamp": "2026-12-02T08:34:14+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [
+    {
+     "id": "18125186941742073",
+     "username": "fitness_savtsov",
+     "text": "@sergei.v.polivanov минус 18 кг чего?",
+     "timestamp": "2026-12-02T14:28:09+0000",
+     "like_count": 0,
+     "mine": true
+    },
+    {
+     "id": "18099798173671711",
+     "username": "sergei.v.polivanov",
+     "text": "@fitness_savtsov да говна конечно, чего ж ещё",
+     "timestamp": "2026-12-02T15:06:50+0000",
+     "like_count": 0,
+     "mine": false
+    }
+   ],
+   "need_reply": true,
+   "last_id": "18099798173671711",
+   "last_from": "sergei.v.polivanov",
+   "media_id": "18457753975127898",
+   "permalink": "https://www.instagram.com/reel/DgaV2zzvQIz/",
+   "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
+   "queue_id": "10kg-fat-reel-v3",
+   "reel_time": "2026-12-01T15:51:22+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "18481619626143735": {
+   "id": "18481619626143735",
+   "username": "lubovarchenkova",
+   "text": "Красиво и правильно разложили 🔥🔥🔥🔥 так и есть..",
+   "timestamp": "2026-12-02T00:17:35+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18481619626143735",
+   "last_from": "lubovarchenkova",
+   "media_id": "17956302450341692",
+   "permalink": "https://www.instagram.com/reel/DgZN1CHxeJ-/",
+   "caption": "От чего полнеем, от сладкого или жирного?",
+   "queue_id": null,
+   "reel_time": "2026-12-01T05:22:12+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "18017261957760761": {
+   "id": "18017261957760761",
+   "username": "chtoetobylo",
+   "text": "..до отказа, это не когда не можешь поднять или согнуть.....🤦‍♂️🤌🤌",
+   "timestamp": "2026-12-01T21:43:01+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18017261957760761",
+   "last_from": "chtoetobylo",
+   "media_id": "18400429009161282",
+   "permalink": "https://www.instagram.com/reel/DfHhiSJAD25/",
+   "caption": "Я провёл 50 собеседований с тренерами, и не все знают, от чего растут мышцы",
+   "queue_id": "myshcy-v1-3010",
+   "reel_time": "2026-10-30T12:10:00+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
+  "18146730715526200": {
+   "id": "18146730715526200",
+   "username": "tagax_tagg",
+   "text": "Реально. Мой отец в Мариуполе сидя месяц в подвале под обстрелами и питаясь одной тарелкой супа в день похудел на 30 килограмм.",
+   "timestamp": "2026-12-01T17:55:27+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [
+    {
+     "id": "18108924857366228",
+     "username": "fitness_savtsov",
+     "text": "@tagax_tagg тут речь про жир, а не про общий вес",
+     "timestamp": "2026-12-02T14:28:32+0000",
+     "like_count": 0,
+     "mine": true
+    },
+    {
+     "id": "18005672859033485",
+     "username": "tagax_tagg",
+     "text": "@fitness_savtsov вы считаете, что он потерял бОльшую мяса а не жира?)))😂",
+     "timestamp": "2026-12-02T14:37:37+0000",
+     "like_count": 0,
+     "mine": false
+    },
+    {
+     "id": "18459405172122483",
+     "username": "tagax_tagg",
+     "text": "@fitness_savtsov в какой пропорции ?)) 😂давайте поржем вместе)) 25 кг мяса и 5 кг жира?) или 20/10? )) ну пусть - 2 литра воды)) 18/10?))",
+     "timestamp": "2026-12-02T14:39:23+0000",
+     "like_count": 0,
+     "mine": false
+    }
+   ],
+   "need_reply": true,
+   "last_id": "18459405172122483",
+   "last_from": "tagax_tagg",
+   "media_id": "18457753975127898",
+   "permalink": "https://www.instagram.com/reel/DgaV2zzvQIz/",
+   "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
+   "queue_id": "10kg-fat-reel-v3",
+   "reel_time": "2026-12-01T15:51:22+0000",
+   "first_seen": "2026-12-03T00:10:29+00:00"
+  },
   "18129755302861619": {
    "id": "18129755302861619",
    "username": "konstanta_gain_training",
@@ -414,7 +593,7 @@
    "username": "napishila",
    "text": "Короткая длинная нижняя верхняя половина середина длинная середина.... Ты хотя бы как-то разделяй то о чем говоришь",
    "timestamp": "2026-11-27T22:55:14+0000",
-   "like_count": 7,
+   "like_count": 9,
    "hidden": false,
    "replies": [],
    "need_reply": true,
@@ -432,7 +611,7 @@
    "username": "fairteshub",
    "text": "Пять раз пересмотрел. Чёрт пойми, что имеет ввиду автор. Еле понял это объяснение для самого автора",
    "timestamp": "2026-11-27T07:05:56+0000",
-   "like_count": 1,
+   "like_count": 2,
    "hidden": false,
    "replies": [],
    "need_reply": true,
@@ -610,7 +789,7 @@
    "username": "aleksand888777",
    "text": "Сумбурно объяснено",
    "timestamp": "2026-11-25T15:06:46+0000",
-   "like_count": 34,
+   "like_count": 36,
    "hidden": false,
    "replies": [
     {
@@ -758,7 +937,7 @@
    "username": "trener_voroh",
    "text": "На ком проводилось исследование ? Новички ?",
    "timestamp": "2026-11-24T12:54:38+0000",
-   "like_count": 2,
+   "like_count": 3,
    "hidden": false,
    "replies": [
     {
@@ -1448,7 +1627,7 @@
    "username": "liubochkaellina",
    "text": "Начала ходить в зал года 3 назад , перестало все болеть",
    "timestamp": "2026-11-14T06:20:01+0000",
-   "like_count": 2,
+   "like_count": 3,
    "hidden": false,
    "replies": [
     {
@@ -2842,7 +3021,7 @@
    "username": "anokhina.juli",
    "text": "Рассуждают люди без месячных 🥰",
    "timestamp": "2026-11-09T10:39:13+0000",
-   "like_count": 35,
+   "like_count": 36,
    "hidden": false,
    "replies": [
     {
@@ -3182,11 +3361,19 @@
      "timestamp": "2026-11-08T09:38:32+0000",
      "like_count": 0,
      "mine": true
+    },
+    {
+     "id": "18160240648480563",
+     "username": "nenybuga",
+     "text": "@fitness_savtsov почему плотность позвоночника у женщин от легкой зарядки  снизилась? Не делать?",
+     "timestamp": "2026-12-02T06:20:28+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
-   "need_reply": false,
-   "last_id": "18046280225828542",
-   "last_from": "fitness_savtsov",
+   "need_reply": true,
+   "last_id": "18160240648480563",
+   "last_from": "nenybuga",
    "media_id": "18083228342708707",
    "permalink": "https://www.instagram.com/reel/DfY8vpBlG10/",
    "caption": "Изнашиваются ли суставы от нагрузки?",
