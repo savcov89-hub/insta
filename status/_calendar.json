@@ -3167,12 +3167,16 @@
     "cover_ms": 650
    },
    "st": {
-    "state": "uploading",
+    "state": "published",
     "container_id": "18662699686015498",
-    "updated": "2026-12-03T14:20:34+00:00",
+    "updated": "2026-12-03T14:21:40+00:00",
     "history": [
-     "03.12 21:20:34 видео отдано в Instagram"
-    ]
+     "03.12 21:20:34 видео отдано в Instagram",
+     "03.12 21:21:40 опубликован https://www.instagram.com/reel/DgfVKJSqfa1/"
+    ],
+    "media_id": "18128916934905903",
+    "permalink": "https://www.instagram.com/reel/DgfVKJSqfa1/",
+    "published_at": "2026-12-03T14:21:40+00:00"
    }
   },
   {
