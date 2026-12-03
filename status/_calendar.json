@@ -1716,12 +1716,16 @@
     "cover_ms": 1250
    },
    "st": {
-    "state": "uploading",
+    "state": "published",
     "container_id": "18662627632015498",
-    "updated": "2026-12-03T06:30:39+00:00",
+    "updated": "2026-12-03T06:34:08+00:00",
     "history": [
-     "03.12 13:30:39 видео отдано в Instagram"
-    ]
+     "03.12 13:30:39 видео отдано в Instagram",
+     "03.12 13:34:08 опубликован https://www.instagram.com/reel/DgefYhwhmoG/"
+    ],
+    "media_id": "18137794072679085",
+    "permalink": "https://www.instagram.com/reel/DgefYhwhmoG/",
+    "published_at": "2026-12-03T06:34:08+00:00"
    }
   },
   {
