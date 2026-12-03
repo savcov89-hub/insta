@@ -1753,6 +1753,18 @@
    }
   },
   {
+   "id": "myoreps-chatgpt-v2-0312",
+   "q": {
+    "publish_at": "2026-12-03T10:33:01.639Z",
+    "video_url": "https://drive.usercontent.google.com/download?id=1hkIwVZBY4qJQ-ZXTDp3S-HyCQgQPY2dG&export=download&confirm=t",
+    "caption": "Миорепсы: меньше времени в зале, тот же результат? Разбираю, как устроен метод, чем он отличается от отдыха-паузы и что на самом деле показали исследования.",
+    "trial": true,
+    "graduation": "MANUAL",
+    "cover_ms": 2400
+   },
+   "st": {}
+  },
+  {
    "id": "myshcy-v1-3010",
    "q": {
     "publish_at": "2026-10-30T19:10:00+07:00",
