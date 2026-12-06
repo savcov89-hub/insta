@@ -1,12 +1,81 @@
 {
- "updated": "2026-12-06T08:03:21+00:00",
+ "updated": "2026-12-06T18:08:57+00:00",
  "account": {
   "username": "fitness_savtsov",
-  "followers_count": 3637,
+  "followers_count": 3641,
   "follows_count": 681,
   "media_count": 186
  },
  "reels": {
+  "18114316157615647": {
+   "id": "18114316157615647",
+   "queue_id": "cifry-v-trenazhere-v3-0612",
+   "permalink": "https://www.instagram.com/reel/DgnFxkGzSZl/",
+   "timestamp": "2026-12-06T14:41:38+0000",
+   "trial": true,
+   "caption": "Цифра на плитке тренажёра редко совпадает с реальной нагрузкой в мышце.",
+   "like_count": 24,
+   "comments_count": 1,
+   "insights": {
+    "views": 1726,
+    "reach": 1516,
+    "likes": 24,
+    "comments": 1,
+    "shares": 4,
+    "saved": 9,
+    "total_interactions": 38,
+    "ig_reels_avg_watch_time": 33891,
+    "ig_reels_video_view_total_time": 51481080,
+    "reels_skip_rate": 24.2
+   },
+   "follows_est": 1.1
+  },
+  "18216749884365712": {
+   "id": "18216749884365712",
+   "queue_id": "inflyacia-formi-v7-0612",
+   "permalink": "https://www.instagram.com/reel/DgmxaDRsSRf/",
+   "timestamp": "2026-12-06T11:45:01+0000",
+   "trial": true,
+   "caption": "За 40 лет представление о «нормальной спортивной форме» сильно сместилось — и у мужчин, и у женщин.",
+   "like_count": 42,
+   "comments_count": 1,
+   "insights": {
+    "views": 1398,
+    "reach": 1223,
+    "likes": 42,
+    "comments": 1,
+    "shares": 12,
+    "saved": 1,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 50983,
+    "ig_reels_video_view_total_time": 60924989,
+    "reels_skip_rate": 17.9
+   },
+   "follows_est": 0.9
+  },
+  "18143209387651113": {
+   "id": "18143209387651113",
+   "queue_id": "sila-hvata-v5-0612",
+   "permalink": "https://www.instagram.com/reel/DgmfnVfPOL4/",
+   "timestamp": "2026-12-06T09:15:01+0000",
+   "trial": true,
+   "caption": "Сила хвата предсказывает риск смерти точнее верхнего давления?",
+   "like_count": 27,
+   "comments_count": 1,
+   "insights": {
+    "views": 2229,
+    "reach": 1907,
+    "likes": 27,
+    "comments": 1,
+    "shares": 26,
+    "saved": 6,
+    "total_interactions": 60,
+    "ig_reels_avg_watch_time": 21533,
+    "ig_reels_video_view_total_time": 41538835,
+    "reels_skip_rate": 28.9
+   },
+   "follows_est": 1.4
+  },
   "18135232339774018": {
    "id": "18135232339774018",
    "queue_id": "12-3-30-v4-0512",
@@ -14,21 +83,21 @@
    "timestamp": "2026-12-05T15:12:00+0000",
    "trial": true,
    "caption": "Ходьба в горку сжигает больше жира, чем бег. Правда?",
-   "like_count": 23,
-   "comments_count": 0,
+   "like_count": 31,
+   "comments_count": 1,
    "insights": {
-    "views": 2200,
-    "reach": 1828,
-    "likes": 23,
-    "comments": 0,
-    "shares": 7,
-    "saved": 21,
-    "total_interactions": 51,
-    "ig_reels_avg_watch_time": 40733,
-    "ig_reels_video_view_total_time": 78616326,
+    "views": 2758,
+    "reach": 2363,
+    "likes": 31,
+    "comments": 1,
+    "shares": 12,
+    "saved": 25,
+    "total_interactions": 69,
+    "ig_reels_avg_watch_time": 40965,
+    "ig_reels_video_view_total_time": 99668511,
     "reels_skip_rate": 33.7
    },
-   "follows_est": 5.6
+   "follows_est": 5.9
   },
   "18115315247246277": {
    "id": "18115315247246277",
@@ -40,16 +109,16 @@
    "like_count": 7,
    "comments_count": 0,
    "insights": {
-    "views": 1244,
-    "reach": 992,
+    "views": 1332,
+    "reach": 1085,
     "likes": 7,
     "comments": 0,
     "shares": 1,
     "saved": 4,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 48801,
-    "ig_reels_video_view_total_time": 50412431,
-    "reels_skip_rate": 30.4
+    "ig_reels_avg_watch_time": 48403,
+    "ig_reels_video_view_total_time": 53873011,
+    "reels_skip_rate": 32.4
    },
    "follows_est": 3.9
   },
@@ -63,16 +132,16 @@
    "like_count": 11,
    "comments_count": 0,
    "insights": {
-    "views": 1311,
-    "reach": 1164,
+    "views": 1345,
+    "reach": 1189,
     "likes": 11,
     "comments": 0,
     "shares": 0,
     "saved": 3,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 37256,
-    "ig_reels_video_view_total_time": 42993522,
-    "reels_skip_rate": 20.9
+    "ig_reels_avg_watch_time": 37538,
+    "ig_reels_video_view_total_time": 44407811,
+    "reels_skip_rate": 20.7
    },
    "follows_est": 2.4
   },
@@ -83,19 +152,19 @@
    "timestamp": "2026-12-05T11:21:31+0000",
    "trial": true,
    "caption": "Почему от кардио почти не худеют?",
-   "like_count": 13,
+   "like_count": 15,
    "comments_count": 1,
    "insights": {
-    "views": 1772,
-    "reach": 1460,
-    "likes": 13,
+    "views": 1831,
+    "reach": 1518,
+    "likes": 15,
     "comments": 1,
     "shares": 8,
     "saved": 9,
-    "total_interactions": 31,
-    "ig_reels_avg_watch_time": 47286,
-    "ig_reels_video_view_total_time": 68897007,
-    "reels_skip_rate": 29.1
+    "total_interactions": 33,
+    "ig_reels_avg_watch_time": 47187,
+    "ig_reels_video_view_total_time": 71063934,
+    "reels_skip_rate": 29.5
    },
    "follows_est": 3.4
   },
@@ -109,15 +178,15 @@
    "like_count": 39,
    "comments_count": 1,
    "insights": {
-    "views": 1995,
-    "reach": 1742,
+    "views": 2016,
+    "reach": 1758,
     "likes": 39,
     "comments": 1,
-    "shares": 18,
-    "saved": 18,
-    "total_interactions": 79,
-    "ig_reels_avg_watch_time": 41419,
-    "ig_reels_video_view_total_time": 72194671,
+    "shares": 20,
+    "saved": 20,
+    "total_interactions": 83,
+    "ig_reels_avg_watch_time": 41198,
+    "ig_reels_video_view_total_time": 72509445,
     "reels_skip_rate": 27.4
    },
    "follows_est": 2.2
@@ -155,15 +224,15 @@
    "like_count": 36,
    "comments_count": 2,
    "insights": {
-    "views": 5654,
+    "views": 5672,
     "reach": 4487,
     "likes": 36,
     "comments": 2,
     "shares": 21,
     "saved": 21,
     "total_interactions": 81,
-    "ig_reels_avg_watch_time": 22701,
-    "ig_reels_video_view_total_time": 102314466,
+    "ig_reels_avg_watch_time": 22707,
+    "ig_reels_video_view_total_time": 102685318,
     "reels_skip_rate": 26.1
    },
    "follows_est": 6.8
@@ -178,15 +247,15 @@
    "like_count": 7,
    "comments_count": 2,
    "insights": {
-    "views": 1367,
+    "views": 1369,
     "reach": 1138,
     "likes": 7,
     "comments": 2,
     "shares": 12,
     "saved": 2,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 19545,
-    "ig_reels_video_view_total_time": 22594726,
+    "ig_reels_avg_watch_time": 19551,
+    "ig_reels_video_view_total_time": 22640327,
     "reels_skip_rate": 36
    },
    "follows_est": 1.1
@@ -198,21 +267,21 @@
    "timestamp": "2026-12-03T10:42:00+0000",
    "trial": true,
    "caption": "Миорепсы: меньше времени в зале, тот же результат? Разбираю, как устроен метод, чем он отличается от отдыха-паузы и что на самом деле показали исследования.",
-   "like_count": 64,
+   "like_count": 68,
    "comments_count": 11,
    "insights": {
-    "views": 3008,
-    "reach": 2421,
-    "likes": 64,
+    "views": 3074,
+    "reach": 2477,
+    "likes": 68,
     "comments": 11,
     "shares": 24,
-    "saved": 35,
-    "total_interactions": 135,
-    "ig_reels_avg_watch_time": 49234,
-    "ig_reels_video_view_total_time": 117473447,
-    "reels_skip_rate": 28.8
+    "saved": 36,
+    "total_interactions": 140,
+    "ig_reels_avg_watch_time": 49042,
+    "ig_reels_video_view_total_time": 119467539,
+    "reels_skip_rate": 28.9
    },
-   "follows_est": 4.1
+   "follows_est": 4.2
   },
   "18137794072679085": {
    "id": "18137794072679085",
@@ -244,18 +313,18 @@
    "timestamp": "2026-12-01T15:51:22+0000",
    "trial": true,
    "caption": "Можно ли скинуть 10 кг жира за месяц? Разбираю, почему минус 10 кг на весах и минус 10 кг жира — не одно и то же.",
-   "like_count": 60,
+   "like_count": 61,
    "comments_count": 16,
    "insights": {
-    "views": 6020,
-    "reach": 4127,
-    "likes": 60,
+    "views": 6097,
+    "reach": 4173,
+    "likes": 61,
     "comments": 16,
     "shares": 26,
     "saved": 25,
-    "total_interactions": 130,
-    "ig_reels_avg_watch_time": 32872,
-    "ig_reels_video_view_total_time": 139248331,
+    "total_interactions": 131,
+    "ig_reels_avg_watch_time": 32828,
+    "ig_reels_video_view_total_time": 140868876,
     "reels_skip_rate": 27.7
    },
    "follows_est": 15.4
@@ -315,15 +384,15 @@
    "like_count": 16,
    "comments_count": 0,
    "insights": {
-    "views": 1805,
-    "reach": 1460,
+    "views": 1809,
+    "reach": 1466,
     "likes": 16,
     "comments": 0,
     "shares": 8,
     "saved": 8,
     "total_interactions": 32,
-    "ig_reels_avg_watch_time": 46758,
-    "ig_reels_video_view_total_time": 70371448,
+    "ig_reels_avg_watch_time": 46642,
+    "ig_reels_video_view_total_time": 70384096,
     "reels_skip_rate": 23.1
    },
    "follows_est": 3.2
@@ -338,15 +407,15 @@
    "like_count": 19,
    "comments_count": 1,
    "insights": {
-    "views": 1698,
-    "reach": 1236,
+    "views": 1703,
+    "reach": 1240,
     "likes": 19,
     "comments": 1,
     "shares": 37,
     "saved": 7,
     "total_interactions": 65,
-    "ig_reels_avg_watch_time": 31337,
-    "ig_reels_video_view_total_time": 38388590,
+    "ig_reels_avg_watch_time": 31347,
+    "ig_reels_video_view_total_time": 38494337,
     "reels_skip_rate": 26
    },
    "follows_est": 3.1
@@ -361,16 +430,16 @@
    "like_count": 18,
    "comments_count": 6,
    "insights": {
-    "views": 2396,
+    "views": 2400,
     "reach": 2003,
     "likes": 18,
     "comments": 6,
     "shares": 2,
     "saved": 6,
     "total_interactions": 32,
-    "ig_reels_avg_watch_time": 29967,
-    "ig_reels_video_view_total_time": 59245837,
-    "reels_skip_rate": 38.1
+    "ig_reels_avg_watch_time": 29935,
+    "ig_reels_video_view_total_time": 59272474,
+    "reels_skip_rate": 38.2
    },
    "follows_est": 5.7
   },
@@ -384,15 +453,15 @@
    "like_count": 23,
    "comments_count": 4,
    "insights": {
-    "views": 1483,
+    "views": 1484,
     "reach": 1242,
     "likes": 23,
     "comments": 4,
     "shares": 7,
     "saved": 5,
     "total_interactions": 39,
-    "ig_reels_avg_watch_time": 36956,
-    "ig_reels_video_view_total_time": 45973671,
+    "ig_reels_avg_watch_time": 36927,
+    "ig_reels_video_view_total_time": 45974446,
     "reels_skip_rate": 29.7
    },
    "follows_est": 5.9
@@ -522,15 +591,15 @@
    "like_count": 36,
    "comments_count": 0,
    "insights": {
-    "views": 2162,
+    "views": 2164,
     "reach": 1862,
     "likes": 36,
     "comments": 0,
     "shares": 39,
     "saved": 22,
     "total_interactions": 98,
-    "ig_reels_avg_watch_time": 27464,
-    "ig_reels_video_view_total_time": 50506359,
+    "ig_reels_avg_watch_time": 27436,
+    "ig_reels_video_view_total_time": 50510385,
     "reels_skip_rate": 36.4
    },
    "follows_est": 5.2
@@ -657,21 +726,21 @@
    "timestamp": "2026-11-24T11:35:01+0000",
    "trial": true,
    "caption": "Мышцы растут от полповтора? В одном исследовании нижняя половина подъёма на носки дала больший прирост толщины медиальной головки икроножной, чем верхняя половина и полный повтор. Но это результат для",
-   "like_count": 546,
+   "like_count": 549,
    "comments_count": 33,
    "insights": {
-    "views": 28216,
-    "reach": 22986,
-    "likes": 546,
+    "views": 28369,
+    "reach": 23134,
+    "likes": 549,
     "comments": 33,
     "shares": 415,
-    "saved": 574,
-    "total_interactions": 1576,
-    "ig_reels_avg_watch_time": 53032,
-    "ig_reels_video_view_total_time": 1196461426,
+    "saved": 575,
+    "total_interactions": 1580,
+    "ig_reels_avg_watch_time": 52967,
+    "ig_reels_video_view_total_time": 1202420445,
     "reels_skip_rate": 20.4
    },
-   "follows_est": 175.2
+   "follows_est": 175.3
   },
   "17966324814248332": {
    "id": "17966324814248332",
@@ -775,15 +844,15 @@
    "like_count": 52,
    "comments_count": 1,
    "insights": {
-    "views": 3664,
+    "views": 3672,
     "reach": 2976,
     "likes": 52,
     "comments": 1,
     "shares": 10,
     "saved": 14,
     "total_interactions": 78,
-    "ig_reels_avg_watch_time": 25920,
-    "ig_reels_video_view_total_time": 77605637,
+    "ig_reels_avg_watch_time": 25935,
+    "ig_reels_video_view_total_time": 77805340,
     "reels_skip_rate": 34
    },
    "follows_est": 11.9
@@ -798,15 +867,15 @@
    "like_count": 33,
    "comments_count": 0,
    "insights": {
-    "views": 2332,
-    "reach": 1855,
+    "views": 2335,
+    "reach": 1860,
     "likes": 33,
     "comments": 0,
     "shares": 6,
     "saved": 2,
     "total_interactions": 42,
-    "ig_reels_avg_watch_time": 18952,
-    "ig_reels_video_view_total_time": 35099913,
+    "ig_reels_avg_watch_time": 18934,
+    "ig_reels_video_view_total_time": 35123112,
     "reels_skip_rate": 30.3
    },
    "follows_est": 9.4
@@ -1117,19 +1186,19 @@
    "timestamp": "2026-11-16T08:00:09+0000",
    "trial": true,
    "caption": "Варикоз и тренировки.",
-   "like_count": 292,
+   "like_count": 293,
    "comments_count": 4,
    "insights": {
-    "views": 6924,
-    "reach": 5262,
-    "likes": 292,
+    "views": 6954,
+    "reach": 5288,
+    "likes": 293,
     "comments": 4,
     "shares": 222,
     "saved": 124,
-    "total_interactions": 648,
-    "ig_reels_avg_watch_time": 30802,
-    "ig_reels_video_view_total_time": 160325323,
-    "reels_skip_rate": 31.4
+    "total_interactions": 649,
+    "ig_reels_avg_watch_time": 30740,
+    "ig_reels_video_view_total_time": 160773082,
+    "reels_skip_rate": 31.5
    },
    "follows_est": 29.6
   },
@@ -1327,15 +1396,15 @@
    "like_count": 57,
    "comments_count": 4,
    "insights": {
-    "views": 2801,
-    "reach": 2261,
+    "views": 2802,
+    "reach": 2264,
     "likes": 57,
     "comments": 4,
     "shares": 13,
     "saved": 37,
     "total_interactions": 112,
-    "ig_reels_avg_watch_time": 33764,
-    "ig_reels_video_view_total_time": 78266772,
+    "ig_reels_avg_watch_time": 33754,
+    "ig_reels_video_view_total_time": 78277724,
     "reels_skip_rate": 36.5
    },
    "follows_est": 10.8
@@ -1419,16 +1488,16 @@
    "like_count": 12,
    "comments_count": 0,
    "insights": {
-    "views": 1772,
-    "reach": 1444,
+    "views": 1773,
+    "reach": 1445,
     "likes": 12,
     "comments": 0,
     "shares": 3,
     "saved": 12,
     "total_interactions": 27,
-    "ig_reels_avg_watch_time": 29729,
-    "ig_reels_video_view_total_time": 42543209,
-    "reels_skip_rate": 30
+    "ig_reels_avg_watch_time": 29710,
+    "ig_reels_video_view_total_time": 42544992,
+    "reels_skip_rate": 30.1
    },
    "follows_est": 3.9
   },
@@ -1603,15 +1672,15 @@
    "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 1163,
+    "views": 1164,
     "reach": 932,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saved": 4,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 28079,
-    "ig_reels_video_view_total_time": 26282600,
+    "ig_reels_avg_watch_time": 28051,
+    "ig_reels_video_view_total_time": 26284252,
     "reels_skip_rate": 32.3
    },
    "follows_est": 2.7
@@ -1626,15 +1695,15 @@
    "like_count": 67,
    "comments_count": 0,
    "insights": {
-    "views": 2945,
-    "reach": 2178,
+    "views": 2946,
+    "reach": 2181,
     "likes": 67,
     "comments": 0,
     "shares": 11,
     "saved": 9,
     "total_interactions": 88,
-    "ig_reels_avg_watch_time": 36715,
-    "ig_reels_video_view_total_time": 79341373,
+    "ig_reels_avg_watch_time": 36703,
+    "ig_reels_video_view_total_time": 79354038,
     "reels_skip_rate": 26.1
    },
    "follows_est": 8.8
@@ -1649,16 +1718,16 @@
    "like_count": 28,
    "comments_count": 2,
    "insights": {
-    "views": 1845,
-    "reach": 1396,
+    "views": 1856,
+    "reach": 1402,
     "likes": 28,
     "comments": 2,
     "shares": 44,
     "saved": 12,
     "total_interactions": 86,
-    "ig_reels_avg_watch_time": 27767,
-    "ig_reels_video_view_total_time": 39430367,
-    "reels_skip_rate": 28.1
+    "ig_reels_avg_watch_time": 27952,
+    "ig_reels_video_view_total_time": 39860421,
+    "reels_skip_rate": 28.2
    },
    "follows_est": 4.5
   },
@@ -1695,15 +1764,15 @@
    "like_count": 96,
    "comments_count": 4,
    "insights": {
-    "views": 2850,
-    "reach": 2210,
+    "views": 2852,
+    "reach": 2213,
     "likes": 96,
     "comments": 4,
     "shares": 31,
     "saved": 26,
     "total_interactions": 161,
-    "ig_reels_avg_watch_time": 42923,
-    "ig_reels_video_view_total_time": 96191218,
+    "ig_reels_avg_watch_time": 42892,
+    "ig_reels_video_view_total_time": 96206896,
     "reels_skip_rate": 34.9
    },
    "follows_est": 14.2
@@ -1764,16 +1833,16 @@
    "like_count": 98,
    "comments_count": 0,
    "insights": {
-    "views": 5087,
+    "views": 5093,
     "reach": 4120,
     "likes": 98,
     "comments": 0,
     "shares": 73,
     "saved": 36,
     "total_interactions": 208,
-    "ig_reels_avg_watch_time": 26898,
-    "ig_reels_video_view_total_time": 108265616,
-    "reels_skip_rate": 31.3
+    "ig_reels_avg_watch_time": 26869,
+    "ig_reels_video_view_total_time": 108284089,
+    "reels_skip_rate": 31.4
    },
    "follows_est": 14.4
   },
@@ -1853,18 +1922,18 @@
    "timestamp": "2026-11-09T09:30:00+0000",
    "trial": true,
    "caption": "Можно ли тренироваться во время месячных?",
-   "like_count": 53,
+   "like_count": 54,
    "comments_count": 54,
    "insights": {
-    "views": 4615,
-    "reach": 3711,
-    "likes": 53,
+    "views": 4627,
+    "reach": 3714,
+    "likes": 54,
     "comments": 54,
     "shares": 78,
     "saved": 30,
-    "total_interactions": 217,
-    "ig_reels_avg_watch_time": 32456,
-    "ig_reels_video_view_total_time": 119405941,
+    "total_interactions": 218,
+    "ig_reels_avg_watch_time": 32458,
+    "ig_reels_video_view_total_time": 119642693,
     "reels_skip_rate": 26.5
    },
    "follows_est": 8.9
@@ -2017,16 +2086,16 @@
    "like_count": 9,
    "comments_count": 1,
    "insights": {
-    "views": 1409,
-    "reach": 1188,
+    "views": 1410,
+    "reach": 1189,
     "likes": 9,
     "comments": 1,
     "shares": 7,
     "saved": 4,
     "total_interactions": 21,
-    "ig_reels_avg_watch_time": 19314,
-    "ig_reels_video_view_total_time": 22597968,
-    "reels_skip_rate": 40.1
+    "ig_reels_avg_watch_time": 19298,
+    "ig_reels_video_view_total_time": 22599116,
+    "reels_skip_rate": 40.2
    },
    "follows_est": 3.7
   },
@@ -2040,15 +2109,15 @@
    "like_count": 19,
    "comments_count": 0,
    "insights": {
-    "views": 1380,
-    "reach": 1110,
+    "views": 1381,
+    "reach": 1111,
     "likes": 19,
     "comments": 0,
     "shares": 10,
     "saved": 7,
     "total_interactions": 36,
-    "ig_reels_avg_watch_time": 20602,
-    "ig_reels_video_view_total_time": 22518652,
+    "ig_reels_avg_watch_time": 20592,
+    "ig_reels_video_view_total_time": 22527908,
     "reels_skip_rate": 36.2
    },
    "follows_est": 3.0
@@ -2109,15 +2178,15 @@
    "like_count": 65,
    "comments_count": 1,
    "insights": {
-    "views": 2665,
-    "reach": 2017,
+    "views": 2670,
+    "reach": 2019,
     "likes": 65,
     "comments": 1,
     "shares": 25,
     "saved": 18,
     "total_interactions": 111,
     "ig_reels_avg_watch_time": 31073,
-    "ig_reels_video_view_total_time": 63948247,
+    "ig_reels_video_view_total_time": 64073611,
     "reels_skip_rate": 38.8
    },
    "follows_est": 6.6
@@ -2247,15 +2316,15 @@
    "like_count": 17,
    "comments_count": 0,
    "insights": {
-    "views": 1818,
-    "reach": 1512,
+    "views": 1819,
+    "reach": 1514,
     "likes": 17,
     "comments": 0,
     "shares": 9,
     "saved": 9,
     "total_interactions": 35,
-    "ig_reels_avg_watch_time": 29173,
-    "ig_reels_video_view_total_time": 43877307,
+    "ig_reels_avg_watch_time": 29155,
+    "ig_reels_video_view_total_time": 43879213,
     "reels_skip_rate": 31.6
    },
    "follows_est": 5.4
@@ -2339,15 +2408,15 @@
    "like_count": 182,
    "comments_count": 18,
    "insights": {
-    "views": 9219,
-    "reach": 6587,
+    "views": 9226,
+    "reach": 6592,
     "likes": 182,
     "comments": 18,
     "shares": 89,
     "saved": 45,
     "total_interactions": 338,
-    "ig_reels_avg_watch_time": 40788,
-    "ig_reels_video_view_total_time": 263248893,
+    "ig_reels_avg_watch_time": 40782,
+    "ig_reels_video_view_total_time": 263412080,
     "reels_skip_rate": 27.3
    },
    "follows_est": 18.9
@@ -2428,18 +2497,18 @@
    "timestamp": "2026-11-06T07:00:01+0000",
    "trial": true,
    "caption": "Изнашиваются ли суставы от нагрузки?",
-   "like_count": 1366,
+   "like_count": 1372,
    "comments_count": 47,
    "insights": {
-    "views": 41916,
-    "reach": 33047,
-    "likes": 1366,
+    "views": 42077,
+    "reach": 33311,
+    "likes": 1372,
     "comments": 47,
-    "shares": 1497,
-    "saved": 484,
-    "total_interactions": 3457,
-    "ig_reels_avg_watch_time": 31145,
-    "ig_reels_video_view_total_time": 1056823271,
+    "shares": 1500,
+    "saved": 485,
+    "total_interactions": 3467,
+    "ig_reels_avg_watch_time": 31155,
+    "ig_reels_video_view_total_time": 1061099605,
     "reels_skip_rate": 41.4
    },
    "follows_est": 94.8
@@ -2477,15 +2546,15 @@
    "like_count": 76,
    "comments_count": 5,
    "insights": {
-    "views": 4059,
+    "views": 4060,
     "reach": 3418,
     "likes": 76,
     "comments": 5,
     "shares": 43,
     "saved": 31,
     "total_interactions": 157,
-    "ig_reels_avg_watch_time": 23257,
-    "ig_reels_video_view_total_time": 78820392,
+    "ig_reels_avg_watch_time": 23268,
+    "ig_reels_video_view_total_time": 78881618,
     "reels_skip_rate": 33.1
    },
    "follows_est": 11.3
@@ -2546,16 +2615,16 @@
    "like_count": 29,
    "comments_count": 0,
    "insights": {
-    "views": 1645,
-    "reach": 1388,
+    "views": 1646,
+    "reach": 1390,
     "likes": 29,
     "comments": 0,
     "shares": 28,
     "saved": 12,
     "total_interactions": 71,
-    "ig_reels_avg_watch_time": 40298,
-    "ig_reels_video_view_total_time": 55933856,
-    "reels_skip_rate": 32.1
+    "ig_reels_avg_watch_time": 40271,
+    "ig_reels_video_view_total_time": 55936831,
+    "reels_skip_rate": 32.2
    },
    "follows_est": 3.2
   },
@@ -2845,15 +2914,15 @@
    "like_count": 79,
    "comments_count": 4,
    "insights": {
-    "views": 4428,
+    "views": 4430,
     "reach": 3538,
     "likes": 79,
     "comments": 4,
     "shares": 60,
     "saved": 41,
     "total_interactions": 189,
-    "ig_reels_avg_watch_time": 40946,
-    "ig_reels_video_view_total_time": 145361809,
+    "ig_reels_avg_watch_time": 40926,
+    "ig_reels_video_view_total_time": 145371350,
     "reels_skip_rate": 23.4
    },
    "follows_est": 12.9
@@ -2880,16 +2949,16 @@
    "like_count": 39,
    "comments_count": 0,
    "insights": {
-    "views": 1491,
+    "views": 1492,
     "reach": 1191,
     "likes": 39,
     "comments": 0,
     "shares": 14,
     "saved": 15,
     "total_interactions": 68,
-    "ig_reels_avg_watch_time": 51945,
-    "ig_reels_video_view_total_time": 61347509,
-    "reels_skip_rate": 35.9
+    "ig_reels_avg_watch_time": 51903,
+    "ig_reels_video_view_total_time": 61350083,
+    "reels_skip_rate": 36
    },
    "follows_est": 9.0
   },
@@ -2903,16 +2972,16 @@
    "like_count": 395,
    "comments_count": 24,
    "insights": {
-    "views": 13849,
-    "reach": 10532,
+    "views": 13873,
+    "reach": 10536,
     "likes": 395,
     "comments": 24,
     "shares": 245,
-    "saved": 196,
-    "total_interactions": 871,
-    "ig_reels_avg_watch_time": 58648,
-    "ig_reels_video_view_total_time": 624080986,
-    "reels_skip_rate": 34.2
+    "saved": 197,
+    "total_interactions": 872,
+    "ig_reels_avg_watch_time": 58628,
+    "ig_reels_video_view_total_time": 625041502,
+    "reels_skip_rate": 34.3
    },
    "follows_est": 48.0
   },
@@ -3064,15 +3133,15 @@
    "like_count": 197,
    "comments_count": 16,
    "insights": {
-    "views": 4603,
-    "reach": 3386,
+    "views": 4606,
+    "reach": 3391,
     "likes": 197,
     "comments": 16,
     "shares": 137,
     "saved": 71,
     "total_interactions": 427,
-    "ig_reels_avg_watch_time": 72218,
-    "ig_reels_video_view_total_time": 246047599,
+    "ig_reels_avg_watch_time": 72237,
+    "ig_reels_video_view_total_time": 246256296,
     "reels_skip_rate": 18.1
    },
    "follows_est": 28.4
@@ -3084,18 +3153,18 @@
    "timestamp": "2026-10-30T12:10:09+0000",
    "trial": true,
    "caption": "Какой главный стимул для роста мышц?",
-   "like_count": 2899,
+   "like_count": 2901,
    "comments_count": 143,
    "insights": {
-    "views": 68276,
+    "views": 68315,
     "reach": 49468,
-    "likes": 2899,
+    "likes": 2901,
     "comments": 143,
     "shares": 1808,
     "saved": 1959,
-    "total_interactions": 6883,
-    "ig_reels_avg_watch_time": 68334,
-    "ig_reels_video_view_total_time": 3380764253,
+    "total_interactions": 6885,
+    "ig_reels_avg_watch_time": 68322,
+    "ig_reels_video_view_total_time": 3382244112,
     "reels_skip_rate": 23.7
    },
    "follows_est": 441.8
@@ -3107,18 +3176,18 @@
    "timestamp": "2026-10-30T12:10:00+0000",
    "trial": true,
    "caption": "Я провёл 50 собеседований с тренерами, и не все знают, от чего растут мышцы",
-   "like_count": 1028,
+   "like_count": 1034,
    "comments_count": 117,
    "insights": {
-    "views": 37144,
-    "reach": 27326,
-    "likes": 1028,
+    "views": 37242,
+    "reach": 27409,
+    "likes": 1034,
     "comments": 117,
     "shares": 642,
-    "saved": 1251,
-    "total_interactions": 3068,
-    "ig_reels_avg_watch_time": 54122,
-    "ig_reels_video_view_total_time": 1489026252,
+    "saved": 1258,
+    "total_interactions": 3081,
+    "ig_reels_avg_watch_time": 54195,
+    "ig_reels_video_view_total_time": 1494812055,
     "reels_skip_rate": 25.7
    },
    "follows_est": 138.9
@@ -3202,15 +3271,15 @@
    "like_count": 103,
    "comments_count": 9,
    "insights": {
-    "views": 4714,
+    "views": 4715,
     "reach": 3684,
     "likes": 103,
     "comments": 9,
     "shares": 13,
     "saved": 53,
     "total_interactions": 181,
-    "ig_reels_avg_watch_time": 24174,
-    "ig_reels_video_view_total_time": 90025868,
+    "ig_reels_avg_watch_time": 24177,
+    "ig_reels_video_view_total_time": 90060056,
     "reels_skip_rate": 33.4
    },
    "follows_est": 13.4
@@ -3248,16 +3317,16 @@
    "like_count": 202,
    "comments_count": 20,
    "insights": {
-    "views": 8223,
-    "reach": 6283,
+    "views": 8224,
+    "reach": 6286,
     "likes": 202,
     "comments": 20,
     "shares": 134,
     "saved": 11,
     "total_interactions": 368,
-    "ig_reels_avg_watch_time": 11944,
-    "ig_reels_video_view_total_time": 75658265,
-    "reels_skip_rate": 27.7
+    "ig_reels_avg_watch_time": 11945,
+    "ig_reels_video_view_total_time": 75677588,
+    "reels_skip_rate": 27.6
    },
    "follows_est": 8.6
   },
@@ -3271,15 +3340,15 @@
    "like_count": 69,
    "comments_count": 4,
    "insights": {
-    "views": 6418,
+    "views": 6420,
     "reach": 4142,
     "likes": 69,
     "comments": 4,
     "shares": 8,
     "saved": 10,
     "total_interactions": 91,
-    "ig_reels_avg_watch_time": 23130,
-    "ig_reels_video_view_total_time": 102351580,
+    "ig_reels_avg_watch_time": 23134,
+    "ig_reels_video_view_total_time": 102392080,
     "reels_skip_rate": 23.8
    },
    "follows_est": 6.9
@@ -3294,15 +3363,15 @@
    "like_count": 152,
    "comments_count": 20,
    "insights": {
-    "views": 9951,
+    "views": 9952,
     "reach": 6921,
     "likes": 152,
     "comments": 20,
     "shares": 108,
     "saved": 33,
     "total_interactions": 316,
-    "ig_reels_avg_watch_time": 40915,
-    "ig_reels_video_view_total_time": 284568275,
+    "ig_reels_avg_watch_time": 40909,
+    "ig_reels_video_view_total_time": 284568901,
     "reels_skip_rate": 16.6
    },
    "follows_est": 15.4
