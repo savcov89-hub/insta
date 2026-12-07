@@ -1,8 +1,10 @@
 {
-  "state": "uploading",
+  "state": "failed",
   "container_id": "18663668842015498",
-  "updated": "2026-12-07T15:34:39+00:00",
+  "updated": "2026-12-07T15:48:20+00:00",
   "history": [
-    "07.12 22:34:39 видео отдано в Instagram"
-  ]
+    "07.12 22:34:39 видео отдано в Instagram",
+    "07.12 22:48:20 ошибка: контейнер ERROR: ERROR"
+  ],
+  "error": "контейнер ERROR: ERROR"
 }
