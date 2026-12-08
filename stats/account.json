@@ -752,12 +752,12 @@
    "profile_views": 30
   },
   "2026-12-08": {
-   "views": 9219,
-   "reach": 7074,
-   "accounts_engaged": 187,
-   "total_interactions": 240,
+   "views": 9292,
+   "reach": 7133,
+   "accounts_engaged": 188,
+   "total_interactions": 249,
    "likes": 100,
-   "comments": 41,
+   "comments": 50,
    "shares": 22,
    "saves": 54,
    "profile_links_taps": 0,
@@ -1137,6 +1137,6 @@
   "2026-12-08": 3656,
   "2026-12-09": 3662
  },
- "updated": "2026-12-08T23:03:12+00:00",
+ "updated": "2026-12-08T23:43:37+00:00",
  "schema": 2
 }
