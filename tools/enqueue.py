@@ -27,10 +27,12 @@ LIMIT = 100_000_000  # GitHub не принимает файлы больше 10
 
 
 def git(*args, inp=None):
-    r = subprocess.run(["git", *args], cwd=ROOT, input=inp, capture_output=True, text=True)
+    # Use binary UTF-8 I/O so Windows never turns LF into CRLF (which corrupts git mktree filenames with %0D)
+    inp_b = inp.encode("utf-8") if isinstance(inp, str) else inp
+    r = subprocess.run(["git", *args], cwd=ROOT, input=inp_b, capture_output=True)
     if r.returncode:
-        sys.exit(f"git {' '.join(args)}: {r.stderr.strip()}")
-    return r.stdout.strip()
+        sys.exit(f"git {' '.join(args)}: {r.stderr.decode('utf-8', 'replace').strip()}")
+    return r.stdout.decode("utf-8", "replace").strip()
 
 
 def push_media(path, item_id):
@@ -75,7 +77,7 @@ def main():
         sys.exit("нужен либо файл, либо --url")
     when = dt.datetime.fromisoformat(a.at.replace(" ", "T"))
     when = when if when.tzinfo else when.replace(tzinfo=NSK)
-    caption = pathlib.Path(a.caption_file).read_text().strip() if a.caption_file else a.caption
+    caption = pathlib.Path(a.caption_file).read_text(encoding="utf-8").strip() if a.caption_file else a.caption
     if len(caption) > 2200:
         sys.exit(f"подпись {len(caption)} символов, Instagram берёт до 2200")
 
@@ -94,7 +96,7 @@ def main():
 
     f = ROOT / "queue" / f"{a.id}.json"
     f.parent.mkdir(exist_ok=True)
-    f.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n")
+    f.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"в очереди: {f.relative_to(ROOT)} на {when.astimezone(NSK):%d.%m %H:%M} Новосибирск")
     if a.no_push:
         return
