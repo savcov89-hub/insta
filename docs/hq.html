@@ -591,7 +591,16 @@ details.card[open] summary { margin-bottom: 10px; }
     drawSimpleBars($('c-ig'), igDaysKeys.map(function (k) { return { k: k, v: (acc.days[k] || {}).views || 0 }; }), css('--s1'), 'просмотров IG');
     var trl = $('t-reels');
     trl.textContent = '';
-    var reelsList = (reels.reels || []).filter(function (r) {
+    var reelsRaw = Array.isArray(reels.reels) ? reels.reels : Object.values(reels.reels || {});
+    var reelsList = reelsRaw.map(function (r) {
+      var ins = r.insights || {};
+      return {
+        id: r.id, queue_id: r.queue_id, permalink: r.permalink, timestamp: r.timestamp, caption: r.caption,
+        views: ins.views != null ? ins.views : (r.views || 0),
+        skip: ins.reels_skip_rate != null ? ins.reels_skip_rate : r.reels_skip_rate,
+        comments: ins.comments != null ? ins.comments : (r.comments_count != null ? r.comments_count : r.comments),
+      };
+    }).filter(function (r) {
       return !r.timestamp || String(r.timestamp).slice(0, 10) >= cut;
     }).sort(function (a, b) { return (b.views || 0) - (a.views || 0); }).slice(0, 6);
     if (reelsList.length) {
@@ -607,7 +616,7 @@ details.card[open] summary { margin-bottom: 10px; }
         else td0.textContent = title;
         tr.appendChild(td0);
         tr.appendChild(el('td', null, compact(r.views)));
-        var hold = r.reels_skip_rate != null ? Math.round(100 - r.reels_skip_rate) + '%' : '—';
+        var hold = r.skip != null ? Math.round(100 - r.skip) + '%' : '—';
         tr.appendChild(el('td', null, hold));
         tr.appendChild(el('td', null, num(r.comments)));
         rtb.appendChild(tr);
