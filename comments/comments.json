@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-10T03:55:13+00:00",
+ "updated": "2026-12-10T13:07:33+00:00",
  "username": "fitness_savtsov",
- "waiting": 333,
+ "waiting": 332,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -88,7 +88,7 @@
   "18058925891805829": 2,
   "18099731225441133": 1,
   "18111012959349698": 2,
-  "18124030310083477": 33,
+  "18124030310083477": 34,
   "18121483565050181": 1,
   "17995757841113300": 4,
   "17979607062154796": 1,
@@ -106,11 +106,47 @@
   "18216749884365712": 1,
   "18143209387651113": 1,
   "18135232339774018": 2,
-  "17909372193352873": 34,
-  "18081729872460765": 6,
-  "18133067125848180": 18
+  "17909372193352873": 35,
+  "18081729872460765": 7,
+  "18133067125848180": 20
  },
  "comments": {
+  "18125403856743833": {
+   "id": "18125403856743833",
+   "username": "anywhere__fitness",
+   "text": "Опять же надо понять является этот темп нагрузкой ? Пульсовые зоны как раз дают понимание 🤷",
+   "timestamp": "2026-12-10T09:42:39+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18125403856743833",
+   "last_from": "anywhere__fitness",
+   "media_id": "18133067125848180",
+   "permalink": "https://www.instagram.com/reel/DgsEDs5pNxB/",
+   "caption": "«Жиросжигающая зона» 120–130 — один из самых живучих мифов кардиозоны.",
+   "queue_id": "puls-zhiroszhiganie-v3-0812",
+   "reel_time": "2026-12-08T13:30:01+0000",
+   "first_seen": "2026-12-10T13:07:33+00:00"
+  },
+  "18152614201602248": {
+   "id": "18152614201602248",
+   "username": "zaurabdull.85",
+   "text": "Ничего не понял но очень интересно.Более проще можно объяснить или просто сказать как лучше",
+   "timestamp": "2026-12-10T07:11:46+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18152614201602248",
+   "last_from": "zaurabdull.85",
+   "media_id": "18124030310083477",
+   "permalink": "https://www.instagram.com/reel/DgH2lLmGY0t/",
+   "caption": "Мышцы растут от полповтора? В одном исследовании нижняя половина подъёма на носки дала больший прирост толщины медиальной головки икроножной",
+   "queue_id": "rastyazh-povtor-a-2411",
+   "reel_time": "2026-11-24T11:35:01+0000",
+   "first_seen": "2026-12-10T13:07:33+00:00"
+  },
   "18151547824571792": {
    "id": "18151547824571792",
    "username": "yuliyazentsova",
@@ -118,10 +154,19 @@
    "timestamp": "2026-12-09T14:40:52+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18151547824571792",
-   "last_from": "yuliyazentsova",
+   "replies": [
+    {
+     "id": "18138225952672096",
+     "username": "fitness_savtsov",
+     "text": "Договорились, маленькие гантели пока откладываем на пенсию 😄",
+     "timestamp": "2026-12-10T04:21:55+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18138225952672096",
+   "last_from": "fitness_savtsov",
    "media_id": "18081729872460765",
    "permalink": "https://www.instagram.com/reel/DgpzHjST9MI/",
    "caption": "Маленькие гантели действительно могут растить мышцы не хуже тяжёлых — но только при двух условиях: подходы выполняются близко к мышечному от",
@@ -224,11 +269,19 @@
      "timestamp": "2026-12-09T16:07:54+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18002712168029420",
+     "username": "fitness_savtsov",
+     "text": "@plotkinmikhail Если так удобнее — вообще без проблем 🙂 А про профи: загугли или глянь на Ютубе «cable Y raise side delts» и, например, «John Meadows Y raise» или «Jared Feather cable Y raise» — многие профи делают Y-отведения на почти прямых руках, сгибают далеко не все.",
+     "timestamp": "2026-12-10T04:23:13+0000",
+     "like_count": 0,
+     "mine": true
     }
    ],
-   "need_reply": true,
-   "last_id": "17962472355319570",
-   "last_from": "plotkinmikhail",
+   "need_reply": false,
+   "last_id": "18002712168029420",
+   "last_from": "fitness_savtsov",
    "media_id": "17909372193352873",
    "permalink": "https://www.instagram.com/reel/DgrwyA0hJCP/",
    "caption": "Сгибать руки в отведениях с гантелями в сторону нет смысла: взяв вес тяжелее и согнув локти, ты укорачиваешь рычаг и получаешь ту же нагрузк",
@@ -304,11 +357,19 @@
      "timestamp": "2026-12-09T06:37:41+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18663282397009537",
+     "username": "fitness_savtsov",
+     "text": "@donkeyiaiaiaia Вот именно, тут всё от цели — марафонская форма реально нужна не всем 👍",
+     "timestamp": "2026-12-10T04:23:23+0000",
+     "like_count": 0,
+     "mine": true
     }
    ],
-   "need_reply": true,
-   "last_id": "17911283997670784",
-   "last_from": "donkeyiaiaiaia",
+   "need_reply": false,
+   "last_id": "18663282397009537",
+   "last_from": "fitness_savtsov",
    "media_id": "18133067125848180",
    "permalink": "https://www.instagram.com/reel/DgsEDs5pNxB/",
    "caption": "«Жиросжигающая зона» 120–130 — один из самых живучих мифов кардиозоны.",
