@@ -1,0 +1,66 @@
+# Сквозная аналитика (Сайт + Метрика + Вебмастер + ВК + слот YouTube) → stats/{site,vk,youtube}.json
+# Запускается 4 раза в сутки на публичном репо (Actions бесплатны без лимита минут).
+# В 21:17 НСК (14:17 UTC) шлёт короткую вечернюю сводку в Telegram (@bro_klod_bot).
+name: hq-stats
+on:
+  schedule:
+    - cron: '17 2,8,14,20 * * *'   # 09:17, 15:17, 21:17, 03:17 НСК
+  workflow_dispatch:
+    inputs:
+      send_digest:
+        description: 'Отправить сводку в Telegram после сбора'
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Проверить сбор без записи в репозиторий'
+        type: boolean
+        default: false
+concurrency:
+  group: hq-stats
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
+      - name: Сбор данных (Сайт, ВК, YouTube)
+        env:
+          YANDEX_TOKEN: ${{ secrets.YANDEX_TOKEN }}
+          VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_USER_TOKEN: ${{ secrets.VK_USER_TOKEN }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: |
+          python3 publisher/stats_site.py
+          python3 publisher/stats_vk.py
+          python3 publisher/stats_yt.py
+
+      - name: Зафиксировать свежие JSON в stats/
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats/site.json stats/vk.json stats/youtube.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "hq-stats: обновление сайта, ВК и YouTube"
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+              sleep 5
+            done
+          else
+            echo "изменений нет"
+          fi
+
+      - name: Вечерняя сводка в Telegram (21:17 НСК или по кнопке)
+        if: ${{ !inputs.dry_run && (inputs.send_digest || github.event.schedule == '17 14 * * *') }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          FORCE_SEND: ${{ inputs.send_digest && '1' || '0' }}
+        run: |
+          python3 publisher/hq_digest.py

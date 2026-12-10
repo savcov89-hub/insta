@@ -1,0 +1,1181 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-10T20:14:00+07:00",
+  "counter_id": "113764360",
+  "host": "fitness-savtsov.ru",
+  "goals_map": {
+    "start_view": 729282347,
+    "click_audit": 729283676,
+    "click_club": 729284716,
+    "click_trainers": 729285585,
+    "click_articles": 729286577,
+    "tg_audit": 729287756,
+    "tg_club": 729289031,
+    "tg_trainers": 729290522,
+    "home_hero": 729291816,
+    "article_cta": 729293145,
+    "article_mid": 729294604
+  },
+  "days": {
+    "2026-10-24": {
+      "visits": 6,
+      "users": 5
+    },
+    "2026-10-25": {
+      "visits": 3,
+      "users": 3
+    },
+    "2026-10-27": {
+      "visits": 9,
+      "users": 5
+    },
+    "2026-10-28": {
+      "visits": 4,
+      "users": 3
+    },
+    "2026-10-29": {
+      "visits": 4,
+      "users": 4
+    },
+    "2026-10-30": {
+      "visits": 6,
+      "users": 4
+    },
+    "2026-10-31": {
+      "visits": 4,
+      "users": 4
+    },
+    "2026-11-01": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-02": {
+      "visits": 3,
+      "users": 1
+    },
+    "2026-11-04": {
+      "visits": 3,
+      "users": 1
+    },
+    "2026-11-06": {
+      "visits": 5,
+      "users": 3
+    },
+    "2026-11-07": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-08": {
+      "visits": 9,
+      "users": 9
+    },
+    "2026-11-10": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-11": {
+      "visits": 3,
+      "users": 3
+    },
+    "2026-11-12": {
+      "visits": 3,
+      "users": 3
+    },
+    "2026-11-13": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-14": {
+      "visits": 3,
+      "users": 2
+    },
+    "2026-11-16": {
+      "visits": 7,
+      "users": 3
+    },
+    "2026-11-17": {
+      "visits": 5,
+      "users": 3
+    },
+    "2026-11-18": {
+      "visits": 2,
+      "users": 1
+    },
+    "2026-11-20": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-21": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-11-23": {
+      "visits": 4,
+      "users": 1
+    },
+    "2026-11-24": {
+      "visits": 4,
+      "users": 1
+    },
+    "2026-11-25": {
+      "visits": 6,
+      "users": 2
+    },
+    "2026-11-26": {
+      "visits": 4,
+      "users": 3
+    },
+    "2026-11-27": {
+      "visits": 13,
+      "users": 4
+    },
+    "2026-11-28": {
+      "visits": 6,
+      "users": 3
+    },
+    "2026-11-29": {
+      "visits": 5,
+      "users": 3
+    },
+    "2026-11-30": {
+      "visits": 3,
+      "users": 1
+    },
+    "2026-12-01": {
+      "visits": 14,
+      "users": 14
+    },
+    "2026-12-02": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-12-03": {
+      "visits": 24,
+      "users": 24
+    },
+    "2026-12-04": {
+      "visits": 6,
+      "users": 6
+    },
+    "2026-12-05": {
+      "visits": 7,
+      "users": 7
+    },
+    "2026-12-06": {
+      "visits": 1,
+      "users": 1
+    },
+    "2026-12-07": {
+      "visits": 3,
+      "users": 3
+    },
+    "2026-12-08": {
+      "visits": 4,
+      "users": 4
+    },
+    "2026-12-09": {
+      "visits": 2,
+      "users": 2
+    },
+    "2026-12-10": {
+      "visits": 11,
+      "users": 11,
+      "goals": {
+        "start_view": 1,
+        "click_articles": 1
+      }
+    }
+  },
+  "channels": {
+    "ig": {
+      "2026-11-08": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-11-10": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-11": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-13": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-17": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-20": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-26": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-27": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-10": {
+        "visits": 5,
+        "users": 5
+      }
+    },
+    "vk": {
+      "2026-12-10": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1,
+          "click_articles": 1
+        }
+      }
+    },
+    "yt": {},
+    "search": {
+      "2026-11-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-29": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-10": {
+        "visits": 1,
+        "users": 1
+      }
+    },
+    "search_yandex": {
+      "2026-11-29": {
+        "visits": 1,
+        "users": 1
+      }
+    },
+    "search_google": {
+      "2026-11-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-10": {
+        "visits": 1,
+        "users": 1
+      }
+    },
+    "direct": {
+      "2026-10-24": {
+        "visits": 5,
+        "users": 5
+      },
+      "2026-10-25": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-10-27": {
+        "visits": 5,
+        "users": 5
+      },
+      "2026-10-28": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-10-29": {
+        "visits": 4,
+        "users": 4
+      },
+      "2026-10-30": {
+        "visits": 4,
+        "users": 4
+      },
+      "2026-10-31": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-11-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-02": {
+        "visits": 2,
+        "users": 1
+      },
+      "2026-11-04": {
+        "visits": 2,
+        "users": 1
+      },
+      "2026-11-06": {
+        "visits": 4,
+        "users": 3
+      },
+      "2026-11-07": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-11-08": {
+        "visits": 5,
+        "users": 5
+      },
+      "2026-11-10": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-11": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-11-12": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-11-13": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-14": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-16": {
+        "visits": 7,
+        "users": 3
+      },
+      "2026-11-17": {
+        "visits": 4,
+        "users": 2
+      },
+      "2026-11-18": {
+        "visits": 2,
+        "users": 1
+      },
+      "2026-11-20": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-11-21": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-11-23": {
+        "visits": 4,
+        "users": 1
+      },
+      "2026-11-24": {
+        "visits": 4,
+        "users": 1
+      },
+      "2026-11-25": {
+        "visits": 6,
+        "users": 2
+      },
+      "2026-11-26": {
+        "visits": 2,
+        "users": 1
+      },
+      "2026-11-27": {
+        "visits": 11,
+        "users": 2
+      },
+      "2026-11-28": {
+        "visits": 6,
+        "users": 3
+      },
+      "2026-11-29": {
+        "visits": 4,
+        "users": 2
+      },
+      "2026-11-30": {
+        "visits": 3,
+        "users": 1
+      },
+      "2026-12-01": {
+        "visits": 11,
+        "users": 11
+      },
+      "2026-12-02": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-12-03": {
+        "visits": 22,
+        "users": 22
+      },
+      "2026-12-04": {
+        "visits": 6,
+        "users": 6
+      },
+      "2026-12-05": {
+        "visits": 7,
+        "users": 7
+      },
+      "2026-12-06": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-07": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-12-08": {
+        "visits": 4,
+        "users": 4
+      },
+      "2026-12-09": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-12-10": {
+        "visits": 4,
+        "users": 4
+      }
+    },
+    "referral": {
+      "2026-12-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-03": {
+        "visits": 2,
+        "users": 2
+      }
+    }
+  },
+  "sources_30d": [
+    {
+      "source_id": "direct",
+      "source": "Direct traffic",
+      "engine_id": null,
+      "engine": null,
+      "visits": 125,
+      "users": 79,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.instagram",
+      "engine": "instagram.com",
+      "visits": 8,
+      "users": 8,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "internal",
+      "source": "Internal traffic",
+      "engine_id": null,
+      "engine": null,
+      "visits": 5,
+      "users": 3,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.facebook",
+      "engine": "Facebook",
+      "visits": 4,
+      "users": 4,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.spros.work",
+      "engine": "spros.work",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.addcatalogs.manyweb.ru",
+      "engine": "addcatalogs.manyweb.ru",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.yandex",
+      "engine": "Yandex",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.google",
+      "engine": "Google",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.vkontakte",
+      "engine": "VK",
+      "visits": 1,
+      "users": 1,
+      "start_view": 1,
+      "tg_clicks": 0
+    }
+  ],
+  "sources_all": [
+    {
+      "source_id": "direct",
+      "source": "Direct traffic",
+      "engine_id": null,
+      "engine": null,
+      "visits": 168,
+      "users": 108,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "internal",
+      "source": "Internal traffic",
+      "engine_id": null,
+      "engine": null,
+      "visits": 19,
+      "users": 4,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.instagram",
+      "engine": "instagram.com",
+      "visits": 11,
+      "users": 11,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.facebook",
+      "engine": "Facebook",
+      "visits": 5,
+      "users": 5,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.spros.work",
+      "engine": "spros.work",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.google",
+      "engine": "Google",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.addcatalogs.manyweb.ru",
+      "engine": "addcatalogs.manyweb.ru",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.yandex",
+      "engine": "Yandex",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.vkontakte",
+      "engine": "VK",
+      "visits": 1,
+      "users": 1,
+      "start_view": 1,
+      "tg_clicks": 0
+    }
+  ],
+  "pages_30d": [
+    {
+      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
+      "visits": 83,
+      "users": 53,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/",
+      "visits": 30,
+      "users": 25,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/",
+      "visits": 4,
+      "users": 4,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/#obo-mne",
+      "visits": 3,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
+      "visits": 3,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/plato-v-trenirovkah-chto-delat/",
+      "visits": 2,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/vypady-tehnika-vypolneniya-vybor-varianta/",
+      "visits": 2,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/assets/tasks-home-v2.png",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/kurs/?b=15.b3705385710b",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/seo-nonexistent-check-20261116/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-oroUlwD3WBkhkQmcE8ZH_gFAEwC4t5HmItQgKNL23zqDAvROw-BU7WO4qiQ_aem_hpPf0JfVmXSvNlvtRzaSQg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8NutMpUJNl3NvZqauwCWLk4KwUVArmOnpz4ozWkWB-zdVXZzusdyzSHweC8A_aem__R5m9JmYDBSab7JjCyD6Pw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9FMsxifQ2K3DTHpBNoNONtLy2NqBIQhuLRkpXatE5pdeMyhuImDHz4XypXBQ_aem_O97Yu6mxwLYjhwR7vCkmSQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_nfq1JcZdmbcABQONWv-I1H3cv48LXfY3ASj83O9qj7joJqbPDz8OLf3VhmQ_aem_UsXg1W33dmW6aQMZpMiFxQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlE9KUDzkvpdBD42nVKzc2OhngLYHENzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeJDkF14Nn576TPOhDlDvWx9cYpj0ecWnd34f4I6XYKenD_KLZnovg6kTfw5w_aem_Vt1Cusmu3PRu35j5D-oYmA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk",
+      "visits": 1,
+      "users": 1,
+      "start_view": 1,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/razminka-pered-silovoy-trenirovkoy/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/rumynskaya-tyaga-tehnika/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEf5-J4vhqyE2mSwz0aKy2qS4P6SE9zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeIDD80niIsy7Cn85PNTeNfS3boe_UVI3LavWC40LJa1Vkv7rVrzp--fPImrg_aem_LEHBTEayZLNWe9PEcutMlQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEm1Q88yZR69zXNnbydkUB2g6xiZpRzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeS1iHwJeJ_MMeS3XY5Z9UCdSMvxzY0pKEoPMZCh2B396HKcMFCxREX6f5b3g_aem_8mIOkyr7FOCvyVNt868jPQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadCi5XsrLoO6iFZ7W4SmHhSKvcE8LIJxJzbeHFnk9Q80PnkJ3YsIFfUwBh7vw_aem_G1aVN7pHyYWKiNzkwcrKoA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaerCF8edFgBtom84iF48pmXjKtEceDg8qSE4Ccq_KGI90rDVqLWVsr9cfP4sw_aem_Dh2_S1JQzT1K4q4Sm_QMjg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeyzi69OUDPAc3YHoM2Sd-QZMY4k9bKYEpfQk_KYyZ3xxBWxFqAjiNfGf8zPA_aem_zBSZFOO2KGKnqOFNtignPA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaf4DAljqrIYxHe5GVvw3n11cXnfHsEtGlWBrl7ny_4KA_CpKLoBx677CxU0Wg_aem_-fXz1OxRgDlPLSBsSqY79w",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafz6UXIlXG5tAVNhbfPd_kDGahGceYh-B1ntthFY9AGwssNJiWjxyS9vDyLUg_aem_7wvQy3-XkCBlDbX0KWjezA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    }
+  ],
+  "pages_all": [
+    {
+      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
+      "visits": 83,
+      "users": 53,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/",
+      "visits": 69,
+      "users": 51,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/",
+      "visits": 6,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/",
+      "visits": 6,
+      "users": 6,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/#obo-mne",
+      "visits": 4,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
+      "visits": 3,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/kurs/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/plato-v-trenirovkah-chto-delat/",
+      "visits": 2,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/reabilitaciya-posle-travmy-kolena/",
+      "visits": 2,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/vypady-tehnika-vypolneniya-vybor-varianta/",
+      "visits": 2,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9wolINDyosWdCRQZ-5UU2p2uyYJOFFJ7Yb6q7P5ractemfZk6TSPHgoq6sog_aem_X3KcN1jgiPnO2m-X5SLf2A",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/assets/tasks-home-v2.png",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/kurs/?b=15.b3705385710b",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/seo-nonexistent-check-20261116/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-oroUlwD3WBkhkQmcE8ZH_gFAEwC4t5HmItQgKNL23zqDAvROw-BU7WO4qiQ_aem_hpPf0JfVmXSvNlvtRzaSQg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8NutMpUJNl3NvZqauwCWLk4KwUVArmOnpz4ozWkWB-zdVXZzusdyzSHweC8A_aem__R5m9JmYDBSab7JjCyD6Pw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9FMsxifQ2K3DTHpBNoNONtLy2NqBIQhuLRkpXatE5pdeMyhuImDHz4XypXBQ_aem_O97Yu6mxwLYjhwR7vCkmSQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_nfq1JcZdmbcABQONWv-I1H3cv48LXfY3ASj83O9qj7joJqbPDz8OLf3VhmQ_aem_UsXg1W33dmW6aQMZpMiFxQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlE9KUDzkvpdBD42nVKzc2OhngLYHENzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeJDkF14Nn576TPOhDlDvWx9cYpj0ecWnd34f4I6XYKenD_KLZnovg6kTfw5w_aem_Vt1Cusmu3PRu35j5D-oYmA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk",
+      "visits": 1,
+      "users": 1,
+      "start_view": 1,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/bolit-koleno-posle-prisedaniy/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/bolit-spina-posle-trenirovki/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/deficit-kaloriy-menyu-na-nedelyu/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/diastaz-uprazhneniya-posle-rodov/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/kak-ispravit-osanku-u-vzroslogo/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/nabor-myshechnoy-massy-dlya-muzhchin/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/razminka-pered-silovoy-trenirovkoy/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/rumynskaya-tyaga-tehnika/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEdLQxgSHQ-NdD68xonQxYS1M60UOZzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAac-MfAhZUOmqo5lFgGumAthE01-Zx_6xEOmXOm_1jpbrEqDLNG79DqwMI5NWw_aem_h1smm9hGjak7-g0qVS9BIg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEf5-J4vhqyE2mSwz0aKy2qS4P6SE9zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeIDD80niIsy7Cn85PNTeNfS3boe_UVI3LavWC40LJa1Vkv7rVrzp--fPImrg_aem_LEHBTEayZLNWe9PEcutMlQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEm1Q88yZR69zXNnbydkUB2g6xiZpRzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeS1iHwJeJ_MMeS3XY5Z9UCdSMvxzY0pKEoPMZCh2B396HKcMFCxREX6f5b3g_aem_8mIOkyr7FOCvyVNt868jPQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAac1a6sPQqVV1v1uroNgax9-pfYmXecZjt59Z-GbOVrDj1n9vn3bipjraDHa5Q_aem_ZsNtvb6f1tmlszg071jizQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbabnvzKIeVJCrVeTt6RAxliajcSon7mHGSOGTmQ35PWLCvDXNjT1rIgwtHQ_aem_Tsf1mk91KLWYR-F9RA29Kw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadCi5XsrLoO6iFZ7W4SmHhSKvcE8LIJxJzbeHFnk9Q80PnkJ3YsIFfUwBh7vw_aem_G1aVN7pHyYWKiNzkwcrKoA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaerCF8edFgBtom84iF48pmXjKtEceDg8qSE4Ccq_KGI90rDVqLWVsr9cfP4sw_aem_Dh2_S1JQzT1K4q4Sm_QMjg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeyzi69OUDPAc3YHoM2Sd-QZMY4k9bKYEpfQk_KYyZ3xxBWxFqAjiNfGf8zPA_aem_zBSZFOO2KGKnqOFNtignPA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaf4DAljqrIYxHe5GVvw3n11cXnfHsEtGlWBrl7ny_4KA_CpKLoBx677CxU0Wg_aem_-fXz1OxRgDlPLSBsSqY79w",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafz6UXIlXG5tAVNhbfPd_kDGahGceYh-B1ntthFY9AGwssNJiWjxyS9vDyLUg_aem_7wvQy3-XkCBlDbX0KWjezA",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    }
+  ],
+  "webmaster": {
+    "status": "waiting_index",
+    "host": "fitness-savtsov.ru",
+    "host_id": "https:fitness-savtsov.ru:443",
+    "verified": true,
+    "note": "Сайт подтверждён, ждёт первичной прогрузки данных в Яндекс Вебмастере"
+  }
+}

@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Штаб">
+<title>Штаб · Сквозная аналитика</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#e8513a">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f9f9f7; --panel: #fcfcfb; --fg: #0b0b0b; --fg2: #52514e; --muted: #77756f;
+  --line: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,.10); --wash: #f0efec;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #6c5ce7; --gray: #b8b6ae;
+  --up: #006300; --down: #b8382b; --warn: #9a6512; --warn-bg: #f9eed8;
+  --tip-bg: #0b0b0b; --tip-fg: #f0efec;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d0d0d; --panel: #1a1a19; --fg: #f0efec; --fg2: #c3c2b7; --muted: #8f8d86;
+    --line: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,.10); --wash: #232321;
+    --s1: #3987e5; --s2: #e67443; --s3: #22b882; --s4: #8d7ff0; --gray: #55544f;
+    --up: #2ec25c; --down: #ef8a7d; --warn: #e3b25e; --warn-bg: #382c17;
+    --tip-bg: #f0efec; --tip-fg: #0b0b0b;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--s1); }
+button { font: inherit; color: inherit; }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 12px 16px calc(44px + env(safe-area-inset-bottom)); }
+.top { display: flex; align-items: center; gap: 8px; padding: 6px 0 10px; flex-wrap: wrap; }
+.top h1 { font-size: 21px; margin: 0; flex: 1; min-width: 210px; letter-spacing: -.01em; }
+.top .sub { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+.nav { display: flex; gap: 6px; }
+.nav a { font-size: 13px; text-decoration: none; border: 1px solid var(--line); border-radius: 10px;
+  padding: 8px 11px; background: var(--panel); color: var(--fg); white-space: nowrap; font-weight: 500; }
+.nav a.cur { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.filters { display: flex; gap: 4px; background: var(--wash); padding: 4px; border-radius: 12px; margin: 4px 0 14px; overflow-x: auto; }
+.filters button { flex: 1; min-width: 68px; border: 0; background: transparent; border-radius: 9px; height: 36px;
+  cursor: pointer; color: var(--fg2); white-space: nowrap; padding: 0 8px; font-size: 14px; }
+.filters button[aria-pressed="true"] { background: var(--panel); color: var(--fg); font-weight: 600; box-shadow: 0 0 0 1px var(--ring); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-bottom: 14px; }
+.tile { background: var(--panel); border: 1px solid var(--ring); border-radius: 12px; padding: 10px 12px; }
+.tile .l { font-size: 12.5px; color: var(--fg2); }
+.tile .v { font-size: 26px; font-weight: 650; line-height: 1.15; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.tile .d.up { color: var(--up); } .tile .d.down { color: var(--down); }
+.tile.accent { border-color: color-mix(in srgb, var(--s2) 45%, var(--ring)); }
+.card { background: var(--panel); border: 1px solid var(--ring); border-radius: 14px; padding: 14px 14px 12px; margin-bottom: 14px; }
+.card h2 { font-size: 17px; margin: 0 0 2px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.card h2 a { font-size: 13px; font-weight: 500; text-decoration: none; }
+.card .hint { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+.two { display: grid; grid-template-columns: 1fr; gap: 0 14px; }
+@media (min-width: 820px) { .two { grid-template-columns: 1fr 1fr; } }
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -14px; padding: 0 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { padding: 8px 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+th { font-weight: 600; color: var(--fg2); font-size: 12.5px; }
+th:first-child, td:first-child { text-align: left; }
+td.wrapcell { white-space: normal; min-width: 170px; max-width: 300px; }
+tr.total td { font-weight: 650; border-top: 1px solid var(--axis); border-bottom: 0; }
+.ch-dot { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 7px; vertical-align: 0; }
+.pill { display: inline-block; font-size: 11.5px; padding: 2px 7px; border-radius: 999px; background: var(--wash); color: var(--fg2); font-weight: 500; }
+.pill.warn { background: var(--warn-bg); color: var(--warn); }
+.pill.ok { background: color-mix(in srgb, var(--s3) 18%, transparent); color: var(--up); }
+.insight { background: var(--wash); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; margin-top: 10px; color: var(--fg2); }
+.insight b { color: var(--fg); }
+.fbar-list { display: flex; flex-direction: column; gap: 10px; }
+.fbar-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; }
+.fbar-name { font-weight: 600; font-size: 14px; }
+.fbar-name span { font-weight: 400; color: var(--muted); font-size: 12.5px; margin-left: 6px; }
+.fbar-nums { font-size: 13px; color: var(--fg2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fbar-nums b { color: var(--fg); }
+.fbar-track { grid-column: 1 / -1; height: 8px; border-radius: 999px; background: var(--wash); overflow: hidden; display: flex; gap: 2px; }
+.fbar-fill { height: 100%; border-radius: 999px; }
+.mini-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--fg2); }
+.mini-chip { background: var(--wash); border-radius: 8px; padding: 5px 9px; }
+.mini-chip b { color: var(--fg); font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--fg2); margin: 0 0 6px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart text { fill: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .grid { stroke: var(--line); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .base { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .hit { fill: transparent; cursor: default; }
+.tip { position: fixed; z-index: 10; pointer-events: none; background: var(--tip-bg); color: var(--tip-fg);
+  border-radius: 8px; padding: 7px 9px; font-size: 13px; line-height: 1.35; max-width: 270px; opacity: 0; transition: opacity .08s; }
+.tip.on { opacity: 1; }
+.tip .t { opacity: .75; font-size: 12px; margin-bottom: 2px; }
+.tip .r { display: flex; align-items: center; gap: 6px; }
+.tip .r i { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.tip b { font-variant-numeric: tabular-nums; }
+.note { font-size: 12.5px; color: var(--muted); margin: 8px 0 0; }
+.empty { color: var(--muted); font-size: 13.5px; padding: 8px 0; }
+.statusbox { background: var(--wash); border-radius: 10px; padding: 11px 12px; font-size: 13.5px; }
+.statusbox p { margin: 4px 0 0; color: var(--fg2); font-size: 13px; }
+details.card summary { cursor: pointer; font-weight: 600; font-size: 15px; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+details.card summary::after { content: "▾"; color: var(--muted); }
+details.card[open] summary::after { content: "▴"; }
+details.card[open] summary { margin-bottom: 10px; }
+#banner:not(:empty) { background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 9px 12px; margin-bottom: 12px; font-size: 13.5px; }
+.foot { font-size: 12px; color: var(--muted); margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Штаб · Сквозная аналитика <span class="sub" id="updated">загружаю…</span></h1>
+    <nav class="nav" aria-label="Разделы">
+      <a href="hq.html" class="cur">Штаб</a>
+      <a href="stats.html">Instagram*</a>
+      <a href="./">Календарь</a>
+    </nav>
+  </header>
+
+  <div id="banner"></div>
+
+  <nav class="filters" aria-label="Период">
+    <button data-p="test" aria-pressed="false">Тест с 10.12</button>
+    <button data-p="7" aria-pressed="false">7 дней</button>
+    <button data-p="14" aria-pressed="false">14 дней</button>
+    <button data-p="30" aria-pressed="true">30 дней</button>
+    <button data-p="0" aria-pressed="false">Всё</button>
+  </nav>
+
+  <main>
+    <section class="tiles" id="kpi"></section>
+
+    <section class="card">
+      <h2>Сквозная таблица по каналам <span class="pill" id="period-badge">30 дней</span></h2>
+      <p class="hint">Откуда приходит внимание → кто переходит на сайт и `/start/` → кто доходит до клика в Telegram.</p>
+      <div class="tablewrap"><table id="t-channels"></table></div>
+      <div class="insight" id="channel-insight"></div>
+    </section>
+
+    <section class="card">
+      <h2>Тест форматов на <code>/start/</code> <a href="https://fitness-savtsov.ru/start/" target="_blank" rel="noopener">Открыть страницу ↗</a></h2>
+      <p class="hint">Сравнение интереса к 3 платным продуктам и контрольной кнопке «Просто статьи» за выбранный период.</p>
+      <div class="fbar-list" id="funnel-bars"></div>
+      <div class="mini-row" id="site-cta-row"></div>
+    </section>
+
+    <section class="card">
+      <h2>Визиты сайта и воронка по дням</h2>
+      <p class="hint">Столбцы — визиты на fitness-savtsov.ru по каналам. Оранжевые точки сверху — дни с открытиями /start/.</p>
+      <div class="legend" id="l-site-days"></div>
+      <div class="chart" id="c-site-days"></div>
+    </section>
+
+    <div class="two">
+      <section class="card">
+        <h2>Instagram* <a href="stats.html">Детально →</a></h2>
+        <p class="hint" id="ig-sub">Просмотры аккаунта по дням и лучшие Reels за период.</p>
+        <div class="chart" id="c-ig"></div>
+        <div class="tablewrap" style="margin-top:10px"><table id="t-reels"></table></div>
+      </section>
+
+      <section class="card">
+        <h2>Сайт и SEO <a href="https://fitness-savtsov.ru" target="_blank" rel="noopener">fitness-savtsov.ru ↗</a></h2>
+        <p class="hint">Яндекс Вебмастер, переходы из поиска и лучшие страницы по трафику/CTA.</p>
+        <div id="wm-box"></div>
+        <div class="tablewrap" style="margin-top:10px"><table id="t-pages"></table></div>
+      </section>
+    </div>
+
+    <div class="two">
+      <section class="card">
+        <h2>ВКонтакте <a href="https://vk.ru/savtsov_m" target="_blank" rel="noopener">vk.ru/savtsov_m ↗</a></h2>
+        <p class="hint">Подписчики паблика, переходы <code>?s=vk</code> на сайт и VK Клипы.</p>
+        <div id="vk-box"></div>
+      </section>
+
+      <section class="card">
+        <h2>YouTube <span class="pill" id="yt-pill">проверяю…</span></h2>
+        <p class="hint">Канал <code>UC-WLQm8foSSQ_RWp2qGdE6Q</code> — готов к автоподключению после разблокировки.</p>
+        <div id="yt-box"></div>
+      </section>
+    </div>
+
+    <details class="card">
+      <summary>Все источники Яндекс Метрики (сырая разбивка)</summary>
+      <div class="tablewrap"><table id="t-sources"></table></div>
+    </details>
+  </main>
+
+  <p class="foot">Обновляется автоматически через GitHub Actions (публичный репо <code>savcov89-hub/insta</code> — 0 ₽, без лимита минут, Cloudflare не расходуется). Время — новосибирское.<br>* Instagram принадлежит Meta, признанной в России экстремистской организацией.</p>
+</div>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+  var qs = new URLSearchParams(location.search);
+  var BRANCH = qs.get('branch') || 'main';
+  var RAW = qs.get('raw') || ('https://raw.githubusercontent.com/savcov89-hub/insta/' + BRANCH + '/');
+  var NSK = 7 * 3600e3, DAY = 864e5;
+  var TEST_START = '2026-12-10';
+  var D = {};
+  var period = '30';
+  try { var saved = localStorage.getItem('hq:period'); if (saved) period = saved; } catch (e) {}
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs, text) {
+    var e = document.createElementNS(SVGNS, tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  var nf = new Intl.NumberFormat('ru-RU');
+  function num(v) { return v == null || isNaN(v) ? '—' : nf.format(Math.round(v)); }
+  function compact(v) {
+    if (v == null || isNaN(v)) return '—';
+    var a = Math.abs(v);
+    if (a >= 1e6) return (v / 1e6).toFixed(a >= 1e7 ? 0 : 1).replace('.', ',') + ' млн';
+    if (a >= 1e4) return Math.round(v / 1e3) + ' тыс';
+    return nf.format(Math.round(v));
+  }
+  function pct(a, b) {
+    if (!b) return '—';
+    var v = (a / b) * 100;
+    return (v < 10 ? v.toFixed(1) : Math.round(v)).toString().replace('.', ',') + '%';
+  }
+  var MONTHS = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+  function dKey(ms) { return new Date(ms + NSK).toISOString().slice(0, 10); }
+  function dShort(key) {
+    var p = String(key).split('-');
+    return (+p[2]) + ' ' + MONTHS[(+p[1]) - 1];
+  }
+  function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+  function niceMax(v) {
+    if (v <= 0) return 1;
+    var e = Math.pow(10, Math.floor(Math.log10(v))), f = v / e;
+    return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * e;
+  }
+
+  function cutoffKey() {
+    if (period === '0') return '2000-01-01';
+    if (period === 'test') return TEST_START;
+    return dKey(Date.now() - (+period - 1) * DAY);
+  }
+  function periodLabel() {
+    if (period === 'test') return 'Тест с 10 дек';
+    if (period === '0') return 'Всё время';
+    return period + ' дней';
+  }
+
+  var tip = $('tip');
+  function showTip(ev, title, rows) {
+    tip.textContent = '';
+    tip.appendChild(el('div', { class: 't' }, title));
+    rows.forEach(function (r) {
+      var row = el('div', { class: 'r' });
+      if (r.color) { var i = el('i'); i.style.background = r.color; row.appendChild(i); }
+      row.appendChild(el('b', null, r.value));
+      if (r.label) row.appendChild(el('span', null, r.label));
+      tip.appendChild(row);
+    });
+    tip.classList.add('on');
+    var x = ev.clientX, y = ev.clientY;
+    if (x == null) { var b = ev.target.getBoundingClientRect(); x = b.left + b.width / 2; y = b.top; }
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.min(Math.max(8, x + 12), window.innerWidth - w - 8) + 'px';
+    tip.style.top = (y - h - 12 < 8 ? y + 16 : y - h - 12) + 'px';
+  }
+  function hideTip() { tip.classList.remove('on'); }
+  document.addEventListener('scroll', hideTip, { passive: true });
+
+  function getJSON(path) {
+    return fetch(RAW + path, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) return null;
+      return r.json();
+    }).catch(function () { return null; });
+  }
+
+  function sumSiteDays(map, cut) {
+    var out = { visits: 0, users: 0, goals: {} };
+    Object.keys(map || {}).forEach(function (k) {
+      if (k < cut) return;
+      var d = map[k] || {};
+      out.visits += d.visits || 0;
+      out.users += d.users || 0;
+      var g = d.goals || {};
+      Object.keys(g).forEach(function (gk) { out.goals[gk] = (out.goals[gk] || 0) + (g[gk] || 0); });
+    });
+    out.tg = (out.goals.tg_audit || 0) + (out.goals.tg_club || 0) + (out.goals.tg_trainers || 0);
+    out.paidClicks = (out.goals.click_audit || 0) + (out.goals.click_club || 0) + (out.goals.click_trainers || 0);
+    return out;
+  }
+
+  function drawStackedDays(box, keys, rows, series) {
+    box.textContent = '';
+    if (!keys.length) { box.appendChild(el('div', { class: 'empty' }, 'За выбранный период данных нет.')); return; }
+    var W = Math.max(280, box.clientWidth || 600), Hh = 185, padL = 34, padR = 8, padT = 16, padB = 22;
+    var maxV = 0;
+    rows.forEach(function (r) {
+      var s = series.reduce(function (a, c) { return a + (r[c.key] || 0); }, 0);
+      if (s > maxV) maxV = s;
+    });
+    var top = niceMax(maxV);
+    var pw = W - padL - padR, ph = Hh - padT - padB;
+    var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + Hh, height: Hh });
+    [0, 0.5, 1].forEach(function (f) {
+      var y = padT + ph * (1 - f);
+      svg.appendChild(sv('line', { class: f ? 'grid' : 'base', x1: padL, x2: W - padR, y1: y, y2: y }));
+      svg.appendChild(sv('text', { x: padL - 6, y: y + 4, 'text-anchor': 'end' }, compact(top * f)));
+    });
+    var step = pw / keys.length;
+    var bw = Math.max(3, Math.min(26, step * 0.72));
+    var labelEvery = Math.max(1, Math.ceil(keys.length / Math.floor(pw / 54)));
+    keys.forEach(function (k, i) {
+      var r = rows[i];
+      var cx = padL + step * (i + 0.5);
+      var yCur = padT + ph;
+      series.forEach(function (s) {
+        var v = r[s.key] || 0;
+        if (!v) return;
+        var bh = (v / top) * ph;
+        yCur -= bh;
+        svg.appendChild(sv('rect', { x: cx - bw / 2, y: yCur, width: bw, height: Math.max(1, bh), rx: 2, fill: s.color }));
+      });
+      if (r.start_view > 0) {
+        svg.appendChild(sv('circle', { cx: cx, cy: Math.max(padT - 4, yCur - 7), r: 4, fill: css('--s2'), stroke: css('--panel'), 'stroke-width': 1.5 }));
+      }
+      if (i % labelEvery === 0 || i === keys.length - 1) {
+        svg.appendChild(sv('text', { x: cx, y: Hh - 5, 'text-anchor': 'middle' }, dShort(k)));
+      }
+      var hit = sv('rect', { class: 'hit', x: padL + step * i, y: padT - 10, width: step, height: ph + 14 });
+      hit.addEventListener('pointerenter', function (ev) {
+        var tRows = [{ value: num(r.total), label: 'визитов всего' }];
+        series.forEach(function (s) {
+          if (r[s.key]) tRows.push({ color: s.color, value: num(r[s.key]), label: s.label });
+        });
+        if (r.start_view) tRows.push({ color: css('--s2'), value: num(r.start_view), label: 'открыли /start/' });
+        if (r.tg) tRows.push({ color: css('--up'), value: num(r.tg), label: 'клики в TG' });
+        showTip(ev, dShort(k), tRows);
+      });
+      hit.addEventListener('pointerleave', hideTip);
+      svg.appendChild(hit);
+    });
+    box.appendChild(svg);
+  }
+
+  function drawSimpleBars(box, items, color, unitLabel) {
+    box.textContent = '';
+    if (!items.length) { box.appendChild(el('div', { class: 'empty' }, 'Пока нет данных за период.')); return; }
+    var W = Math.max(260, box.clientWidth || 420), Hh = 140, padL = 38, padR = 6, padT = 10, padB = 22;
+    var maxV = Math.max.apply(null, items.map(function (x) { return x.v || 0; })) || 1;
+    var top = niceMax(maxV);
+    var pw = W - padL - padR, ph = Hh - padT - padB;
+    var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + Hh, height: Hh });
+    [0, 0.5, 1].forEach(function (f) {
+      var y = padT + ph * (1 - f);
+      svg.appendChild(sv('line', { class: f ? 'grid' : 'base', x1: padL, x2: W - padR, y1: y, y2: y }));
+      svg.appendChild(sv('text', { x: padL - 6, y: y + 4, 'text-anchor': 'end' }, compact(top * f)));
+    });
+    var step = pw / items.length;
+    var bw = Math.max(3, Math.min(20, step * 0.7));
+    var labelEvery = Math.max(1, Math.ceil(items.length / Math.floor(pw / 54)));
+    items.forEach(function (it, i) {
+      var cx = padL + step * (i + 0.5);
+      var bh = ((it.v || 0) / top) * ph;
+      svg.appendChild(sv('rect', { x: cx - bw / 2, y: padT + ph - bh, width: bw, height: Math.max(1, bh), rx: 2, fill: color }));
+      if (i % labelEvery === 0 || i === items.length - 1) {
+        svg.appendChild(sv('text', { x: cx, y: Hh - 5, 'text-anchor': 'middle' }, dShort(it.k)));
+      }
+      var hit = sv('rect', { class: 'hit', x: padL + step * i, y: padT, width: step, height: ph });
+      hit.addEventListener('pointerenter', function (ev) {
+        showTip(ev, dShort(it.k), [{ color: color, value: num(it.v), label: unitLabel }]);
+      });
+      hit.addEventListener('pointerleave', hideTip);
+      svg.appendChild(hit);
+    });
+    box.appendChild(svg);
+  }
+
+  function render() {
+    var cut = cutoffKey();
+    $('period-badge').textContent = periodLabel();
+    document.querySelectorAll('.filters button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.p === period ? 'true' : 'false');
+    });
+
+    var site = D.site || {};
+    var reels = D.reels || {};
+    var acc = D.account || {};
+    var vk = D.vk || {};
+    var yt = D.yt || {};
+
+    // Site totals & channels
+    var allS = sumSiteDays(site.days, cut);
+    var ch = site.channels || {};
+    var igS = sumSiteDays(ch.ig, cut);
+    var vkS = sumSiteDays(ch.vk, cut);
+    var ytS = sumSiteDays(ch.yt, cut);
+    var srS = sumSiteDays(ch.search, cut);
+    var srYa = sumSiteDays(ch.search_yandex, cut);
+    var srGo = sumSiteDays(ch.search_google, cut);
+    var dirS = sumSiteDays(ch.direct, cut);
+    var otherVisits = Math.max(0, allS.visits - igS.visits - vkS.visits - ytS.visits - srS.visits);
+    var otherSV = Math.max(0, (allS.goals.start_view || 0) - (igS.goals.start_view || 0) - (vkS.goals.start_view || 0) - (ytS.goals.start_view || 0) - (srS.goals.start_view || 0));
+    var otherTG = Math.max(0, allS.tg - igS.tg - vkS.tg - ytS.tg - srS.tg);
+
+    // IG metrics
+    var igDaysKeys = Object.keys(acc.days || {}).filter(function (k) { return k >= cut; }).sort();
+    var igViews = igDaysKeys.reduce(function (a, k) { return a + ((acc.days[k] || {}).views || 0); }, 0);
+    var igProfileViews = igDaysKeys.reduce(function (a, k) { return a + ((acc.days[k] || {}).profile_views || 0); }, 0);
+    var igSubs = (reels.account && reels.account.followers_count) || null;
+
+    // VK metrics
+    var vkSubs = (vk.group && vk.group.members_count != null) ? vk.group.members_count : null;
+    var vkDaysKeys = Object.keys(vk.days || {}).filter(function (k) { return k >= cut; }).sort();
+    var vkReach = vkDaysKeys.length ? vkDaysKeys.reduce(function (a, k) { return a + ((vk.days[k] || {}).reach || 0); }, 0) : null;
+
+    // YT metrics
+    var ytActive = yt.status === 'active';
+    var ytSubs = ytActive ? yt.subscribers : null;
+    var ytViews = ytActive ? yt.views_total : null;
+
+    // KPI tiles
+    var totalViews = igViews + (vkReach || 0);
+    var totalSubs = (igSubs || 0) + (vkSubs || 0) + (ytSubs || 0);
+    var svCount = allS.goals.start_view || 0;
+    var kpi = $('kpi');
+    kpi.textContent = '';
+    [
+      { l: 'Просмотры (IG + VK)', v: compact(totalViews), d: 'В профиль IG: ' + num(igProfileViews) },
+      { l: 'Подписчики всего', v: num(totalSubs), d: 'IG ' + num(igSubs) + ' · VK ' + num(vkSubs) + (ytActive ? ' · YT ' + num(ytSubs) : '') },
+      { l: 'Визиты на сайт', v: num(allS.visits), d: 'Уник: ' + num(allS.users) + ' · Поиск: ' + num(srS.visits) },
+      { l: 'Открыли /start/', v: num(svCount), d: pct(svCount, allS.visits) + ' от визитов сайта', cls: svCount ? 'accent' : '' },
+      { l: 'Выбрали платный формат', v: num(allS.paidClicks), d: '«Просто статьи»: ' + num(allS.goals.click_articles || 0) },
+      { l: 'Заявки (клики в TG)', v: num(allS.tg), d: 'CR из /start/: ' + pct(allS.tg, svCount), cls: allS.tg ? 'accent' : '' },
+    ].forEach(function (t) {
+      var box = el('div', { class: 'tile' + (t.cls ? ' ' + t.cls : '') });
+      box.appendChild(el('div', { class: 'l' }, t.l));
+      box.appendChild(el('div', { class: 'v' }, t.v));
+      box.appendChild(el('div', { class: 'd' }, t.d));
+      kpi.appendChild(box);
+    });
+
+    // Cross-channel table
+    var tbl = $('t-channels');
+    tbl.textContent = '';
+    var thead = el('thead'), hr = el('tr');
+    ['Канал', 'Подписчики', 'Просмотры / охват', 'Визиты', '/start/', 'Клики в TG', 'CR в TG'].forEach(function (h) {
+      hr.appendChild(el('th', null, h));
+    });
+    thead.appendChild(hr);
+    tbl.appendChild(thead);
+    var tb = el('tbody');
+    var rowsCh = [
+      { name: 'Instagram*', color: css('--s1'), subs: num(igSubs), reach: compact(igViews), visits: igS.visits, sv: igS.goals.start_view || 0, tg: igS.tg },
+      { name: 'ВКонтакте (savtsov_m)', color: css('--s4'), subs: num(vkSubs), reach: vkReach != null ? compact(vkReach) : 'ключ группы', visits: vkS.visits, sv: vkS.goals.start_view || 0, tg: vkS.tg },
+      { name: 'Поиск (Яндекс ' + srYa.visits + ' + Google ' + srGo.visits + ')', color: css('--s3'), subs: '—', reach: (site.webmaster && site.webmaster.status === 'ok') ? (num(site.webmaster.searchable_pages) + ' стр.') : 'ждёт индекс', visits: srS.visits, sv: srS.goals.start_view || 0, tg: srS.tg },
+      { name: 'Прямые, статьи и прочие', color: css('--gray'), subs: '—', reach: '—', visits: otherVisits, sv: otherSV, tg: otherTG },
+      { name: 'YouTube', color: css('--s2'), subs: ytActive ? num(ytSubs) : 'апелляция', reach: ytActive ? compact(ytViews) : 'кейс 8-8914000042603', visits: ytS.visits, sv: ytS.goals.start_view || 0, tg: ytS.tg },
+    ];
+    rowsCh.forEach(function (r) {
+      var tr = el('tr');
+      var td0 = el('td');
+      var dot = el('span', { class: 'ch-dot' });
+      dot.style.background = r.color;
+      td0.appendChild(dot);
+      td0.appendChild(document.createTextNode(r.name));
+      tr.appendChild(td0);
+      tr.appendChild(el('td', null, r.subs));
+      tr.appendChild(el('td', null, r.reach));
+      tr.appendChild(el('td', null, num(r.visits)));
+      tr.appendChild(el('td', null, num(r.sv)));
+      tr.appendChild(el('td', null, num(r.tg)));
+      tr.appendChild(el('td', null, pct(r.tg, r.sv)));
+      tb.appendChild(tr);
+    });
+    var trTot = el('tr', { class: 'total' });
+    trTot.appendChild(el('td', null, 'Итого за ' + periodLabel().toLowerCase()));
+    trTot.appendChild(el('td', null, num(totalSubs)));
+    trTot.appendChild(el('td', null, compact(totalViews)));
+    trTot.appendChild(el('td', null, num(allS.visits)));
+    trTot.appendChild(el('td', null, num(svCount)));
+    trTot.appendChild(el('td', null, num(allS.tg)));
+    trTot.appendChild(el('td', null, pct(allS.tg, svCount)));
+    tb.appendChild(trTot);
+    tbl.appendChild(tb);
+
+    // Insight
+    var ins = $('channel-insight');
+    var bestCh = rowsCh.slice(0, 4).sort(function (a, b) { return (b.tg - a.tg) || (b.sv - a.sv) || (b.visits - a.visits); })[0];
+    ins.textContent = '';
+    ins.appendChild(el('b', null, 'Вывод: '));
+    if (allS.tg > 0) {
+      ins.appendChild(document.createTextNode('Есть ' + num(allS.tg) + ' переходов в Telegram. Главный источник воронки — ' + bestCh.name + ' (' + num(bestCh.sv) + ' открытий /start/, ' + num(bestCh.tg) + ' кликов в TG).'));
+    } else if (svCount > 0) {
+      ins.appendChild(document.createTextNode('Страницу /start/ открыли ' + num(svCount) + ' раз (лидер по переходам: ' + bestCh.name + '), кликов в Telegram пока 0 — копим выборку теста 10–24 декабря.'));
+    } else {
+      ins.appendChild(document.createTextNode('За выбранный период на сайте ' + num(allS.visits) + ' визитов (из IG: ' + num(igS.visits) + ', из VK: ' + num(vkS.visits) + ', из поиска: ' + num(srS.visits) + '). Новая воронка /start/ запущена 10 декабря — ждём первых переходов.'));
+    }
+
+    // Funnel bars (/start/)
+    var fb = $('funnel-bars');
+    fb.textContent = '';
+    var formats = [
+      { name: 'Разовый разбор программы и техники', price: '10–15к ₽', clicks: allS.goals.click_audit || 0, tg: allS.goals.tg_audit || 0, color: css('--s2') },
+      { name: 'Закрытый клуб для себя', price: '3,5–4,5к ₽/мес', clicks: allS.goals.click_club || 0, tg: allS.goals.tg_club || 0, color: css('--s1') },
+      { name: 'Закрытый чат для тренеров', price: '7–10к ₽/мес', clicks: allS.goals.click_trainers || 0, tg: allS.goals.tg_trainers || 0, color: css('--s4') },
+      { name: 'Просто почитать статьи (контроль)', price: 'бесплатно', clicks: allS.goals.click_articles || 0, tg: null, color: css('--gray') },
+    ];
+    var maxF = Math.max.apply(null, formats.map(function (f) { return Math.max(f.clicks, f.tg || 0); })) || 1;
+    formats.forEach(function (f) {
+      var row = el('div', { class: 'fbar-row' });
+      var nm = el('div', { class: 'fbar-name' }, f.name);
+      nm.appendChild(el('span', null, f.price));
+      var nums = el('div', { class: 'fbar-nums' });
+      nums.appendChild(document.createTextNode('клики: '));
+      nums.appendChild(el('b', null, num(f.clicks)));
+      if (f.tg !== null) {
+        nums.appendChild(document.createTextNode(' · в TG: '));
+        nums.appendChild(el('b', null, num(f.tg)));
+      }
+      var trk = el('div', { class: 'fbar-track' });
+      if (f.clicks > 0) {
+        var fill = el('div', { class: 'fbar-fill' });
+        fill.style.width = Math.max(3, (f.clicks / maxF) * 100) + '%';
+        fill.style.background = f.color;
+        trk.appendChild(fill);
+      }
+      row.appendChild(nm); row.appendChild(nums); row.appendChild(trk);
+      fb.appendChild(row);
+    });
+
+    var ctaRow = $('site-cta-row');
+    ctaRow.textContent = '';
+    [
+      ['С главной (hero): ', allS.goals.home_hero || 0],
+      ['Из середины статьи: ', allS.goals.article_mid || 0],
+      ['Из низа статьи: ', allS.goals.article_cta || 0],
+    ].forEach(function (p) {
+      var c = el('div', { class: 'mini-chip' }, p[0]);
+      c.appendChild(el('b', null, num(p[1])));
+      ctaRow.appendChild(c);
+    });
+
+    // Site daily stacked chart
+    var allKeysSet = {};
+    Object.keys(site.days || {}).forEach(function (k) { if (k >= cut) allKeysSet[k] = 1; });
+    var dayKeys = Object.keys(allKeysSet).sort();
+    var series = [
+      { key: 'ig', label: 'Instagram*', color: css('--s1') },
+      { key: 'vk', label: 'ВКонтакте', color: css('--s4') },
+      { key: 'search', label: 'Поиск (SEO)', color: css('--s3') },
+      { key: 'other', label: 'Прямые / прочие', color: css('--gray') },
+    ];
+    var leg = $('l-site-days');
+    leg.textContent = '';
+    series.forEach(function (s) {
+      var sp = el('span'); var i = el('i'); i.style.background = s.color;
+      sp.appendChild(i); sp.appendChild(document.createTextNode(s.label));
+      leg.appendChild(sp);
+    });
+    var dayRows = dayKeys.map(function (k) {
+      var tot = ((site.days[k] || {}).visits) || 0;
+      var vig = (((ch.ig || {})[k] || {}).visits) || 0;
+      var vvk = (((ch.vk || {})[k] || {}).visits) || 0;
+      var vsr = (((ch.search || {})[k] || {}).visits) || 0;
+      var g = (site.days[k] || {}).goals || {};
+      return {
+        total: tot, ig: vig, vk: vvk, search: vsr,
+        other: Math.max(0, tot - vig - vvk - vsr),
+        start_view: g.start_view || 0,
+        tg: (g.tg_audit || 0) + (g.tg_club || 0) + (g.tg_trainers || 0),
+      };
+    });
+    drawStackedDays($('c-site-days'), dayKeys, dayRows, series);
+
+    // IG card
+    drawSimpleBars($('c-ig'), igDaysKeys.map(function (k) { return { k: k, v: (acc.days[k] || {}).views || 0 }; }), css('--s1'), 'просмотров IG');
+    var trl = $('t-reels');
+    trl.textContent = '';
+    var reelsList = (reels.reels || []).filter(function (r) {
+      return !r.timestamp || String(r.timestamp).slice(0, 10) >= cut;
+    }).sort(function (a, b) { return (b.views || 0) - (a.views || 0); }).slice(0, 6);
+    if (reelsList.length) {
+      var rh = el('thead'), rhr = el('tr');
+      ['Топ Reels за период', 'Просм.', '3с', 'Комм.'].forEach(function (h) { rhr.appendChild(el('th', null, h)); });
+      rh.appendChild(rhr); trl.appendChild(rh);
+      var rtb = el('tbody');
+      reelsList.forEach(function (r) {
+        var tr = el('tr');
+        var td0 = el('td', { class: 'wrapcell' });
+        var title = (r.caption || r.queue_id || r.id || '').split('\n')[0].slice(0, 56);
+        if (r.permalink) td0.appendChild(el('a', { href: r.permalink, target: '_blank', rel: 'noopener' }, title));
+        else td0.textContent = title;
+        tr.appendChild(td0);
+        tr.appendChild(el('td', null, compact(r.views)));
+        var hold = r.reels_skip_rate != null ? Math.round(100 - r.reels_skip_rate) + '%' : '—';
+        tr.appendChild(el('td', null, hold));
+        tr.appendChild(el('td', null, num(r.comments)));
+        rtb.appendChild(tr);
+      });
+      trl.appendChild(rtb);
+    } else {
+      trl.appendChild(el('tbody')).appendChild(el('tr')).appendChild(el('td', { class: 'empty' }, 'Нет роликов за выбранный период.'));
+    }
+
+    // Site & SEO card
+    var wmBox = $('wm-box');
+    wmBox.textContent = '';
+    var wm = site.webmaster || {};
+    var sb = el('div', { class: 'statusbox' });
+    if (wm.status === 'ok') {
+      sb.appendChild(el('b', null, 'Яндекс Вебмастер: проиндексировано ' + num(wm.searchable_pages) + ' стр. · ИКС ' + num(wm.sqi)));
+      sb.appendChild(el('p', null, 'Исключено: ' + num(wm.excluded_pages) + ' · Визиты из поиска: Яндекс ' + num(srYa.visits) + ', Google ' + num(srGo.visits)));
+    } else {
+      var stPill = el('span', { class: 'pill warn' }, 'Вебмастер: ждёт прогрузки');
+      sb.appendChild(stPill);
+      sb.appendChild(el('p', null, (wm.note || 'Сайт подтверждён, ждёт первичной прогрузки индекса Яндекса.') + ' · Поисковых визитов за период: Яндекс ' + num(srYa.visits) + ', Google ' + num(srGo.visits) + '.'));
+    }
+    wmBox.appendChild(sb);
+
+    var tpg = $('t-pages');
+    tpg.textContent = '';
+    var pages = (period === '0' ? site.pages_all : site.pages_30d) || site.pages_all || [];
+    if (pages.length) {
+      var ph = el('thead'), phr = el('tr');
+      ['Топ страниц сайта', 'Визиты', 'CTA', 'TG'].forEach(function (h) { phr.appendChild(el('th', null, h)); });
+      ph.appendChild(phr); tpg.appendChild(ph);
+      var ptb = el('tbody');
+      pages.slice(0, 8).forEach(function (p) {
+        var tr = el('tr');
+        var td0 = el('td', { class: 'wrapcell' });
+        var label = p.path === '/' ? '/ (Главная)' : p.path.replace(/^\/stati\//, 'статья: ').replace(/\/$/, '');
+        td0.appendChild(el('a', { href: 'https://fitness-savtsov.ru' + p.path, target: '_blank', rel: 'noopener' }, label.slice(0, 46)));
+        tr.appendChild(td0);
+        tr.appendChild(el('td', null, num(p.visits)));
+        tr.appendChild(el('td', null, num(p.cta_clicks || p.start_view)));
+        tr.appendChild(el('td', null, num(p.tg_clicks)));
+        ptb.appendChild(tr);
+      });
+      tpg.appendChild(ptb);
+    }
+
+    // VK card
+    var vkBox = $('vk-box');
+    vkBox.textContent = '';
+    if (vk.group) {
+      var mh = vk.members_history || {};
+      var mKeys = Object.keys(mh).filter(function (k) { return k >= cut; }).sort();
+      var mDelta = mKeys.length >= 2 ? mh[mKeys[mKeys.length - 1]] - mh[mKeys[0]] : null;
+      var vTiles = el('div', { class: 'tiles', style: 'margin-bottom:10px' });
+      [
+        { l: 'Подписчики', v: num(vk.group.members_count), d: mDelta != null ? ((mDelta >= 0 ? '+' : '') + mDelta + ' за период') : 'копим историю' },
+        { l: 'Визиты ?s=vk', v: num(vkS.visits), d: '/start/: ' + num(vkS.goals.start_view || 0) + ' · TG: ' + num(vkS.tg) },
+        { l: 'Охват (период)', v: vkReach != null ? compact(vkReach) : '—', d: vk.token_mode === 'user' ? 'из stats.get' : 'нужен user-токен' },
+      ].forEach(function (t) {
+        var b = el('div', { class: 'tile' });
+        b.appendChild(el('div', { class: 'l' }, t.l));
+        b.appendChild(el('div', { class: 'v', style: 'font-size:22px' }, t.v));
+        b.appendChild(el('div', { class: 'd' }, t.d));
+        vTiles.appendChild(b);
+      });
+      vkBox.appendChild(vTiles);
+      if (vk.clips && vk.clips.length) {
+        var ct = el('table');
+        var chd = el('thead'), chr = el('tr');
+        ['VK Клипы', 'Просм.', 'Лайки', 'Репосты'].forEach(function (h) { chr.appendChild(el('th', null, h)); });
+        chd.appendChild(chr); ct.appendChild(chd);
+        var ctb = el('tbody');
+        vk.clips.slice(0, 6).forEach(function (c) {
+          var tr = el('tr');
+          var td0 = el('td', { class: 'wrapcell' });
+          td0.appendChild(el('a', { href: c.url, target: '_blank', rel: 'noopener' }, (c.title || 'Клип').slice(0, 44)));
+          tr.appendChild(td0);
+          tr.appendChild(el('td', null, compact(c.views)));
+          tr.appendChild(el('td', null, num(c.likes)));
+          tr.appendChild(el('td', null, num(c.reposts)));
+          ctb.appendChild(tr);
+        });
+        ct.appendChild(ctb);
+        var cw = el('div', { class: 'tablewrap' }); cw.appendChild(ct); vkBox.appendChild(cw);
+      } else if (vk.note) {
+        var vb = el('div', { class: 'statusbox' });
+        vb.appendChild(el('span', { class: 'pill' }, 'Режим ключа сообщества'));
+        vb.appendChild(el('p', null, vk.note + ' Переходы на сайт и заявки с ВК уже считаются в Метрике автоматически.'));
+        vkBox.appendChild(vb);
+      }
+    } else {
+      vkBox.appendChild(el('div', { class: 'empty' }, 'Данные ВК пока не загружены.'));
+    }
+
+    // YouTube card
+    var ytPill = $('yt-pill'), ytBox = $('yt-box');
+    ytBox.textContent = '';
+    if (ytActive) {
+      ytPill.textContent = 'активен';
+      ytPill.className = 'pill ok';
+      var ytTiles = el('div', { class: 'tiles', style: 'margin-bottom:10px' });
+      [
+        { l: 'Подписчики', v: num(yt.subscribers), d: 'всего' },
+        { l: 'Просмотры', v: compact(yt.views_total), d: 'видео: ' + num(yt.videos_count) },
+        { l: 'Визиты с YT', v: num(ytS.visits), d: 'TG: ' + num(ytS.tg) },
+      ].forEach(function (t) {
+        var b = el('div', { class: 'tile' });
+        b.appendChild(el('div', { class: 'l' }, t.l));
+        b.appendChild(el('div', { class: 'v', style: 'font-size:22px' }, t.v));
+        b.appendChild(el('div', { class: 'd' }, t.d));
+        ytTiles.appendChild(b);
+      });
+      ytBox.appendChild(ytTiles);
+    } else {
+      ytPill.textContent = 'ждём апелляцию';
+      ytPill.className = 'pill warn';
+      var yb = el('div', { class: 'statusbox' });
+      yb.appendChild(el('b', null, 'Кейс Google: ' + (yt.appeal_case || '8-8914000042603')));
+      var p1 = el('p', null, 'Сборщик stats_yt.py и этот блок уже подключены. Как только канал разблокируют и добавим YT_API_KEY, сюда автоматически пойдут подписчики, просмотры Shorts и переходы ?s=yt.');
+      yb.appendChild(p1);
+      if (yt.appeal_thread) {
+        var p2 = el('p');
+        p2.appendChild(el('a', { href: yt.appeal_thread, target: '_blank', rel: 'noopener' }, 'Открыть тред эскалации в YouTube Help ↗'));
+        yb.appendChild(p2);
+      }
+      ytBox.appendChild(yb);
+    }
+
+    // Raw Metrika sources
+    var tsrc = $('t-sources');
+    tsrc.textContent = '';
+    var srcs = (period === '0' ? site.sources_all : site.sources_30d) || site.sources_all || [];
+    if (srcs.length) {
+      var sh = el('thead'), shr = el('tr');
+      ['Источник', 'Площадка', 'Визиты', 'Уник.', '/start/', 'TG'].forEach(function (h) { shr.appendChild(el('th', null, h)); });
+      sh.appendChild(shr); tsrc.appendChild(sh);
+      var stb = el('tbody');
+      srcs.forEach(function (s) {
+        var tr = el('tr');
+        tr.appendChild(el('td', null, s.source || '—'));
+        tr.appendChild(el('td', null, s.engine || '—'));
+        tr.appendChild(el('td', null, num(s.visits)));
+        tr.appendChild(el('td', null, num(s.users)));
+        tr.appendChild(el('td', null, num(s.start_view)));
+        tr.appendChild(el('td', null, num(s.tg_clicks)));
+        stb.appendChild(tr);
+      });
+      tsrc.appendChild(stb);
+    }
+  }
+
+  document.querySelectorAll('.filters button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      period = btn.dataset.p;
+      try { localStorage.setItem('hq:period', period); } catch (e) {}
+      render();
+    });
+  });
+
+  Promise.all([
+    getJSON('stats/site.json'),
+    getJSON('stats/reels.json'),
+    getJSON('stats/account.json'),
+    getJSON('stats/vk.json'),
+    getJSON('stats/youtube.json'),
+  ]).then(function (res) {
+    D.site = res[0]; D.reels = res[1]; D.account = res[2]; D.vk = res[3]; D.yt = res[4];
+    var upd = (D.site && D.site.updated_at) || (D.vk && D.vk.updated_at) || (D.reels && D.reels.updated);
+    if (upd) {
+      var d = new Date(upd);
+      var t = new Date(d.getTime() + NSK);
+      var hh = String(t.getUTCHours()).padStart(2, '0'), mm = String(t.getUTCMinutes()).padStart(2, '0');
+      $('updated').textContent = 'обновлено ' + dShort(t.toISOString().slice(0, 10)) + ' в ' + hh + ':' + mm + ' НСК';
+    } else {
+      $('updated').textContent = 'нет свежих данных';
+    }
+    var missing = [];
+    if (!D.site) missing.push('Сайт/Метрика');
+    if (!D.reels) missing.push('Instagram');
+    if (!D.vk) missing.push('ВК');
+    if (missing.length) $('banner').textContent = 'Ещё не собраны файлы: ' + missing.join(', ') + '. Запусти workflow hq-stats в GitHub Actions.';
+    render();
+    window.addEventListener('resize', render);
+  });
+})();
+</script>
+</body>
+</html>
