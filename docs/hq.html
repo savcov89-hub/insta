@@ -145,7 +145,7 @@ details.card[open] summary { margin-bottom: 10px; }
 
     <section class="card">
       <h2>Тест форматов на <code>/start/</code> <a href="https://fitness-savtsov.ru/start/" target="_blank" rel="noopener">Открыть страницу ↗</a></h2>
-      <p class="hint">Сравнение интереса к 3 платным продуктам и контрольной кнопке «Просто статьи» за выбранный период.</p>
+      <p class="hint">Сравнение интереса к 4 платным продуктам и контрольной кнопке «Просто статьи» за выбранный период.</p>
       <div class="fbar-list" id="funnel-bars"></div>
       <div class="mini-row" id="site-cta-row"></div>
     </section>
@@ -299,8 +299,8 @@ details.card[open] summary { margin-bottom: 10px; }
       var g = d.goals || {};
       Object.keys(g).forEach(function (gk) { out.goals[gk] = (out.goals[gk] || 0) + (g[gk] || 0); });
     });
-    out.tg = (out.goals.tg_audit || 0) + (out.goals.tg_club || 0) + (out.goals.tg_trainers || 0);
-    out.paidClicks = (out.goals.click_audit || 0) + (out.goals.click_club || 0) + (out.goals.click_trainers || 0);
+    out.tg = (out.goals.tg_audit || 0) + (out.goals.tg_club || 0) + (out.goals.tg_trainers || 0) + (out.goals.tg_coaching || 0);
+    out.paidClicks = (out.goals.click_audit || 0) + (out.goals.click_club || 0) + (out.goals.click_trainers || 0) + (out.goals.click_coaching || 0);
     return out;
   }
 
@@ -515,9 +515,10 @@ details.card[open] summary { margin-bottom: 10px; }
     var fb = $('funnel-bars');
     fb.textContent = '';
     var formats = [
-      { name: 'Разовый разбор программы и техники', price: '10–15к ₽', clicks: allS.goals.click_audit || 0, tg: allS.goals.tg_audit || 0, color: css('--s2') },
-      { name: 'Закрытый клуб для себя', price: '3,5–4,5к ₽/мес', clicks: allS.goals.click_club || 0, tg: allS.goals.tg_club || 0, color: css('--s1') },
-      { name: 'Закрытый чат для тренеров', price: '7–10к ₽/мес', clicks: allS.goals.click_trainers || 0, tg: allS.goals.tg_trainers || 0, color: css('--s4') },
+      { name: 'Разовый разбор программы и техники', price: '4 990 ₽', clicks: allS.goals.click_audit || 0, tg: allS.goals.tg_audit || 0, color: css('--s2') },
+      { name: 'Закрытый клуб для себя', price: '1 990 ₽/мес', clicks: allS.goals.click_club || 0, tg: allS.goals.tg_club || 0, color: css('--s1') },
+      { name: 'Закрытый чат для тренеров', price: '2 990 ₽/мес', clicks: allS.goals.click_trainers || 0, tg: allS.goals.tg_trainers || 0, color: css('--s4') },
+      { name: 'Личное ведение онлайн', price: 'от 15 000 ₽/мес', clicks: allS.goals.click_coaching || 0, tg: allS.goals.tg_coaching || 0, color: css('--s3') },
       { name: 'Просто почитать статьи (контроль)', price: 'бесплатно', clicks: allS.goals.click_articles || 0, tg: null, color: css('--gray') },
     ];
     var maxF = Math.max.apply(null, formats.map(function (f) { return Math.max(f.clicks, f.tg || 0); })) || 1;
@@ -582,7 +583,7 @@ details.card[open] summary { margin-bottom: 10px; }
         total: tot, ig: vig, vk: vvk, search: vsr,
         other: Math.max(0, tot - vig - vvk - vsr),
         start_view: g.start_view || 0,
-        tg: (g.tg_audit || 0) + (g.tg_club || 0) + (g.tg_trainers || 0),
+        tg: (g.tg_audit || 0) + (g.tg_club || 0) + (g.tg_trainers || 0) + (g.tg_coaching || 0),
       };
     });
     drawStackedDays($('c-site-days'), dayKeys, dayRows, series);

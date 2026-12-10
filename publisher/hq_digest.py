@@ -104,17 +104,19 @@ def build_message(now=None):
         tv, tu, tg = sum_site(site["days"], TEST_START)
         _, _, tg_today = sum_site(site["days"], today_s)
         sv = tg.get("start_view", 0)
-        tg_total = tg.get("tg_audit", 0) + tg.get("tg_club", 0) + tg.get("tg_trainers", 0)
+        tg_total = tg.get("tg_audit", 0) + tg.get("tg_club", 0) + tg.get("tg_trainers", 0) + tg.get("tg_coaching", 0)
         lines.append("")
         lines.append(f"<b>Воронка /start/ (с 10.12):</b>")
         lines.append(f"• Открыли /start/: <b>{fmt(sv)}</b> (сегодня +{fmt(tg_today.get('start_view', 0))})")
         lines.append(
             f"• Выбор: Разбор {fmt(tg.get('click_audit', 0))} · Клуб {fmt(tg.get('click_club', 0))} · "
-            f"Тренеры {fmt(tg.get('click_trainers', 0))} · Статьи {fmt(tg.get('click_articles', 0))}"
+            f"Тренеры {fmt(tg.get('click_trainers', 0))} · Ведение {fmt(tg.get('click_coaching', 0))} · "
+            f"Статьи {fmt(tg.get('click_articles', 0))}"
         )
         lines.append(
             f"• Переходы в TG: <b>{fmt(tg_total)}</b> "
-            f"(Разбор {fmt(tg.get('tg_audit', 0))} / Клуб {fmt(tg.get('tg_club', 0))} / Тренеры {fmt(tg.get('tg_trainers', 0))})"
+            f"(Разбор {fmt(tg.get('tg_audit', 0))} / Клуб {fmt(tg.get('tg_club', 0))} / "
+            f"Тренеры {fmt(tg.get('tg_trainers', 0))} / Ведение {fmt(tg.get('tg_coaching', 0))})"
         )
 
         # Источники за 7 дней
