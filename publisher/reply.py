@@ -38,13 +38,23 @@ def main():
         d = drafts.get(cid)
         if button and len(ids) == 1:
             d = drafts.setdefault(cid, {})
-            if text:
-                if d.get("reply") and d["reply"] != text:
-                    d["draft_was"] = d["reply"]
+            if d.get("status") == "posted" and text and text != (d.get("reply") or "").strip():
+                d["earlier"] = {
+                    "reply": d.get("reply"),
+                    "posted_id": d.get("posted_id"),
+                    "posted_at": d.get("posted_at"),
+                }
                 d["reply"] = text
-            if d.get("status") in (None, "draft", "skip", "answered"):
                 d["status"] = "approved"
                 d["approved_by"] = "кнопка в календаре"
+            else:
+                if text:
+                    if d.get("reply") and d["reply"] != text:
+                        d["draft_was"] = d["reply"]
+                    d["reply"] = text
+                if d.get("status") in (None, "draft", "skip", "answered"):
+                    d["status"] = "approved"
+                    d["approved_by"] = "кнопка в календаре"
         if not d or d.get("status") != "approved" or not (d.get("reply") or "").strip():
             log(f"{cid}: нет одобренного ответа, пропускаю")
             continue
