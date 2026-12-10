@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-09T14:33:32+00:00",
+ "updated": "2026-12-10T03:55:13+00:00",
  "username": "fitness_savtsov",
- "waiting": 334,
+ "waiting": 333,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -106,11 +106,29 @@
   "18216749884365712": 1,
   "18143209387651113": 1,
   "18135232339774018": 2,
-  "17909372193352873": 32,
-  "18081729872460765": 5,
-  "18133067125848180": 16
+  "17909372193352873": 34,
+  "18081729872460765": 6,
+  "18133067125848180": 18
  },
  "comments": {
+  "18151547824571792": {
+   "id": "18151547824571792",
+   "username": "yuliyazentsova",
+   "text": "Только хардкор😁Пока связки и суставы позволяют, качаемся тяжело😂😂😂Потом будем изощряться с маленькими весами😁",
+   "timestamp": "2026-12-09T14:40:52+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18151547824571792",
+   "last_from": "yuliyazentsova",
+   "media_id": "18081729872460765",
+   "permalink": "https://www.instagram.com/reel/DgpzHjST9MI/",
+   "caption": "Маленькие гантели действительно могут растить мышцы не хуже тяжёлых — но только при двух условиях: подходы выполняются близко к мышечному от",
+   "queue_id": "ganteli-v1-0712",
+   "reel_time": "2026-12-07T15:55:39+0000",
+   "first_seen": "2026-12-10T03:55:13+00:00"
+  },
   "18116950832152989": {
    "id": "18116950832152989",
    "username": "seny_sam",
@@ -136,10 +154,19 @@
    "timestamp": "2026-12-09T05:49:47+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17930811915442112",
-   "last_from": "popovev88",
+   "replies": [
+    {
+     "id": "17910212019601297",
+     "username": "fitness_savtsov",
+     "text": "Полностью согласен 👍",
+     "timestamp": "2026-12-09T14:49:03+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "17910212019601297",
+   "last_from": "fitness_savtsov",
    "media_id": "18133067125848180",
    "permalink": "https://www.instagram.com/reel/DgsEDs5pNxB/",
    "caption": "«Жиросжигающая зона» 120–130 — один из самых живучих мифов кардиозоны.",
@@ -152,12 +179,21 @@
    "username": "rodionfilimonenko",
    "text": "Я только переоделся и уже пульс 140😂",
    "timestamp": "2026-12-09T05:31:50+0000",
-   "like_count": 1,
+   "like_count": 2,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17944543086405464",
-   "last_from": "rodionfilimonenko",
+   "replies": [
+    {
+     "id": "18093496958261764",
+     "username": "fitness_savtsov",
+     "text": "😄",
+     "timestamp": "2026-12-09T14:49:25+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18093496958261764",
+   "last_from": "fitness_savtsov",
    "media_id": "18133067125848180",
    "permalink": "https://www.instagram.com/reel/DgsEDs5pNxB/",
    "caption": "«Жиросжигающая зона» 120–130 — один из самых живучих мифов кардиозоны.",
@@ -172,9 +208,26 @@
    "timestamp": "2026-12-09T03:49:02+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
+   "replies": [
+    {
+     "id": "17898207936437619",
+     "username": "fitness_savtsov",
+     "text": "Респект за подтверждение от физика 🤝 Интересно только: с согнутыми локтями комфортнее с тем же весом или с более тяжёлой гантелью?",
+     "timestamp": "2026-12-09T14:50:01+0000",
+     "like_count": 0,
+     "mine": true
+    },
+    {
+     "id": "17962472355319570",
+     "username": "plotkinmikhail",
+     "text": "@fitness_savtsov с любым. Я даже разминаюсь с очень малыми весами с согнутыми локтями. Кстати, все про, которых я видел и в жизни и в интернете, сгибают руки в локтях на махах",
+     "timestamp": "2026-12-09T16:07:54+0000",
+     "like_count": 0,
+     "mine": false
+    }
+   ],
    "need_reply": true,
-   "last_id": "18361310866269357",
+   "last_id": "17962472355319570",
    "last_from": "plotkinmikhail",
    "media_id": "17909372193352873",
    "permalink": "https://www.instagram.com/reel/DgrwyA0hJCP/",
