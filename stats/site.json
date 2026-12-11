@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T06:27:36+07:00",
+  "updated_at": "2026-12-11T14:10:32+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -186,10 +186,10 @@
       }
     },
     "2026-12-11": {
-      "visits": 7,
-      "users": 7,
+      "visits": 10,
+      "users": 10,
       "goals": {
-        "start_view": 3,
+        "start_view": 4,
         "click_audit": 2,
         "click_club": 2,
         "click_trainers": 2
@@ -246,6 +246,13 @@
         "goals": {
           "start_view": 1,
           "click_articles": 1
+        }
+      },
+      "2026-12-11": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1
         }
       }
     },
@@ -446,10 +453,10 @@
         "users": 5
       },
       "2026-12-11": {
-        "visits": 7,
-        "users": 7,
+        "visits": 10,
+        "users": 10,
         "goals": {
-          "start_view": 3,
+          "start_view": 4,
           "click_audit": 2,
           "click_club": 2,
           "click_trainers": 2
@@ -473,9 +480,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 131,
-      "users": 85,
-      "start_view": 3,
+      "visits": 134,
+      "users": 88,
+      "start_view": 4,
       "tg_clicks": 0
     },
     {
@@ -565,9 +572,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 176,
-      "users": 116,
-      "start_view": 3,
+      "visits": 179,
+      "users": 119,
+      "start_view": 4,
       "tg_clicks": 0
     },
     {
@@ -662,8 +669,8 @@
     },
     {
       "path": "/",
-      "visits": 34,
-      "users": 29,
+      "visits": 36,
+      "users": 31,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -697,6 +704,14 @@
       "visits": 3,
       "users": 1,
       "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk",
+      "visits": 2,
+      "users": 2,
+      "start_view": 2,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -774,14 +789,6 @@
     },
     {
       "path": "/start/?s=home_coaching#coaching",
-      "visits": 1,
-      "users": 1,
-      "start_view": 1,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?s=vk",
       "visits": 1,
       "users": 1,
       "start_view": 1,
@@ -872,8 +879,8 @@
     },
     {
       "path": "/",
-      "visits": 74,
-      "users": 56,
+      "visits": 76,
+      "users": 58,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -923,6 +930,14 @@
       "visits": 2,
       "users": 2,
       "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk",
+      "visits": 2,
+      "users": 2,
+      "start_view": 2,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1024,14 +1039,6 @@
     },
     {
       "path": "/start/?s=home_coaching#coaching",
-      "visits": 1,
-      "users": 1,
-      "start_view": 1,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?s=vk",
       "visits": 1,
       "users": 1,
       "start_view": 1,

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T06:27:54+07:00",
+  "updated_at": "2026-12-11T14:10:48+07:00",
   "group": {
     "id": 153032433,
     "screen_name": "savtsov_m",
     "name": "Михаил Савцов | Тренировки без мифов",
-    "members_count": 224,
+    "members_count": 225,
     "site": "https://fitness-savtsov.ru/start/?s=vk"
   },
   "token_mode": "group",
@@ -18,7 +18,7 @@
   "note": "Ключ сообщества отдаёт подписчиков; для охватов, постов и VK Клипов нужен пользовательский токен VK.",
   "members_history": {
     "2026-12-10": 224,
-    "2026-12-11": 224
+    "2026-12-11": 225
   },
   "days": {},
   "posts": [],
