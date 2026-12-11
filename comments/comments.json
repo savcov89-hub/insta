@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-11T14:31:02+00:00",
+ "updated": "2026-12-11T17:53:43+00:00",
  "username": "fitness_savtsov",
- "waiting": 329,
+ "waiting": 330,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -154,11 +154,19 @@
      "timestamp": "2026-12-11T13:59:35+0000",
      "like_count": 0,
      "mine": true
+    },
+    {
+     "id": "18110421293322484",
+     "username": "kirbaba.vladimir",
+     "text": "@fitness_savtsov понял. Спасибо",
+     "timestamp": "2026-12-11T15:14:10+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
-   "need_reply": false,
-   "last_id": "18139446478761121",
-   "last_from": "fitness_savtsov",
+   "need_reply": true,
+   "last_id": "18110421293322484",
+   "last_from": "kirbaba.vladimir",
    "media_id": "18124030310083477",
    "permalink": "https://www.instagram.com/reel/DgH2lLmGY0t/",
    "caption": "Мышцы растут от полповтора? В одном исследовании нижняя половина подъёма на носки дала больший прирост толщины медиальной головки икроножной",
