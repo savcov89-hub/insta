@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-11T13:47:31+00:00",
+ "updated": "2026-12-11T14:31:02+00:00",
  "username": "fitness_savtsov",
- "waiting": 332,
+ "waiting": 329,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -119,10 +119,19 @@
    "timestamp": "2026-12-11T11:50:51+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18125112704073020",
-   "last_from": "mactraderu",
+   "replies": [
+    {
+     "id": "18123196175084094",
+     "username": "fitness_savtsov",
+     "text": "Если время есть и в кайф, почему нет. Главное, что подводящие на месте",
+     "timestamp": "2026-12-11T13:59:24+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18123196175084094",
+   "last_from": "fitness_savtsov",
    "media_id": "17977606614158041",
    "permalink": "https://www.instagram.com/reel/DgzgCnIopN8/",
    "caption": "Крутить руками и ходить 10–15 минут по дорожке перед штангой — не обязательная разминка.",
@@ -137,10 +146,19 @@
    "timestamp": "2026-12-11T05:18:26+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18421609702090395",
-   "last_from": "kirbaba.vladimir",
+   "replies": [
+    {
+     "id": "18139446478761121",
+     "username": "fitness_savtsov",
+     "text": "Да, реально, там вышло +15% против +7% в полной. Суть в том, что в нижней половине икра всю дорогу пашет в растянутом положении, а в полной силы уходят и на верхнюю часть, где толку меньше",
+     "timestamp": "2026-12-11T13:59:35+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18139446478761121",
+   "last_from": "fitness_savtsov",
    "media_id": "18124030310083477",
    "permalink": "https://www.instagram.com/reel/DgH2lLmGY0t/",
    "caption": "Мышцы растут от полповтора? В одном исследовании нижняя половина подъёма на носки дала больший прирост толщины медиальной головки икроножной",
@@ -2045,11 +2063,19 @@
      "timestamp": "2026-12-11T05:15:53+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "17915605860667050",
+     "username": "fitness_savtsov",
+     "text": "@irknik По греко-римской борьбе. В зале ещё поднимал мастерские в жиме (в слинге) и в становой, но на соревах не подтвердил из-за травмы",
+     "timestamp": "2026-12-11T14:00:14+0000",
+     "like_count": 0,
+     "mine": true
     }
    ],
-   "need_reply": true,
-   "last_id": "17983237251171370",
-   "last_from": "kirbaba.vladimir",
+   "need_reply": false,
+   "last_id": "17915605860667050",
+   "last_from": "fitness_savtsov",
    "media_id": "18124030310083477",
    "permalink": "https://www.instagram.com/reel/DgH2lLmGY0t/",
    "caption": "Мышцы растут от полповтора? В одном исследовании нижняя половина подъёма на носки дала больший прирост толщины медиальной головки икроножной",
