@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T14:10:32+07:00",
+  "updated_at": "2026-12-12T08:36:14+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -186,13 +186,14 @@
       }
     },
     "2026-12-11": {
-      "visits": 10,
-      "users": 10,
+      "visits": 12,
+      "users": 12,
       "goals": {
-        "start_view": 4,
+        "start_view": 6,
         "click_audit": 2,
         "click_club": 2,
-        "click_trainers": 2
+        "click_trainers": 2,
+        "click_articles": 1
       }
     }
   },
@@ -249,10 +250,11 @@
         }
       },
       "2026-12-11": {
-        "visits": 1,
-        "users": 1,
+        "visits": 3,
+        "users": 3,
         "goals": {
-          "start_view": 1
+          "start_view": 3,
+          "click_articles": 1
         }
       }
     },
@@ -480,8 +482,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 134,
-      "users": 88,
+      "visits": 131,
+      "users": 85,
       "start_view": 4,
       "tg_clicks": 0
     },
@@ -513,6 +515,16 @@
       "visits": 4,
       "users": 4,
       "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.vkontakte",
+      "engine": "VK",
+      "visits": 3,
+      "users": 3,
+      "start_view": 3,
       "tg_clicks": 0
     },
     {
@@ -553,16 +565,6 @@
       "visits": 1,
       "users": 1,
       "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "social",
-      "source": "Social network traffic",
-      "engine_id": "social.vkontakte",
-      "engine": "VK",
-      "visits": 1,
-      "users": 1,
-      "start_view": 1,
       "tg_clicks": 0
     }
   ],
@@ -608,6 +610,16 @@
       "tg_clicks": 0
     },
     {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.vkontakte",
+      "engine": "VK",
+      "visits": 3,
+      "users": 3,
+      "start_view": 3,
+      "tg_clicks": 0
+    },
+    {
       "source_id": "referral",
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
@@ -646,16 +658,6 @@
       "users": 1,
       "start_view": 0,
       "tg_clicks": 0
-    },
-    {
-      "source_id": "social",
-      "source": "Social network traffic",
-      "engine_id": "social.vkontakte",
-      "engine": "VK",
-      "visits": 1,
-      "users": 1,
-      "start_view": 1,
-      "tg_clicks": 0
     }
   ],
   "pages_30d": [
@@ -669,8 +671,8 @@
     },
     {
       "path": "/",
-      "visits": 36,
-      "users": 31,
+      "visits": 33,
+      "users": 28,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -680,6 +682,14 @@
       "visits": 4,
       "users": 4,
       "start_view": 2,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk",
+      "visits": 4,
+      "users": 4,
+      "start_view": 4,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -704,14 +714,6 @@
       "visits": 3,
       "users": 1,
       "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?s=vk",
-      "visits": 2,
-      "users": 2,
-      "start_view": 2,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -918,6 +920,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/start/?s=vk",
+      "visits": 4,
+      "users": 4,
+      "start_view": 4,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
       "visits": 3,
       "users": 1,
@@ -930,14 +940,6 @@
       "visits": 2,
       "users": 2,
       "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?s=vk",
-      "visits": 2,
-      "users": 2,
-      "start_view": 2,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
