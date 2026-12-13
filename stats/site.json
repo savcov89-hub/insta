@@ -1,6 +1,6 @@
 {
-  "schema": 1,
-  "updated_at": "2026-12-14T05:36:44+07:00",
+  "schema": 2,
+  "updated_at": "2026-12-14T06:33:49+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -211,6 +211,10 @@
       "goals": {
         "start_view": 2
       }
+    },
+    "2026-12-14": {
+      "visits": 1,
+      "users": 1
     }
   },
   "channels": {
@@ -261,6 +265,10 @@
         "goals": {
           "start_view": 2
         }
+      },
+      "2026-12-14": {
+        "visits": 1,
+        "users": 1
       }
     },
     "vk": {
@@ -539,6 +547,140 @@
       }
     }
   },
+  "racion": {
+    "url": "https://fitness-savtsov.ru/racion/",
+    "start_date": "2026-12-13",
+    "days": {
+      "2026-12-13": {
+        "visits": 18,
+        "users": 10
+      },
+      "2026-12-14": {
+        "visits": 1,
+        "users": 1
+      }
+    },
+    "channels": {
+      "ig": {
+        "2026-12-13": {
+          "visits": 4,
+          "users": 4
+        },
+        "2026-12-14": {
+          "visits": 1,
+          "users": 1
+        }
+      },
+      "vk": {
+        "2026-12-13": {
+          "visits": 2,
+          "users": 2
+        }
+      },
+      "yt": {},
+      "search": {
+        "2026-12-13": {
+          "visits": 9,
+          "users": 3
+        }
+      },
+      "search_yandex": {},
+      "search_google": {},
+      "direct": {},
+      "referral": {}
+    },
+    "variants_metrika": {
+      "490": {
+        "2026-12-13": {
+          "visits": 12,
+          "users": 5
+        },
+        "2026-12-14": {
+          "visits": 1,
+          "users": 1
+        }
+      },
+      "1490": {
+        "2026-12-13": {
+          "visits": 6,
+          "users": 5
+        }
+      }
+    },
+    "ab": {
+      "ok": true,
+      "since": 1794612850,
+      "since_date": "2026-11-14",
+      "variants": {
+        "490": {
+          "view": 2,
+          "scroll_50": 0,
+          "scroll_75": 0,
+          "quiz_start": 0,
+          "step_1": 0,
+          "step_2": 0,
+          "step_3": 0,
+          "step_4": 0,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        },
+        "1490": {
+          "view": 2,
+          "scroll_50": 0,
+          "scroll_75": 0,
+          "quiz_start": 0,
+          "step_1": 0,
+          "step_2": 0,
+          "step_3": 0,
+          "step_4": 0,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        }
+      },
+      "total": {
+        "view": 4,
+        "scroll_50": 0,
+        "scroll_75": 0,
+        "quiz_start": 0,
+        "step_1": 0,
+        "step_2": 0,
+        "step_3": 0,
+        "step_4": 0,
+        "calc": 0,
+        "bot_click": 0,
+        "bot_open": 0,
+        "offer_open": 0,
+        "pay_click": 0,
+        "paid": 0,
+        "rev": 0
+      },
+      "daily": {
+        "2026-12-13": {
+          "view": 4,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        }
+      },
+      "users_live": 0,
+      "orders_paid": 0,
+      "excluded_admin_events": 13
+    }
+  },
   "sources_30d": [
     {
       "source_id": "direct",
@@ -575,7 +717,7 @@
       "source": "Social network traffic",
       "engine_id": "social.instagram",
       "engine": "instagram.com",
-      "visits": 8,
+      "visits": 9,
       "users": 7,
       "start_view": 2,
       "tg_clicks": 0
@@ -667,7 +809,7 @@
       "source": "Social network traffic",
       "engine_id": "social.instagram",
       "engine": "instagram.com",
-      "visits": 13,
+      "visits": 14,
       "users": 12,
       "start_view": 2,
       "tg_clicks": 0
@@ -862,6 +1004,14 @@
     },
     {
       "path": "/racion/a/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-qkqeBpXnNhtKCakZDlT1PxwEMP1exf9l0nz788DeTA3TRO4wHCpCum7v0Ig_aem_MDPKgXOQ8XTDl8sMj5rw0g",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFA_374Gmgwybvq-nLBl6pNyBQCs0RzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAae4Og4mL0Be2DfHNA9nGd1UGc2C2cyMjuwGH5S14JuUrLeQMcGBZmT5OW5MUw_aem_khhzfPGC3SAa3Fcy5LrNng",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1191,6 +1341,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFA_374Gmgwybvq-nLBl6pNyBQCs0RzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAae4Og4mL0Be2DfHNA9nGd1UGc2C2cyMjuwGH5S14JuUrLeQMcGBZmT5OW5MUw_aem_khhzfPGC3SAa3Fcy5LrNng",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR84nZhOFMY4o397hg2PRQ-79UmWDcFTxPTTeY4Uae0C4bilFd0c4zfxD5ztKw_aem_3zkvyUcAyVF5DGCnqIPSjA",
       "visits": 1,
       "users": 1,
@@ -1312,14 +1470,6 @@
     },
     {
       "path": "/stati/kak-ispravit-osanku-u-vzroslogo/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/stati/nabor-myshechnoy-massy-dlya-muzhchin/",
       "visits": 1,
       "users": 1,
       "start_view": 0,
