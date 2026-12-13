@@ -2347,12 +2347,16 @@
     "media_branch": "media/nedosyp-i-zhir-v1-1312"
    },
    "st": {
-    "state": "uploading",
+    "state": "published",
     "container_id": "18666145984015498",
-    "updated": "2026-12-13T10:20:27+00:00",
+    "updated": "2026-12-13T11:00:07+00:00",
     "history": [
-     "13.12 17:20:27 видео отдано в Instagram"
-    ]
+     "13.12 17:20:27 видео отдано в Instagram",
+     "13.12 18:00:07 опубликован https://www.instagram.com/reel/Dg4poB_zeto/"
+    ],
+    "media_id": "18124717076086106",
+    "permalink": "https://www.instagram.com/reel/Dg4poB_zeto/",
+    "published_at": "2026-12-13T11:00:07+00:00"
    }
   },
   {
