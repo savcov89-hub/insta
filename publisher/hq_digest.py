@@ -99,7 +99,37 @@ def build_message(now=None):
 
     lines = [f"<b>Штаб @fitness_savtsov · {today:%d.%m.%Y}</b>"]
 
-    # 1. Воронка теста /start/ (с 10.12)
+    # 1. Главная воронка /racion/ (A/B 490 vs 1 490, с 13.12)
+    rac = site.get("racion") or {}
+    if rac.get("days") or (rac.get("ab") or {}).get("ok"):
+        rv_all, ru_all, _ = sum_site(rac.get("days"), "2026-12-13")
+        rv_today = ((rac.get("days") or {}).get(today_s) or {}).get("visits", 0)
+        rch = rac.get("channels") or {}
+        rig = sum_site(rch.get("ig"), "2026-12-13")[0]
+        rvk = sum_site(rch.get("vk"), "2026-12-13")[0]
+        rsr = sum_site(rch.get("search"), "2026-12-13")[0]
+        lines.append("")
+        lines.append("<b>Воронка /racion/ (A/B 490 vs 1 490):</b>")
+        lines.append(
+            f"• Визиты (Метрика): <b>{fmt(rv_all)}</b> (сегодня +{fmt(rv_today)}) · "
+            f"IG {fmt(rig)} · VK {fmt(rvk)} · Поиск {fmt(rsr)}"
+        )
+        ab = rac.get("ab") or {}
+        if ab.get("ok"):
+            tot = ab.get("total") or {}
+            v490 = (ab.get("variants") or {}).get("490") or {}
+            v1490 = (ab.get("variants") or {}).get("1490") or {}
+            lines.append(
+                f"• Живые (D1): просм. <b>{fmt(tot.get('view', 0))}</b> → квиз {fmt(tot.get('quiz_start', 0))} → "
+                f"расчёт {fmt(tot.get('calc', 0))} → бот {fmt(tot.get('bot_open', 0))} → "
+                f"оффер {fmt(tot.get('offer_open', 0))} → оплата <b>{fmt(tot.get('paid', 0))}</b> ({fmt(tot.get('rev', 0))} ₽)"
+            )
+            lines.append(
+                f"• Сплит: 490 ₽ ({fmt(v490.get('view', 0))} просм. / {fmt(v490.get('paid', 0))} опл.) vs "
+                f"1 490 ₽ ({fmt(v1490.get('view', 0))} просм. / {fmt(v1490.get('paid', 0))} опл.)"
+            )
+
+    # 2. Доп. воронка /start/ (с 10.12) и общие визиты сайта
     if site.get("days"):
         tv, tu, tg = sum_site(site["days"], TEST_START)
         _, _, tg_today = sum_site(site["days"], today_s)
@@ -107,16 +137,11 @@ def build_message(now=None):
         tg_total = tg.get("tg_audit", 0) + tg.get("tg_club", 0) + tg.get("tg_trainers", 0) + tg.get("tg_coaching", 0)
         lines.append("")
         lines.append(f"<b>Воронка /start/ (с 10.12):</b>")
-        lines.append(f"• Открыли /start/: <b>{fmt(sv)}</b> (сегодня +{fmt(tg_today.get('start_view', 0))})")
+        lines.append(f"• Открыли /start/: <b>{fmt(sv)}</b> (сегодня +{fmt(tg_today.get('start_view', 0))}) · Переходы в TG: <b>{fmt(tg_total)}</b>")
         lines.append(
             f"• Выбор: Разбор {fmt(tg.get('click_audit', 0))} · Клуб {fmt(tg.get('click_club', 0))} · "
             f"Тренеры {fmt(tg.get('click_trainers', 0))} · Ведение {fmt(tg.get('click_coaching', 0))} · "
             f"Статьи {fmt(tg.get('click_articles', 0))}"
-        )
-        lines.append(
-            f"• Переходы в TG: <b>{fmt(tg_total)}</b> "
-            f"(Разбор {fmt(tg.get('tg_audit', 0))} / Клуб {fmt(tg.get('tg_club', 0))} / "
-            f"Тренеры {fmt(tg.get('tg_trainers', 0))} / Ведение {fmt(tg.get('tg_coaching', 0))})"
         )
 
         # Источники за 7 дней

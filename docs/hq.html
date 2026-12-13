@@ -104,7 +104,8 @@ tr.total td { font-weight: 650; border-top: 1px solid var(--axis); border-bottom
 .empty { color: var(--muted); font-size: 13.5px; padding: 8px 0; }
 .statusbox { background: var(--wash); border-radius: 10px; padding: 11px 12px; font-size: 13.5px; }
 .statusbox p { margin: 4px 0 0; color: var(--fg2); font-size: 13px; }
-details.card summary { cursor: pointer; font-weight: 600; font-size: 15px; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+details.card summary { cursor: pointer; font-weight: 600; font-size: 15px; list-style: none; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+details.card summary > span:first-child { margin-right: auto; }
 details.card summary::after { content: "▾"; color: var(--muted); }
 details.card[open] summary::after { content: "▴"; }
 details.card[open] summary { margin-bottom: 10px; }
@@ -126,7 +127,7 @@ details.card[open] summary { margin-bottom: 10px; }
   <div id="banner"></div>
 
   <nav class="filters" aria-label="Период">
-    <button data-p="test" aria-pressed="false">Тест с 10.12</button>
+    <button data-p="racion" aria-pressed="false">Рационы с 13.12</button>
     <button data-p="7" aria-pressed="false">7 дней</button>
     <button data-p="14" aria-pressed="false">14 дней</button>
     <button data-p="30" aria-pressed="true">30 дней</button>
@@ -138,24 +139,32 @@ details.card[open] summary { margin-bottom: 10px; }
 
     <section class="card">
       <h2>Сквозная таблица по каналам <span class="pill" id="period-badge">30 дней</span></h2>
-      <p class="hint">Откуда приходит внимание → кто переходит на сайт и `/start/` → кто доходит до клика в Telegram.</p>
+      <p class="hint">Откуда приходит внимание → кто переходит на сайт и <code>/racion/</code> → кто доходит до бота и заявок.</p>
       <div class="tablewrap"><table id="t-channels"></table></div>
       <div class="insight" id="channel-insight"></div>
     </section>
 
-    <section class="card">
-      <h2>Тест форматов на <code>/start/</code> <a href="https://fitness-savtsov.ru/start/" target="_blank" rel="noopener">Открыть страницу ↗</a></h2>
-      <p class="hint">Сравнение интереса к 4 платным продуктам и контрольной кнопке «Просто статьи» за выбранный период.</p>
-      <div class="fbar-list" id="funnel-bars"></div>
-      <div class="mini-row" id="site-cta-row"></div>
+    <section class="card" id="racion-card">
+      <h2>Воронка <code>/racion/</code> · A/B тест (490 ₽ vs 1 490 ₽) <a href="https://fitness-savtsov.ru/racion/" target="_blank" rel="noopener">Открыть /racion/ ↗</a></h2>
+      <p class="hint">Основная ссылка в шапке IG и ВК (запущена 13 дек). Яндекс Метрика по каналам + живые события квиза и бота <code>@savtsov_pitanie_bot</code> из Cloudflare D1.</p>
+      <div class="fbar-list" id="racion-bars"></div>
+      <div class="tablewrap" style="margin-top:12px"><table id="t-racion-ab"></table></div>
+      <p class="note" id="racion-note"></p>
     </section>
 
     <section class="card">
       <h2>Визиты сайта и воронка по дням</h2>
-      <p class="hint">Столбцы — визиты на fitness-savtsov.ru по каналам. Оранжевые точки сверху — дни с открытиями /start/.</p>
+      <p class="hint">Столбцы — визиты на fitness-savtsov.ru по каналам. Оранжевые точки сверху — дни с переходами на <code>/racion/</code>.</p>
       <div class="legend" id="l-site-days"></div>
       <div class="chart" id="c-site-days"></div>
     </section>
+
+    <details class="card" id="start-details">
+      <summary><span>Дополнительная воронка <code>/start/</code> (форматы 1 990–15 000 ₽)</span> <span class="pill" id="start-summary-pill">0 открытий</span></summary>
+      <p class="hint">Сравнение интереса к 4 платным форматам и контрольной кнопке «Просто статьи». <a href="https://fitness-savtsov.ru/start/" target="_blank" rel="noopener">Открыть /start/ ↗</a></p>
+      <div class="fbar-list" id="funnel-bars"></div>
+      <div class="mini-row" id="site-cta-row"></div>
+    </details>
 
     <div class="two">
       <section class="card">
@@ -188,12 +197,12 @@ details.card[open] summary { margin-bottom: 10px; }
     </div>
 
     <details class="card">
-      <summary>Все источники Яндекс Метрики (сырая разбивка)</summary>
+      <summary><span>Все источники Яндекс Метрики (сырая разбивка)</span></summary>
       <div class="tablewrap"><table id="t-sources"></table></div>
     </details>
   </main>
 
-  <p class="foot">Обновляется автоматически через GitHub Actions (публичный репо <code>savcov89-hub/insta</code> — 0 ₽, без лимита минут, Cloudflare не расходуется). Время — новосибирское.<br>* Instagram принадлежит Meta, признанной в России экстремистской организацией.</p>
+  <p class="foot">Обновляется автоматически 4 раза в день через GitHub Actions (<code>savcov89-hub/insta</code>) и read-only эндпоинт <code>savtsov-ab-stats</code> (Cloudflare D1, бесплатный тариф). Время — новосибирское.<br>* Instagram принадлежит Meta, признанной в России экстремистской организацией.</p>
 </div>
 <div class="tip" id="tip" role="status" aria-live="polite"></div>
 
@@ -204,10 +213,14 @@ details.card[open] summary { margin-bottom: 10px; }
   var BRANCH = qs.get('branch') || 'main';
   var RAW = qs.get('raw') || ('https://raw.githubusercontent.com/savcov89-hub/insta/' + BRANCH + '/');
   var NSK = 7 * 3600e3, DAY = 864e5;
-  var TEST_START = '2026-12-10';
+  var RACION_START = '2026-12-13';
   var D = {};
   var period = '30';
-  try { var saved = localStorage.getItem('hq:period'); if (saved) period = saved; } catch (e) {}
+  try {
+    var saved = localStorage.getItem('hq:period');
+    if (saved === 'test') saved = 'racion';
+    if (saved) period = saved;
+  } catch (e) {}
 
   function $(id) { return document.getElementById(id); }
   function el(tag, attrs, text) {
@@ -252,11 +265,11 @@ details.card[open] summary { margin-bottom: 10px; }
 
   function cutoffKey() {
     if (period === '0') return '2000-01-01';
-    if (period === 'test') return TEST_START;
+    if (period === 'racion') return RACION_START;
     return dKey(Date.now() - (+period - 1) * DAY);
   }
   function periodLabel() {
-    if (period === 'test') return 'Тест с 10 дек';
+    if (period === 'racion') return 'Рационы с 13 дек';
     if (period === '0') return 'Всё время';
     return period + ' дней';
   }
@@ -304,6 +317,27 @@ details.card[open] summary { margin-bottom: 10px; }
     return out;
   }
 
+  function sumSimpleDays(map, cut) {
+    var out = { visits: 0, users: 0 };
+    Object.keys(map || {}).forEach(function (k) {
+      if (k < cut) return;
+      var d = map[k] || {};
+      out.visits += d.visits || 0;
+      out.users += d.users || 0;
+    });
+    return out;
+  }
+
+  function sumAbDaily(daily, cut) {
+    var out = { view: 0, calc: 0, bot_click: 0, bot_open: 0, offer_open: 0, pay_click: 0, paid: 0, rev: 0 };
+    Object.keys(daily || {}).forEach(function (k) {
+      if (k < cut) return;
+      var d = daily[k] || {};
+      Object.keys(out).forEach(function (f) { out[f] += d[f] || 0; });
+    });
+    return out;
+  }
+
   function drawStackedDays(box, keys, rows, series) {
     box.textContent = '';
     if (!keys.length) { box.appendChild(el('div', { class: 'empty' }, 'За выбранный период данных нет.')); return; }
@@ -335,8 +369,10 @@ details.card[open] summary { margin-bottom: 10px; }
         yCur -= bh;
         svg.appendChild(sv('rect', { x: cx - bw / 2, y: yCur, width: bw, height: Math.max(1, bh), rx: 2, fill: s.color }));
       });
-      if (r.start_view > 0) {
+      if (r.racion_visits > 0) {
         svg.appendChild(sv('circle', { cx: cx, cy: Math.max(padT - 4, yCur - 7), r: 4, fill: css('--s2'), stroke: css('--panel'), 'stroke-width': 1.5 }));
+      } else if (r.start_view > 0) {
+        svg.appendChild(sv('circle', { cx: cx, cy: Math.max(padT - 4, yCur - 7), r: 3, fill: css('--gray'), stroke: css('--panel'), 'stroke-width': 1.5 }));
       }
       if (i % labelEvery === 0 || i === keys.length - 1) {
         svg.appendChild(sv('text', { x: cx, y: Hh - 5, 'text-anchor': 'middle' }, dShort(k)));
@@ -347,8 +383,11 @@ details.card[open] summary { margin-bottom: 10px; }
         series.forEach(function (s) {
           if (r[s.key]) tRows.push({ color: s.color, value: num(r[s.key]), label: s.label });
         });
-        if (r.start_view) tRows.push({ color: css('--s2'), value: num(r.start_view), label: 'открыли /start/' });
-        if (r.tg) tRows.push({ color: css('--up'), value: num(r.tg), label: 'клики в TG' });
+        if (r.racion_visits) tRows.push({ color: css('--s2'), value: num(r.racion_visits), label: 'переходы на /racion/' });
+        if (r.racion_calc) tRows.push({ color: css('--s3'), value: num(r.racion_calc), label: 'расчётов КБЖУ (D1)' });
+        if (r.racion_paid) tRows.push({ color: css('--up'), value: num(r.racion_paid), label: 'оплат рационов' });
+        if (r.start_view) tRows.push({ color: css('--gray'), value: num(r.start_view), label: 'открыли /start/' });
+        if (r.tg) tRows.push({ color: css('--up'), value: num(r.tg), label: 'клики в TG (/start/)' });
         showTip(ev, dShort(k), tRows);
       });
       hit.addEventListener('pointerleave', hideTip);
@@ -417,6 +456,25 @@ details.card[open] summary { margin-bottom: 10px; }
     var otherSV = Math.max(0, (allS.goals.start_view || 0) - (igS.goals.start_view || 0) - (vkS.goals.start_view || 0) - (ytS.goals.start_view || 0) - (srS.goals.start_view || 0));
     var otherTG = Math.max(0, allS.tg - igS.tg - vkS.tg - ytS.tg - srS.tg);
 
+    // /racion/ metrics (Metrika + Cloudflare D1 A/B split)
+    var rac = site.racion || {};
+    var rCh = rac.channels || {};
+    var rAll = sumSimpleDays(rac.days, cut);
+    var rIg = sumSimpleDays(rCh.ig, cut);
+    var rVk = sumSimpleDays(rCh.vk, cut);
+    var rYt = sumSimpleDays(rCh.yt, cut);
+    var rSr = sumSimpleDays(rCh.search, cut);
+    var rOther = Math.max(0, rAll.visits - rIg.visits - rVk.visits - rYt.visits - rSr.visits);
+    var rVarM = rac.variants_metrika || {};
+    var rM490 = sumSimpleDays(rVarM['490'], cut);
+    var rM1490 = sumSimpleDays(rVarM['1490'], cut);
+    var ab = rac.ab || {};
+    var abOk = !!ab.ok;
+    var abTot = (abOk && ab.total) ? ab.total : {};
+    var ab490 = (abOk && ab.variants && ab.variants['490']) ? ab.variants['490'] : {};
+    var ab1490 = (abOk && ab.variants && ab.variants['1490']) ? ab.variants['1490'] : {};
+    var abPer = abOk ? sumAbDaily(ab.daily, cut) : { view: 0, calc: 0, bot_click: 0, bot_open: 0, offer_open: 0, pay_click: 0, paid: 0, rev: 0 };
+
     // IG metrics
     var igDaysKeys = Object.keys(acc.days || {}).filter(function (k) { return k >= cut; }).sort();
     var igViews = igDaysKeys.reduce(function (a, k) { return a + ((acc.days[k] || {}).views || 0); }, 0);
@@ -443,9 +501,9 @@ details.card[open] summary { margin-bottom: 10px; }
       { l: 'Просмотры (IG + VK)', v: compact(totalViews), d: 'В профиль IG: ' + num(igProfileViews) },
       { l: 'Подписчики всего', v: num(totalSubs), d: 'IG ' + num(igSubs) + ' · VK ' + num(vkSubs) + (ytActive ? ' · YT ' + num(ytSubs) : '') },
       { l: 'Визиты на сайт', v: num(allS.visits), d: 'Уник: ' + num(allS.users) + ' · Поиск: ' + num(srS.visits) },
-      { l: 'Открыли /start/', v: num(svCount), d: pct(svCount, allS.visits) + ' от визитов сайта', cls: svCount ? 'accent' : '' },
-      { l: 'Выбрали платный формат', v: num(allS.paidClicks), d: '«Просто статьи»: ' + num(allS.goals.click_articles || 0) },
-      { l: 'Заявки (клики в TG)', v: num(allS.tg), d: 'CR из /start/: ' + pct(allS.tg, svCount), cls: allS.tg ? 'accent' : '' },
+      { l: 'Переходы на /racion/', v: num(rAll.visits), d: 'IG ' + num(rIg.visits) + ' · VK ' + num(rVk.visits) + ' · A/B: ' + num(rM490.visits) + ' / ' + num(rM1490.visits), cls: rAll.visits ? 'accent' : '' },
+      { l: 'В бот (рационы)', v: abOk ? num(abPer.bot_open) : '—', d: abOk ? ('D1 просм.: ' + num(abPer.view) + ' · Расчёт: ' + num(abPer.calc) + ' · Клик: ' + num(abPer.bot_click)) : 'нет связи с D1', cls: abPer.bot_open ? 'accent' : '' },
+      { l: 'Оплаты / Выручка', v: abOk ? (abPer.rev > 0 ? num(abPer.rev) + ' ₽' : '0 ₽') : '—', d: abOk ? ('Оплат: ' + num(abPer.paid) + ' · Клик оплаты: ' + num(abPer.pay_click) + ' · Оффер: ' + num(abPer.offer_open)) : 'нет связи с D1', cls: abPer.paid ? 'accent' : '' },
     ].forEach(function (t) {
       var box = el('div', { class: 'tile' + (t.cls ? ' ' + t.cls : '') });
       box.appendChild(el('div', { class: 'l' }, t.l));
@@ -458,18 +516,18 @@ details.card[open] summary { margin-bottom: 10px; }
     var tbl = $('t-channels');
     tbl.textContent = '';
     var thead = el('thead'), hr = el('tr');
-    ['Канал', 'Подписчики', 'Просмотры / охват', 'Визиты', '/start/', 'Клики в TG', 'CR в TG'].forEach(function (h) {
+    ['Канал', 'Подписчики', 'Просмотры / охват', 'Визиты', '/racion/', '/start/', 'TG (/start/)'].forEach(function (h) {
       hr.appendChild(el('th', null, h));
     });
     thead.appendChild(hr);
     tbl.appendChild(thead);
     var tb = el('tbody');
     var rowsCh = [
-      { name: 'Instagram*', color: css('--s1'), subs: num(igSubs), reach: compact(igViews), visits: igS.visits, sv: igS.goals.start_view || 0, tg: igS.tg },
-      { name: 'ВКонтакте (savtsov_m)', color: css('--s4'), subs: num(vkSubs), reach: vkReach != null ? compact(vkReach) : 'ключ группы', visits: vkS.visits, sv: vkS.goals.start_view || 0, tg: vkS.tg },
-      { name: 'Поиск (Яндекс ' + srYa.visits + ' + Google ' + srGo.visits + ')', color: css('--s3'), subs: '—', reach: (site.webmaster && site.webmaster.status === 'ok') ? (num(site.webmaster.searchable_pages) + ' стр.') : 'ждёт индекс', visits: srS.visits, sv: srS.goals.start_view || 0, tg: srS.tg },
-      { name: 'Прямые, статьи и прочие', color: css('--gray'), subs: '—', reach: '—', visits: otherVisits, sv: otherSV, tg: otherTG },
-      { name: 'YouTube', color: css('--s2'), subs: ytActive ? num(ytSubs) : 'апелляция', reach: ytActive ? compact(ytViews) : 'кейс 8-8914000042603', visits: ytS.visits, sv: ytS.goals.start_view || 0, tg: ytS.tg },
+      { name: 'Instagram*', color: css('--s1'), subs: num(igSubs), reach: compact(igViews), visits: igS.visits, rac: rIg.visits, sv: igS.goals.start_view || 0, tg: igS.tg },
+      { name: 'ВКонтакте (savtsov_m)', color: css('--s4'), subs: num(vkSubs), reach: vkReach != null ? compact(vkReach) : 'ключ группы', visits: vkS.visits, rac: rVk.visits, sv: vkS.goals.start_view || 0, tg: vkS.tg },
+      { name: 'Поиск (Яндекс ' + srYa.visits + ' + Google ' + srGo.visits + ')', color: css('--s3'), subs: '—', reach: (site.webmaster && site.webmaster.status === 'ok') ? (num(site.webmaster.searchable_pages) + ' стр.') : 'ждёт индекс', visits: srS.visits, rac: rSr.visits, sv: srS.goals.start_view || 0, tg: srS.tg },
+      { name: 'Прямые, статьи и прочие', color: css('--gray'), subs: '—', reach: '—', visits: otherVisits, rac: rOther, sv: otherSV, tg: otherTG },
+      { name: 'YouTube', color: css('--s2'), subs: ytActive ? num(ytSubs) : 'апелляция', reach: ytActive ? compact(ytViews) : 'кейс 8-8914000042603', visits: ytS.visits, rac: rYt.visits, sv: ytS.goals.start_view || 0, tg: ytS.tg },
     ];
     rowsCh.forEach(function (r) {
       var tr = el('tr');
@@ -482,9 +540,9 @@ details.card[open] summary { margin-bottom: 10px; }
       tr.appendChild(el('td', null, r.subs));
       tr.appendChild(el('td', null, r.reach));
       tr.appendChild(el('td', null, num(r.visits)));
+      tr.appendChild(el('td', null, num(r.rac)));
       tr.appendChild(el('td', null, num(r.sv)));
       tr.appendChild(el('td', null, num(r.tg)));
-      tr.appendChild(el('td', null, pct(r.tg, r.sv)));
       tb.appendChild(tr);
     });
     var trTot = el('tr', { class: 'total' });
@@ -492,26 +550,99 @@ details.card[open] summary { margin-bottom: 10px; }
     trTot.appendChild(el('td', null, num(totalSubs)));
     trTot.appendChild(el('td', null, compact(totalViews)));
     trTot.appendChild(el('td', null, num(allS.visits)));
+    trTot.appendChild(el('td', null, num(rAll.visits)));
     trTot.appendChild(el('td', null, num(svCount)));
     trTot.appendChild(el('td', null, num(allS.tg)));
-    trTot.appendChild(el('td', null, pct(allS.tg, svCount)));
     tb.appendChild(trTot);
     tbl.appendChild(tb);
 
     // Insight
     var ins = $('channel-insight');
-    var bestCh = rowsCh.slice(0, 4).sort(function (a, b) { return (b.tg - a.tg) || (b.sv - a.sv) || (b.visits - a.visits); })[0];
+    var bestCh = rowsCh.slice(0, 4).sort(function (a, b) { return (b.rac - a.rac) || (b.visits - a.visits); })[0];
     ins.textContent = '';
     ins.appendChild(el('b', null, 'Вывод: '));
-    if (allS.tg > 0) {
-      ins.appendChild(document.createTextNode('Есть ' + num(allS.tg) + ' переходов в Telegram. Главный источник воронки — ' + bestCh.name + ' (' + num(bestCh.sv) + ' открытий /start/, ' + num(bestCh.tg) + ' кликов в TG).'));
-    } else if (svCount > 0) {
-      ins.appendChild(document.createTextNode('Страницу /start/ открыли ' + num(svCount) + ' раз (лидер по переходам: ' + bestCh.name + '), кликов в Telegram пока 0 — копим выборку теста 10–24 декабря.'));
+    if (abOk && abPer.paid > 0) {
+      ins.appendChild(document.createTextNode('По воронке /racion/ уже ' + num(abPer.paid) + ' оплат на ' + num(abPer.rev) + ' ₽ (визитов на /racion/: ' + num(rAll.visits) + ', лидер: ' + bestCh.name + ').'));
+    } else if (abOk && (abPer.bot_open > 0 || abPer.calc > 0)) {
+      ins.appendChild(document.createTextNode('На /racion/ ' + num(rAll.visits) + ' визитов по Метрике (IG ' + num(rIg.visits) + ', VK ' + num(rVk.visits) + '). Живые в D1: ' + num(abPer.view) + ' просм. → ' + num(abPer.calc) + ' расчётов → ' + num(abPer.bot_open) + ' в боте, оплат пока 0.'));
+    } else if (rAll.visits > 0 || (abOk && abPer.view > 0)) {
+      ins.appendChild(document.createTextNode('По новой ссылке /racion/ уже ' + num(rAll.visits) + ' визитов в Метрике (IG ' + num(rIg.visits) + ', VK ' + num(rVk.visits) + ', прочие ' + num(rOther) + ') и ' + (abOk ? num(abPer.view) : '—') + ' живых просмотров в D1 (без тестовых сессий админа). До расчёта и бота внешние пока не дошли — копим выборку A/B теста.'));
     } else {
-      ins.appendChild(document.createTextNode('За выбранный период на сайте ' + num(allS.visits) + ' визитов (из IG: ' + num(igS.visits) + ', из VK: ' + num(vkS.visits) + ', из поиска: ' + num(srS.visits) + '). Новая воронка /start/ запущена 10 декабря — ждём первых переходов.'));
+      ins.appendChild(document.createTextNode('За выбранный период на сайте ' + num(allS.visits) + ' визитов (из IG: ' + num(igS.visits) + ', из VK: ' + num(vkS.visits) + ', из поиска: ' + num(srS.visits) + '). Новая воронка /racion/ запущена 13 декабря — ждём первых переходов.'));
     }
 
-    // Funnel bars (/start/)
+    // /racion/ Hero Card: funnel bars + A/B split table
+    var rb = $('racion-bars');
+    rb.textContent = '';
+    var rSteps = [
+      { name: 'Визиты на /racion/ (Метрика, период)', sub: '490 ₽: ' + num(rM490.visits) + ' · 1 490 ₽: ' + num(rM1490.visits), v: rAll.visits, color: css('--s1') },
+      { name: 'Живые просмотры (D1, сплит-тест)', sub: 'без тестов админа', v: abTot.view || 0, color: css('--s2') },
+      { name: 'Скролл 50% / Старт квиза', sub: 'скролл 50%: ' + num(abTot.scroll_50 || 0) + ' · квиз: ' + num(abTot.quiz_start || 0), v: Math.max(abTot.scroll_50 || 0, abTot.quiz_start || 0), color: css('--s4') },
+      { name: 'Расчёт КБЖУ + 1-й день меню', sub: 'CR от D1 просм.: ' + pct(abTot.calc || 0, abTot.view || 0), v: abTot.calc || 0, color: css('--s3') },
+      { name: 'Перешли в бот (@savtsov_pitanie_bot)', sub: 'клик: ' + num(abTot.bot_click || 0) + ' · старт: ' + num(abTot.bot_open || 0), v: abTot.bot_open || 0, color: css('--s1') },
+      { name: 'Открыли оффер / Клик в оплату', sub: 'оффер: ' + num(abTot.offer_open || 0) + ' · оплата: ' + num(abTot.pay_click || 0), v: Math.max(abTot.offer_open || 0, abTot.pay_click || 0), color: css('--s2') },
+      { name: 'Оплаты', sub: 'выручка: ' + num(abTot.rev || 0) + ' ₽', v: abTot.paid || 0, color: css('--up') },
+    ];
+    var maxR = Math.max.apply(null, rSteps.map(function (s) { return s.v || 0; })) || 1;
+    rSteps.forEach(function (s) {
+      var row = el('div', { class: 'fbar-row' });
+      var nm = el('div', { class: 'fbar-name' }, s.name);
+      nm.appendChild(el('span', null, s.sub));
+      var nums = el('div', { class: 'fbar-nums' });
+      nums.appendChild(el('b', null, num(s.v)));
+      var trk = el('div', { class: 'fbar-track' });
+      if (s.v > 0) {
+        var fill = el('div', { class: 'fbar-fill' });
+        fill.style.width = Math.max(3, (s.v / maxR) * 100) + '%';
+        fill.style.background = s.color;
+        trk.appendChild(fill);
+      }
+      row.appendChild(nm); row.appendChild(nums); row.appendChild(trk);
+      rb.appendChild(row);
+    });
+
+    var trab = $('t-racion-ab');
+    trab.textContent = '';
+    var abTh = el('thead'), abHr = el('tr');
+    ['Этап A/B теста (с 13 дек)', '490 ₽ (/racion/a/)', '1 490 ₽ (/racion/b/)', 'Всего'].forEach(function (h) {
+      abHr.appendChild(el('th', null, h));
+    });
+    abTh.appendChild(abHr); trab.appendChild(abTh);
+    var abTb = el('tbody');
+    function rpvStr(v) {
+      var vw = v.view || 0, rv = v.rev || 0;
+      if (!vw) return num(rv) + ' ₽';
+      return num(rv) + ' ₽ (' + num((rv / vw) * 100) + ' ₽/100)';
+    }
+    [
+      ['Визиты (Метрика, период)', num(rM490.visits) + ' (' + num(rM490.users) + ' ун.)', num(rM1490.visits) + ' (' + num(rM1490.users) + ' ун.)', num(rAll.visits) + ' (' + num(rAll.users) + ' ун.)'],
+      ['Живые просмотры (D1)', num(ab490.view || 0), num(ab1490.view || 0), num(abTot.view || 0)],
+      ['Скролл 50% / 75%', num(ab490.scroll_50 || 0) + ' / ' + num(ab490.scroll_75 || 0), num(ab1490.scroll_50 || 0) + ' / ' + num(ab1490.scroll_75 || 0), num(abTot.scroll_50 || 0) + ' / ' + num(abTot.scroll_75 || 0)],
+      ['Квиз: старт → шаг 4', num(ab490.quiz_start || 0) + ' → ' + num(ab490.step_4 || 0), num(ab1490.quiz_start || 0) + ' → ' + num(ab1490.step_4 || 0), num(abTot.quiz_start || 0) + ' → ' + num(abTot.step_4 || 0)],
+      ['Расчёт КБЖУ + 1-й день', num(ab490.calc || 0), num(ab1490.calc || 0), num(abTot.calc || 0)],
+      ['В бот: клик → старт', num(ab490.bot_click || 0) + ' → ' + num(ab490.bot_open || 0), num(ab1490.bot_click || 0) + ' → ' + num(ab1490.bot_open || 0), num(abTot.bot_click || 0) + ' → ' + num(abTot.bot_open || 0)],
+      ['Открыли оффер', num(ab490.offer_open || 0), num(ab1490.offer_open || 0), num(abTot.offer_open || 0)],
+      ['Клик в оплату', num(ab490.pay_click || 0), num(ab1490.pay_click || 0), num(abTot.pay_click || 0)],
+      ['Оплаты', num(ab490.paid || 0), num(ab1490.paid || 0), num(abTot.paid || 0)],
+      ['Выручка (RPV на 100 просм.)', rpvStr(ab490), rpvStr(ab1490), rpvStr(abTot)],
+    ].forEach(function (rowData, idx) {
+      var tr = el('tr', idx === 9 ? { class: 'total' } : null);
+      rowData.forEach(function (cell) { tr.appendChild(el('td', null, cell)); });
+      abTb.appendChild(tr);
+    });
+    trab.appendChild(abTb);
+
+    var rNote = $('racion-note');
+    rNote.textContent = '';
+    if (abOk) {
+      rNote.textContent = 'Автоматически исключено тестовых событий админа (tg_270722409): ' + num(ab.excluded_admin_events || 0) + ' · Живых пользователей в боте: ' + num(ab.users_live || 0) + ' · Оплаченных заказов: ' + num(ab.orders_paid || 0) + '. Метрика может включать собственные переходы браузера — для чистой конверсии ориентируйся на колонку D1.';
+    } else {
+      rNote.textContent = 'Живые события D1 пока не загрузились (' + (ab.error || 'ожидает обновления hq-stats') + ').';
+    }
+
+    // Funnel bars (/start/) inside collapsible details
+    var sp = $('start-summary-pill');
+    if (sp) sp.textContent = num(svCount) + ' откр. · ' + num(allS.tg) + ' в TG';
     var fb = $('funnel-bars');
     fb.textContent = '';
     var formats = [
@@ -579,9 +710,14 @@ details.card[open] summary { margin-bottom: 10px; }
       var vvk = (((ch.vk || {})[k] || {}).visits) || 0;
       var vsr = (((ch.search || {})[k] || {}).visits) || 0;
       var g = (site.days[k] || {}).goals || {};
+      var rDay = (rac.days || {})[k] || {};
+      var abDay = (ab.daily || {})[k] || {};
       return {
         total: tot, ig: vig, vk: vvk, search: vsr,
         other: Math.max(0, tot - vig - vvk - vsr),
+        racion_visits: rDay.visits || 0,
+        racion_calc: abDay.calc || 0,
+        racion_paid: abDay.paid || 0,
         start_view: g.start_view || 0,
         tg: (g.tg_audit || 0) + (g.tg_club || 0) + (g.tg_trainers || 0) + (g.tg_coaching || 0),
       };
@@ -653,7 +789,10 @@ details.card[open] summary { margin-bottom: 10px; }
       pages.slice(0, 8).forEach(function (p) {
         var tr = el('tr');
         var td0 = el('td', { class: 'wrapcell' });
-        var label = p.path === '/' ? '/ (Главная)' : p.path.replace(/^\/stati\//, 'статья: ').replace(/\/$/, '');
+        var label = p.path === '/' ? '/ (Главная)'
+          : p.path.indexOf('/racion/a') === 0 ? '/racion/a/ (490 ₽)'
+          : p.path.indexOf('/racion/b') === 0 ? '/racion/b/ (1 490 ₽)'
+          : p.path.replace(/^\/stati\//, 'статья: ').replace(/\/$/, '');
         td0.appendChild(el('a', { href: 'https://fitness-savtsov.ru' + p.path, target: '_blank', rel: 'noopener' }, label.slice(0, 46)));
         tr.appendChild(td0);
         tr.appendChild(el('td', null, num(p.visits)));
@@ -674,7 +813,7 @@ details.card[open] summary { margin-bottom: 10px; }
       var vTiles = el('div', { class: 'tiles', style: 'margin-bottom:10px' });
       [
         { l: 'Подписчики', v: num(vk.group.members_count), d: mDelta != null ? ((mDelta >= 0 ? '+' : '') + mDelta + ' за период') : 'копим историю' },
-        { l: 'Визиты ?s=vk', v: num(vkS.visits), d: '/start/: ' + num(vkS.goals.start_view || 0) + ' · TG: ' + num(vkS.tg) },
+        { l: 'Визиты ?s=vk', v: num(vkS.visits), d: '/racion/: ' + num(rVk.visits) + ' · /start/: ' + num(vkS.goals.start_view || 0) },
         { l: 'Охват (период)', v: vkReach != null ? compact(vkReach) : '—', d: vk.token_mode === 'user' ? 'из stats.get' : 'нужен user-токен' },
       ].forEach(function (t) {
         var b = el('div', { class: 'tile' });

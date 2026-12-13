@@ -28,6 +28,8 @@ DRY = os.environ.get("DRY_RUN") == "1"
 
 METRIKA_API = "https://api-metrika.yandex.net/stat/v1/data"
 WEBMASTER_API = "https://api.webmaster.yandex.net/v4"
+AB_SUMMARY_URL = os.environ.get("RACION_AB_URL", "https://savtsov-ab-stats.savcov89.workers.dev/ab-summary").strip()
+RACION_START_DATE = os.environ.get("RACION_START_DATE", "2026-12-13").strip()
 
 # 11 целей воронки /start/ (порядок важен — используется при парсинге metrics[])
 GOALS = [
@@ -223,6 +225,87 @@ def fetch_metrika_pages(token, date1, date2):
     return out
 
 
+def fetch_metrika_simple_daily(token, date1, date2, flt=None):
+    params = {
+        "ids": COUNTER_ID,
+        "date1": date1,
+        "date2": date2,
+        "metrics": "ym:s:visits,ym:s:users",
+        "dimensions": "ym:s:date",
+        "sort": "ym:s:date",
+        "limit": "1000",
+        "accuracy": "full",
+    }
+    if flt:
+        params["filters"] = flt
+    d = http_json(METRIKA_API, token, params)
+    days = {}
+    for row in d.get("data", []):
+        day = row["dimensions"][0].get("name")
+        m = row.get("metrics", [])
+        if not day:
+            continue
+        v, u = int(round(m[0] or 0)), int(round(m[1] or 0))
+        if v or u:
+            days[day] = {"visits": v, "users": u}
+    return days
+
+
+def fetch_racion_ab():
+    if not AB_SUMMARY_URL:
+        return {"ok": False, "error": "RACION_AB_URL empty"}
+    req = urllib.request.Request(
+        AB_SUMMARY_URL,
+        headers={"User-Agent": "fitness-savtsov-hq/1.0", "Accept": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read().decode("utf-8") or "{}")
+    except Exception as e:
+        log(f"racion ab-summary ошибка: {type(e).__name__}: {e}")
+        return {"ok": False, "error": f"{type(e).__name__}: {e}"}
+
+
+def fetch_racion_stats(token, date1, date2):
+    base_flt = "ym:s:startURL=@'/racion'"
+    try:
+        days = fetch_metrika_simple_daily(token, date1, date2, base_flt)
+    except APIError as e:
+        log(f"метрика racion all: {e}")
+        days = {}
+    r_channels = {}
+    for key, flts in CHANNEL_FILTERS.items():
+        merged = {}
+        for flt in flts:
+            try:
+                part = fetch_metrika_simple_daily(token, date1, date2, f"({flt}) AND ({base_flt})")
+            except APIError as e:
+                log(f"метрика racion {key}: {e}")
+                continue
+            for day, b in part.items():
+                cur = merged.get(day)
+                if not cur or b["visits"] > cur["visits"]:
+                    merged[day] = b
+        r_channels[key] = dict(sorted(merged.items()))
+    variants_m = {}
+    for var_key, url_part in (("490", "/racion/a"), ("1490", "/racion/b")):
+        try:
+            variants_m[var_key] = fetch_metrika_simple_daily(token, date1, date2, f"ym:s:startURL=@'{url_part}'")
+        except APIError as e:
+            log(f"метрика racion {var_key}: {e}")
+            variants_m[var_key] = {}
+    ab = fetch_racion_ab()
+    log(f"racion: метрика {sum(x['visits'] for x in days.values())} виз., D1 ok={ab.get('ok')}")
+    return {
+        "url": f"https://{SITE_HOST}/racion/",
+        "start_date": date1,
+        "days": days,
+        "channels": r_channels,
+        "variants_metrika": variants_m,
+        "ab": ab,
+    }
+
+
 def fetch_webmaster(token):
     out = {"status": "error", "host": SITE_HOST}
     try:
@@ -342,17 +425,19 @@ def collect(token):
     sources_all = fetch_metrika_sources(token, START_DATE, today)
     pages_30d = fetch_metrika_pages(token, d30, today)
     pages_all = fetch_metrika_pages(token, START_DATE, today)
+    racion = fetch_racion_stats(token, RACION_START_DATE, today)
     webmaster = fetch_webmaster(token)
     log(f"вебмастер: {webmaster.get('status')}")
 
     return {
-        "schema": 1,
+        "schema": 2,
         "updated_at": now.isoformat(timespec="seconds"),
         "counter_id": COUNTER_ID,
         "host": SITE_HOST,
         "goals_map": {name: gid for name, gid in GOALS},
         "days": days,
         "channels": channels,
+        "racion": racion,
         "sources_30d": sources_30d,
         "sources_all": sources_all,
         "pages_30d": pages_30d,

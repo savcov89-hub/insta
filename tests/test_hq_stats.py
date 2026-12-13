@@ -53,6 +53,28 @@ class TestSiteStats(unittest.TestCase):
         self.assertIn("s=vk", vk_flt)
         self.assertIn("utm_source=vk", vk_flt)
 
+    def test_racion_stats_collects_metrika_and_ab(self):
+        def fake_simple(token, d1, d2, flt=None):
+            if flt == "ym:s:startURL=@'/racion'":
+                return {"2026-12-13": {"visits": 10, "users": 7}}
+            if "/racion/a" in (flt or ""):
+                return {"2026-12-13": {"visits": 6, "users": 4}}
+            if "/racion/b" in (flt or ""):
+                return {"2026-12-13": {"visits": 4, "users": 3}}
+            if "s=vk" in (flt or ""):
+                return {"2026-12-13": {"visits": 2, "users": 2}}
+            return {}
+
+        fake_ab = {"ok": True, "total": {"view": 4, "calc": 1, "paid": 0, "rev": 0}}
+        with mock.patch.object(stats_site, "fetch_metrika_simple_daily", side_effect=fake_simple), \
+             mock.patch.object(stats_site, "fetch_racion_ab", return_value=fake_ab):
+            res = stats_site.fetch_racion_stats("tok", "2026-12-13", "2026-12-14")
+        self.assertEqual(res["days"]["2026-12-13"]["visits"], 10)
+        self.assertEqual(res["variants_metrika"]["490"]["2026-12-13"]["visits"], 6)
+        self.assertEqual(res["variants_metrika"]["1490"]["2026-12-13"]["visits"], 4)
+        self.assertEqual(res["channels"]["vk"]["2026-12-13"]["visits"], 2)
+        self.assertTrue(res["ab"]["ok"])
+
 
 class TestVKStats(unittest.TestCase):
     def test_group_token_mode_falls_back_gracefully(self):
@@ -109,13 +131,21 @@ class TestDigest(unittest.TestCase):
             (p / "site.json").write_text(json.dumps({
                 "days": {"2026-12-10": {"visits": 15, "users": 12, "goals": {"start_view": 4, "click_audit": 2, "tg_audit": 1}}},
                 "channels": {"ig": {"2026-12-10": {"visits": 8, "users": 7}}, "vk": {"2026-12-10": {"visits": 3, "users": 3}}, "search": {"2026-12-10": {"visits": 2, "users": 2}}},
+                "racion": {
+                    "days": {"2026-12-13": {"visits": 10, "users": 8}},
+                    "channels": {"ig": {"2026-12-13": {"visits": 6, "users": 5}}, "vk": {"2026-12-13": {"visits": 4, "users": 3}}},
+                    "ab": {"ok": True, "total": {"view": 5, "quiz_start": 2, "calc": 1, "bot_open": 1, "offer_open": 1, "paid": 1, "rev": 490},
+                           "variants": {"490": {"view": 3, "paid": 1}, "1490": {"view": 2, "paid": 0}}},
+                },
             }), encoding="utf-8")
             (p / "reels.json").write_text(json.dumps({"followers_count": 3200}), encoding="utf-8")
             (p / "account.json").write_text(json.dumps({"days": {"2026-12-09": {"views": 2341, "profile_views": 14}}}), encoding="utf-8")
             (p / "vk.json").write_text(json.dumps({"group": {"members_count": 224}, "members_history": {"2026-12-10": 224}}), encoding="utf-8")
             (p / "youtube.json").write_text(json.dumps({"status": "appeal_pending", "appeal_case": "8-8914000042603"}), encoding="utf-8")
             with mock.patch.object(hq_digest, "STATS", p):
-                msg = hq_digest.build_message(dt.datetime(2026, 12, 10, 21, 17, tzinfo=hq_digest.NSK))
+                msg = hq_digest.build_message(dt.datetime(2026, 12, 13, 21, 17, tzinfo=hq_digest.NSK))
+        self.assertIn("Воронка /racion/", msg)
+        self.assertIn("490 ₽", msg)
         self.assertIn("Воронка /start/", msg)
         self.assertIn("Переходы в TG: <b>1</b>", msg)
         self.assertIn("224", msg)
