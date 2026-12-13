@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T11:43:42+07:00",
+  "updated_at": "2026-12-13T15:41:41+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -206,8 +206,11 @@
       }
     },
     "2026-12-13": {
-      "visits": 2,
-      "users": 1
+      "visits": 9,
+      "users": 5,
+      "goals": {
+        "start_view": 1
+      }
     }
   },
   "channels": {
@@ -251,6 +254,13 @@
       "2026-12-10": {
         "visits": 5,
         "users": 5
+      },
+      "2026-12-13": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1
+        }
       }
     },
     "vk": {
@@ -297,8 +307,8 @@
         "users": 1
       },
       "2026-12-13": {
-        "visits": 2,
-        "users": 1
+        "visits": 5,
+        "users": 2
       }
     },
     "search_yandex": {
@@ -321,8 +331,8 @@
         "users": 1
       },
       "2026-12-13": {
-        "visits": 2,
-        "users": 1
+        "visits": 5,
+        "users": 2
       }
     },
     "direct": {
@@ -508,6 +518,10 @@
           "click_audit": 1,
           "click_articles": 1
         }
+      },
+      "2026-12-13": {
+        "visits": 1,
+        "users": 1
       }
     },
     "referral": {
@@ -527,19 +541,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 134,
-      "users": 86,
+      "visits": 135,
+      "users": 87,
       "start_view": 9,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "social",
-      "source": "Social network traffic",
-      "engine_id": "social.instagram",
-      "engine": "instagram.com",
-      "visits": 6,
-      "users": 6,
-      "start_view": 0,
       "tg_clicks": 0
     },
     {
@@ -547,8 +551,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 5,
-      "users": 3,
+      "visits": 7,
+      "users": 4,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -557,9 +561,19 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 4,
+      "visits": 7,
       "users": 3,
       "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.instagram",
+      "engine": "instagram.com",
+      "visits": 7,
+      "users": 7,
+      "start_view": 1,
       "tg_clicks": 0
     },
     {
@@ -619,8 +633,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 183,
-      "users": 121,
+      "visits": 184,
+      "users": 122,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -629,8 +643,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 19,
-      "users": 4,
+      "visits": 21,
+      "users": 5,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -639,9 +653,9 @@
       "source": "Social network traffic",
       "engine_id": "social.instagram",
       "engine": "instagram.com",
-      "visits": 11,
-      "users": 11,
-      "start_view": 0,
+      "visits": 12,
+      "users": 12,
+      "start_view": 1,
       "tg_clicks": 0
     },
     {
@@ -649,7 +663,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 5,
+      "visits": 8,
       "users": 4,
       "start_view": 0,
       "tg_clicks": 0
@@ -755,6 +769,22 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/",
+      "visits": 3,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start2/",
+      "visits": 3,
+      "users": 3,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
       "visits": 3,
       "users": 1,
@@ -788,6 +818,14 @@
     },
     {
       "path": "/assets/tasks-home-v2.png",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?qa=1",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -843,7 +881,7 @@
       "tg_clicks": 0
     },
     {
-      "path": "/start/?s=home_coaching#coaching",
+      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFAhvYvYZ_8IAnqnvRYf4Y2KwoSOS9zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAade6rPvs5GwMJY4KtZ1GqT0c0nXljqQQ1tR9I7tSRUuSYtxHpBbr2JCJdeIhA_aem_gLf9lcgk0CdZQKQ6mjxCvQ",
       "visits": 1,
       "users": 1,
       "start_view": 1,
@@ -851,10 +889,10 @@
       "tg_clicks": 0
     },
     {
-      "path": "/start2/",
+      "path": "/start/?s=home_coaching#coaching",
       "visits": 1,
       "users": 1,
-      "start_view": 0,
+      "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -981,6 +1019,22 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/",
+      "visits": 3,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start2/",
+      "visits": 3,
+      "users": 3,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
       "visits": 3,
       "users": 1,
@@ -1053,6 +1107,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?qa=1",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/seo-nonexistent-check-20261116/",
       "visits": 1,
       "users": 1,
@@ -1101,7 +1163,7 @@
       "tg_clicks": 0
     },
     {
-      "path": "/start/?s=home_coaching#coaching",
+      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFAhvYvYZ_8IAnqnvRYf4Y2KwoSOS9zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAade6rPvs5GwMJY4KtZ1GqT0c0nXljqQQ1tR9I7tSRUuSYtxHpBbr2JCJdeIhA_aem_gLf9lcgk0CdZQKQ6mjxCvQ",
       "visits": 1,
       "users": 1,
       "start_view": 1,
@@ -1109,10 +1171,10 @@
       "tg_clicks": 0
     },
     {
-      "path": "/start2/",
+      "path": "/start/?s=home_coaching#coaching",
       "visits": 1,
       "users": 1,
-      "start_view": 0,
+      "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1214,30 +1276,6 @@
     },
     {
       "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAac1a6sPQqVV1v1uroNgax9-pfYmXecZjt59Z-GbOVrDj1n9vn3bipjraDHa5Q_aem_ZsNtvb6f1tmlszg071jizQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbabnvzKIeVJCrVeTt6RAxliajcSon7mHGSOGTmQ35PWLCvDXNjT1rIgwtHQ_aem_Tsf1mk91KLWYR-F9RA29Kw",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadCi5XsrLoO6iFZ7W4SmHhSKvcE8LIJxJzbeHFnk9Q80PnkJ3YsIFfUwBh7vw_aem_G1aVN7pHyYWKiNzkwcrKoA",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaerCF8edFgBtom84iF48pmXjKtEceDg8qSE4Ccq_KGI90rDVqLWVsr9cfP4sw_aem_Dh2_S1JQzT1K4q4Sm_QMjg",
       "visits": 1,
       "users": 1,
       "start_view": 0,
