@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-14T06:33:49+07:00",
+  "updated_at": "2026-12-14T06:39:45+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -549,12 +549,8 @@
   },
   "racion": {
     "url": "https://fitness-savtsov.ru/racion/",
-    "start_date": "2026-12-13",
+    "start_date": "2026-12-14",
     "days": {
-      "2026-12-13": {
-        "visits": 18,
-        "users": 10
-      },
       "2026-12-14": {
         "visits": 1,
         "users": 1
@@ -562,28 +558,14 @@
     },
     "channels": {
       "ig": {
-        "2026-12-13": {
-          "visits": 4,
-          "users": 4
-        },
         "2026-12-14": {
           "visits": 1,
           "users": 1
         }
       },
-      "vk": {
-        "2026-12-13": {
-          "visits": 2,
-          "users": 2
-        }
-      },
+      "vk": {},
       "yt": {},
-      "search": {
-        "2026-12-13": {
-          "visits": 9,
-          "users": 3
-        }
-      },
+      "search": {},
       "search_yandex": {},
       "search_google": {},
       "direct": {},
@@ -591,29 +573,20 @@
     },
     "variants_metrika": {
       "490": {
-        "2026-12-13": {
-          "visits": 12,
-          "users": 5
-        },
         "2026-12-14": {
           "visits": 1,
           "users": 1
         }
       },
-      "1490": {
-        "2026-12-13": {
-          "visits": 6,
-          "users": 5
-        }
-      }
+      "1490": {}
     },
     "ab": {
       "ok": true,
-      "since": 1794612850,
-      "since_date": "2026-11-14",
+      "since": 1797181200,
+      "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 2,
+          "view": 0,
           "scroll_50": 0,
           "scroll_75": 0,
           "quiz_start": 0,
@@ -630,7 +603,7 @@
           "rev": 0
         },
         "1490": {
-          "view": 2,
+          "view": 0,
           "scroll_50": 0,
           "scroll_75": 0,
           "quiz_start": 0,
@@ -648,7 +621,7 @@
         }
       },
       "total": {
-        "view": 4,
+        "view": 0,
         "scroll_50": 0,
         "scroll_75": 0,
         "quiz_start": 0,
@@ -664,18 +637,7 @@
         "paid": 0,
         "rev": 0
       },
-      "daily": {
-        "2026-12-13": {
-          "view": 4,
-          "calc": 0,
-          "bot_click": 0,
-          "bot_open": 0,
-          "offer_open": 0,
-          "pay_click": 0,
-          "paid": 0,
-          "rev": 0
-        }
-      },
+      "daily": {},
       "users_live": 0,
       "orders_paid": 0,
       "excluded_admin_events": 13
