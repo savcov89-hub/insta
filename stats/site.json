@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T23:58:23+07:00",
+  "updated_at": "2026-12-13T11:43:42+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -197,13 +197,17 @@
       }
     },
     "2026-12-12": {
-      "visits": 5,
+      "visits": 6,
       "users": 4,
       "goals": {
-        "start_view": 4,
+        "start_view": 6,
         "click_audit": 1,
         "click_articles": 1
       }
+    },
+    "2026-12-13": {
+      "visits": 2,
+      "users": 1
     }
   },
   "channels": {
@@ -291,6 +295,10 @@
       "2026-12-12": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-13": {
+        "visits": 2,
+        "users": 1
       }
     },
     "search_yandex": {
@@ -310,6 +318,10 @@
       },
       "2026-12-12": {
         "visits": 1,
+        "users": 1
+      },
+      "2026-12-13": {
+        "visits": 2,
         "users": 1
       }
     },
@@ -489,10 +501,10 @@
         }
       },
       "2026-12-12": {
-        "visits": 3,
+        "visits": 4,
         "users": 2,
         "goals": {
-          "start_view": 3,
+          "start_view": 5,
           "click_audit": 1,
           "click_articles": 1
         }
@@ -516,8 +528,8 @@
       "engine_id": null,
       "engine": null,
       "visits": 134,
-      "users": 87,
-      "start_view": 7,
+      "users": 86,
+      "start_view": 9,
       "tg_clicks": 0
     },
     {
@@ -525,8 +537,8 @@
       "source": "Social network traffic",
       "engine_id": "social.instagram",
       "engine": "instagram.com",
-      "visits": 7,
-      "users": 7,
+      "visits": 6,
+      "users": 6,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -536,6 +548,16 @@
       "engine_id": null,
       "engine": null,
       "visits": 5,
+      "users": 3,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.google",
+      "engine": "Google",
+      "visits": 4,
       "users": 3,
       "start_view": 0,
       "tg_clicks": 0
@@ -571,16 +593,6 @@
       "tg_clicks": 0
     },
     {
-      "source_id": "organic",
-      "source": "Search engine traffic",
-      "engine_id": "organic.google",
-      "engine": "Google",
-      "visits": 2,
-      "users": 2,
-      "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
       "source_id": "referral",
       "source": "Link traffic",
       "engine_id": "referral.addcatalogs.manyweb.ru",
@@ -607,9 +619,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 182,
+      "visits": 183,
       "users": 121,
-      "start_view": 7,
+      "start_view": 9,
       "tg_clicks": 0
     },
     {
@@ -633,6 +645,16 @@
       "tg_clicks": 0
     },
     {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.google",
+      "engine": "Google",
+      "visits": 5,
+      "users": 4,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
       "source_id": "social",
       "source": "Social network traffic",
       "engine_id": "social.facebook",
@@ -650,16 +672,6 @@
       "visits": 4,
       "users": 4,
       "start_view": 4,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "organic",
-      "source": "Search engine traffic",
-      "engine_id": "organic.google",
-      "engine": "Google",
-      "visits": 3,
-      "users": 3,
-      "start_view": 0,
       "tg_clicks": 0
     },
     {
@@ -704,8 +716,8 @@
     },
     {
       "path": "/",
-      "visits": 35,
-      "users": 30,
+      "visits": 34,
+      "users": 29,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -747,6 +759,14 @@
       "visits": 3,
       "users": 1,
       "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start1/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 2,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -831,6 +851,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/start2/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/",
       "visits": 1,
       "users": 1,
@@ -856,14 +884,6 @@
     },
     {
       "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEm1Q88yZR69zXNnbydkUB2g6xiZpRzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeS1iHwJeJ_MMeS3XY5Z9UCdSMvxzY0pKEoPMZCh2B396HKcMFCxREX6f5b3g_aem_8mIOkyr7FOCvyVNt868jPQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadCi5XsrLoO6iFZ7W4SmHhSKvcE8LIJxJzbeHFnk9Q80PnkJ3YsIFfUwBh7vw_aem_G1aVN7pHyYWKiNzkwcrKoA",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -977,6 +997,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/start1/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 2,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/plato-v-trenirovkah-chto-delat/",
       "visits": 2,
       "users": 1,
@@ -1077,6 +1105,14 @@
       "visits": 1,
       "users": 1,
       "start_view": 1,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start2/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1202,22 +1238,6 @@
     },
     {
       "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaerCF8edFgBtom84iF48pmXjKtEceDg8qSE4Ccq_KGI90rDVqLWVsr9cfP4sw_aem_Dh2_S1JQzT1K4q4Sm_QMjg",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeyzi69OUDPAc3YHoM2Sd-QZMY4k9bKYEpfQk_KYyZ3xxBWxFqAjiNfGf8zPA_aem_zBSZFOO2KGKnqOFNtignPA",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaf4DAljqrIYxHe5GVvw3n11cXnfHsEtGlWBrl7ny_4KA_CpKLoBx677CxU0Wg_aem_-fXz1OxRgDlPLSBsSqY79w",
       "visits": 1,
       "users": 1,
       "start_view": 0,
