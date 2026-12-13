@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-13T14:31:06+00:00",
+ "updated": "2026-12-13T15:47:14+00:00",
  "username": "fitness_savtsov",
- "waiting": 333,
+ "waiting": 334,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -164,11 +164,19 @@
      "timestamp": "2026-12-13T12:55:21+0000",
      "like_count": 0,
      "mine": true
+    },
+    {
+     "id": "18122830199046981",
+     "username": "veyshaaa",
+     "text": "@fitness_savtsov принял, спасибо за ответ",
+     "timestamp": "2026-12-13T15:11:03+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
-   "need_reply": false,
-   "last_id": "18135344143907124",
-   "last_from": "fitness_savtsov",
+   "need_reply": true,
+   "last_id": "18122830199046981",
+   "last_from": "veyshaaa",
    "media_id": "18081729872460765",
    "permalink": "https://www.instagram.com/reel/DgpzHjST9MI/",
    "caption": "Маленькие гантели действительно могут растить мышцы не хуже тяжёлых — но только при двух условиях: подходы выполняются близко к мышечному от",
