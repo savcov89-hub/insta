@@ -812,16 +812,16 @@
    "profile_views": 30
   },
   "2026-12-13": {
-   "views": 464,
-   "reach": 374,
-   "accounts_engaged": 14,
-   "total_interactions": 14,
-   "likes": 8,
-   "comments": 0,
-   "shares": 1,
-   "saves": 5,
+   "views": 524,
+   "reach": 490,
+   "accounts_engaged": 21,
+   "total_interactions": 22,
+   "likes": 10,
+   "comments": 2,
+   "shares": 2,
+   "saves": 8,
    "profile_links_taps": 0,
-   "profile_views": 6,
+   "profile_views": 7,
    "partial": true
   }
  },
@@ -1202,6 +1202,6 @@
   "2026-12-12": 3682,
   "2026-12-13": 3696
  },
- "updated": "2026-12-13T12:48:30+00:00",
+ "updated": "2026-12-13T13:47:13+00:00",
  "schema": 2
 }
