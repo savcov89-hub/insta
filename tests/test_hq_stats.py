@@ -45,6 +45,14 @@ class TestSiteStats(unittest.TestCase):
         self.assertEqual(wm["status"], "waiting_index")
         self.assertTrue(wm["verified"])
 
+    def test_ig_channel_filters_include_explicit_tags(self):
+        url_flt = stats_site.CHANNEL_FILTERS["ig"][1]
+        for token in ("fbclid", "s=ig", "utm_source=instagram", "utm_source=ig"):
+            self.assertIn(token, url_flt)
+        vk_flt = stats_site.CHANNEL_FILTERS["vk"][1]
+        self.assertIn("s=vk", vk_flt)
+        self.assertIn("utm_source=vk", vk_flt)
+
 
 class TestVKStats(unittest.TestCase):
     def test_group_token_mode_falls_back_gracefully(self):

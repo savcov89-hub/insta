@@ -45,15 +45,15 @@ GOALS = [
 ]
 
 # Фильтры каналов в Яндекс Метрике (однородные фильтры, чтобы не срабатывал порог скрытия строк по дням).
-# Для IG и VK дополнительно проверяем URL-метки (?fbclid / ?s=vk) отдельным запросом и берём максимум за день.
+# Для IG и VK дополнительно проверяем URL-метки (?fbclid / ?s=ig / utm_source=instagram / ?s=vk) отдельным запросом и берём максимум за день.
 CHANNEL_FILTERS = {
     "ig": [
         "ym:s:lastsignSourceEngine=='social.instagram' OR ym:s:lastsignSourceEngine=='social.facebook'",
-        "ym:s:startURL=@'fbclid'",
+        "ym:s:startURL=@'fbclid' OR ym:s:startURL=@'s=ig' OR ym:s:startURL=@'utm_source=instagram' OR ym:s:startURL=@'utm_source=ig'",
     ],
     "vk": [
         "ym:s:lastsignSourceEngine=='social.vkontakte'",
-        "ym:s:startURL=@'s=vk'",
+        "ym:s:startURL=@'s=vk' OR ym:s:startURL=@'utm_source=vk'",
     ],
     "yt": [
         "ym:s:startURL=@'s=yt'",
