@@ -128,7 +128,7 @@ details.card[open] summary { margin-bottom: 10px; }
   <div id="banner"></div>
 
   <nav class="filters" aria-label="Период">
-    <button data-p="racion" aria-pressed="false">Рационы с 13.12</button>
+    <button data-p="racion" aria-pressed="false">Рационы с 14.12</button>
     <button data-p="7" aria-pressed="false">7 дней</button>
     <button data-p="14" aria-pressed="false">14 дней</button>
     <button data-p="30" aria-pressed="true">30 дней</button>
@@ -147,7 +147,7 @@ details.card[open] summary { margin-bottom: 10px; }
 
     <section class="card" id="racion-card">
       <h2><span>Воронка <code>/racion/</code> · A/B тест (490 ₽ vs 1 490 ₽)</span> <a href="https://fitness-savtsov.ru/racion/" target="_blank" rel="noopener">Открыть /racion/ ↗</a></h2>
-      <p class="hint">Основная ссылка в шапке IG и ВК (запущена 13 дек). Яндекс Метрика по каналам + живые события квиза и бота <code>@savtsov_pitanie_bot</code> из Cloudflare D1.</p>
+      <p class="hint">Основная ссылка в шапке IG и ВК (чистый старт теста 14 дек). Яндекс Метрика по каналам + живые события квиза и бота <code>@savtsov_pitanie_bot</code> из Cloudflare D1.</p>
       <div class="fbar-list" id="racion-bars"></div>
       <div class="tablewrap" style="margin-top:12px"><table id="t-racion-ab"></table></div>
       <p class="note" id="racion-note"></p>
@@ -214,9 +214,9 @@ details.card[open] summary { margin-bottom: 10px; }
   var BRANCH = qs.get('branch') || 'main';
   var RAW = qs.get('raw') || ('https://raw.githubusercontent.com/savcov89-hub/insta/' + BRANCH + '/');
   var NSK = 7 * 3600e3, DAY = 864e5;
-  var RACION_START = '2026-12-13';
+  var RACION_START = '2026-12-14';
   var D = {};
-  var period = '30';
+  var period = 'racion';
   try {
     var saved = localStorage.getItem('hq:period');
     if (saved === 'test') saved = 'racion';
@@ -270,7 +270,7 @@ details.card[open] summary { margin-bottom: 10px; }
     return dKey(Date.now() - (+period - 1) * DAY);
   }
   function periodLabel() {
-    if (period === 'racion') return 'Рационы с 13 дек';
+    if (period === 'racion') return 'Рационы с 14 дек';
     if (period === '0') return 'Всё время';
     return period + ' дней';
   }
@@ -569,7 +569,7 @@ details.card[open] summary { margin-bottom: 10px; }
     } else if (rAll.visits > 0 || (abOk && abPer.view > 0)) {
       ins.appendChild(document.createTextNode('По новой ссылке /racion/ уже ' + num(rAll.visits) + ' визитов в Метрике (IG ' + num(rIg.visits) + ', VK ' + num(rVk.visits) + ', прочие ' + num(rOther) + ') и ' + (abOk ? num(abPer.view) : '—') + ' живых просмотров в D1 (без тестовых сессий админа). До расчёта и бота внешние пока не дошли — копим выборку A/B теста.'));
     } else {
-      ins.appendChild(document.createTextNode('За выбранный период на сайте ' + num(allS.visits) + ' визитов (из IG: ' + num(igS.visits) + ', из VK: ' + num(vkS.visits) + ', из поиска: ' + num(srS.visits) + '). Новая воронка /racion/ запущена 13 декабря — ждём первых переходов.'));
+      ins.appendChild(document.createTextNode('За выбранный период на сайте ' + num(allS.visits) + ' визитов (из IG: ' + num(igS.visits) + ', из VK: ' + num(vkS.visits) + ', из поиска: ' + num(srS.visits) + '). Чистый старт A/B теста /racion/ — 14 декабря, ждём первых переходов.'));
     }
 
     // /racion/ Hero Card: funnel bars + A/B split table
@@ -605,7 +605,7 @@ details.card[open] summary { margin-bottom: 10px; }
     var trab = $('t-racion-ab');
     trab.textContent = '';
     var abTh = el('thead'), abHr = el('tr');
-    ['Этап A/B теста (с 13 дек)', '490 ₽ (/racion/a/)', '1 490 ₽ (/racion/b/)', 'Всего'].forEach(function (h) {
+    ['Этап A/B теста (с 14 дек)', '490 ₽ (/racion/a/)', '1 490 ₽ (/racion/b/)', 'Всего'].forEach(function (h) {
       abHr.appendChild(el('th', null, h));
     });
     abTh.appendChild(abHr); trab.appendChild(abTh);

@@ -132,8 +132,9 @@ class TestDigest(unittest.TestCase):
                 "days": {"2026-12-10": {"visits": 15, "users": 12, "goals": {"start_view": 4, "click_audit": 2, "tg_audit": 1}}},
                 "channels": {"ig": {"2026-12-10": {"visits": 8, "users": 7}}, "vk": {"2026-12-10": {"visits": 3, "users": 3}}, "search": {"2026-12-10": {"visits": 2, "users": 2}}},
                 "racion": {
-                    "days": {"2026-12-13": {"visits": 10, "users": 8}},
-                    "channels": {"ig": {"2026-12-13": {"visits": 6, "users": 5}}, "vk": {"2026-12-13": {"visits": 4, "users": 3}}},
+                    "start_date": "2026-12-14",
+                    "days": {"2026-12-14": {"visits": 10, "users": 8}},
+                    "channels": {"ig": {"2026-12-14": {"visits": 6, "users": 5}}, "vk": {"2026-12-14": {"visits": 4, "users": 3}}},
                     "ab": {"ok": True, "total": {"view": 5, "quiz_start": 2, "calc": 1, "bot_open": 1, "offer_open": 1, "paid": 1, "rev": 490},
                            "variants": {"490": {"view": 3, "paid": 1}, "1490": {"view": 2, "paid": 0}}},
                 },

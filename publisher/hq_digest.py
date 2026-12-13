@@ -99,17 +99,18 @@ def build_message(now=None):
 
     lines = [f"<b>Штаб @fitness_savtsov · {today:%d.%m.%Y}</b>"]
 
-    # 1. Главная воронка /racion/ (A/B 490 vs 1 490, с 13.12)
+    # 1. Главная воронка /racion/ (A/B 490 vs 1 490, тест с 14.12)
     rac = site.get("racion") or {}
     if rac.get("days") or (rac.get("ab") or {}).get("ok"):
-        rv_all, ru_all, _ = sum_site(rac.get("days"), "2026-12-13")
+        r_start = rac.get("start_date") or "2026-12-14"
+        rv_all, ru_all, _ = sum_site(rac.get("days"), r_start)
         rv_today = ((rac.get("days") or {}).get(today_s) or {}).get("visits", 0)
         rch = rac.get("channels") or {}
-        rig = sum_site(rch.get("ig"), "2026-12-13")[0]
-        rvk = sum_site(rch.get("vk"), "2026-12-13")[0]
-        rsr = sum_site(rch.get("search"), "2026-12-13")[0]
+        rig = sum_site(rch.get("ig"), r_start)[0]
+        rvk = sum_site(rch.get("vk"), r_start)[0]
+        rsr = sum_site(rch.get("search"), r_start)[0]
         lines.append("")
-        lines.append("<b>Воронка /racion/ (A/B 490 vs 1 490):</b>")
+        lines.append("<b>Воронка /racion/ (A/B 490 vs 1 490, с 14.12):</b>")
         lines.append(
             f"• Визиты (Метрика): <b>{fmt(rv_all)}</b> (сегодня +{fmt(rv_today)}) · "
             f"IG {fmt(rig)} · VK {fmt(rvk)} · Поиск {fmt(rsr)}"

@@ -29,7 +29,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 METRIKA_API = "https://api-metrika.yandex.net/stat/v1/data"
 WEBMASTER_API = "https://api.webmaster.yandex.net/v4"
 AB_SUMMARY_URL = os.environ.get("RACION_AB_URL", "https://savtsov-ab-stats.savcov89.workers.dev/ab-summary").strip()
-RACION_START_DATE = os.environ.get("RACION_START_DATE", "2026-12-13").strip()
+RACION_START_DATE = os.environ.get("RACION_START_DATE", "2026-12-14").strip()
 
 # 11 целей воронки /start/ (порядок важен — используется при парсинге metrics[])
 GOALS = [
