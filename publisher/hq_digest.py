@@ -139,10 +139,10 @@ def build_message(now=None):
         lines.append("")
         lines.append(f"<b>Воронка /start/ (с 10.12):</b>")
         lines.append(f"• Открыли /start/: <b>{fmt(sv)}</b> (сегодня +{fmt(tg_today.get('start_view', 0))}) · Переходы в TG: <b>{fmt(tg_total)}</b>")
+        arch_clicks = tg.get('click_audit', 0) + tg.get('click_club', 0) + tg.get('click_trainers', 0)
+        arch_part = f" · архив 10–14.12: {fmt(arch_clicks)}" if arch_clicks else ""
         lines.append(
-            f"• Выбор: Разбор {fmt(tg.get('click_audit', 0))} · Клуб {fmt(tg.get('click_club', 0))} · "
-            f"Тренеры {fmt(tg.get('click_trainers', 0))} · Ведение {fmt(tg.get('click_coaching', 0))} · "
-            f"Статьи {fmt(tg.get('click_articles', 0))}"
+            f"• Выбор: Ведение {fmt(tg.get('click_coaching', 0))} · Статьи {fmt(tg.get('click_articles', 0))}{arch_part}"
         )
 
         # Источники за 7 дней

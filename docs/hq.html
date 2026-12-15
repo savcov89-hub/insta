@@ -647,12 +647,14 @@ details.card[open] summary { margin-bottom: 10px; }
     var fb = $('funnel-bars');
     fb.textContent = '';
     var formats = [
-      { name: 'Разовый разбор программы и техники', price: '4 990 ₽', clicks: allS.goals.click_audit || 0, tg: allS.goals.tg_audit || 0, color: css('--s2') },
-      { name: 'Закрытый клуб для себя', price: '1 990 ₽/мес', clicks: allS.goals.click_club || 0, tg: allS.goals.tg_club || 0, color: css('--s1') },
-      { name: 'Закрытый чат для тренеров', price: '2 990 ₽/мес', clicks: allS.goals.click_trainers || 0, tg: allS.goals.tg_trainers || 0, color: css('--s4') },
       { name: 'Личное ведение онлайн', price: 'от 15 000 ₽/мес', clicks: allS.goals.click_coaching || 0, tg: allS.goals.tg_coaching || 0, color: css('--s3') },
       { name: 'Просто почитать статьи (контроль)', price: 'бесплатно', clicks: allS.goals.click_articles || 0, tg: null, color: css('--gray') },
     ];
+    [
+      { name: 'Разовый разбор (архив до 15.12)', price: 'убран с витрины', clicks: allS.goals.click_audit || 0, tg: allS.goals.tg_audit || 0, color: css('--s2') },
+      { name: 'Клуб для себя (архив до 15.12)', price: 'убран с витрины', clicks: allS.goals.click_club || 0, tg: allS.goals.tg_club || 0, color: css('--s1') },
+      { name: 'Чат для тренеров (архив до 15.12)', price: 'убран с витрины', clicks: allS.goals.click_trainers || 0, tg: allS.goals.tg_trainers || 0, color: css('--s4') },
+    ].forEach(function (a) { if (a.clicks > 0 || a.tg > 0) formats.push(a); });
     var maxF = Math.max.apply(null, formats.map(function (f) { return Math.max(f.clicks, f.tg || 0); })) || 1;
     formats.forEach(function (f) {
       var row = el('div', { class: 'fbar-row' });
