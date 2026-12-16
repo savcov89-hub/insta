@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:17:40+07:00",
+  "updated_at": "2026-12-16T10:47:06+07:00",
   "group": {
     "id": 153032433,
     "screen_name": "savtsov_m",
     "name": "Михаил Савцов | Тренировки без мифов",
-    "members_count": 231,
+    "members_count": 232,
     "site": "https://fitness-savtsov.ru/racion/?utm_source=vk&s=vk"
   },
   "token_mode": "group",
@@ -22,7 +22,8 @@
     "2026-12-12": 228,
     "2026-12-13": 229,
     "2026-12-14": 231,
-    "2026-12-15": 231
+    "2026-12-15": 231,
+    "2026-12-16": 232
   },
   "days": {},
   "posts": [],

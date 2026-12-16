@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-15T12:17:17+07:00",
+  "updated_at": "2026-12-16T10:46:36+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -217,8 +217,12 @@
       "users": 3
     },
     "2026-12-15": {
-      "visits": 1,
-      "users": 1
+      "visits": 4,
+      "users": 4
+    },
+    "2026-12-16": {
+      "visits": 2,
+      "users": 2
     }
   },
   "channels": {
@@ -306,6 +310,10 @@
       "2026-12-14": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-15": {
+        "visits": 1,
+        "users": 1
       }
     },
     "yt": {},
@@ -335,6 +343,10 @@
         "users": 1
       },
       "2026-12-15": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-16": {
         "visits": 1,
         "users": 1
       }
@@ -367,6 +379,10 @@
         "users": 1
       },
       "2026-12-15": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-16": {
         "visits": 1,
         "users": 1
       }
@@ -558,6 +574,10 @@
       "2026-12-13": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-15": {
+        "visits": 2,
+        "users": 2
       }
     },
     "referral": {
@@ -568,6 +588,10 @@
       "2026-12-03": {
         "visits": 2,
         "users": 2
+      },
+      "2026-12-16": {
+        "visits": 1,
+        "users": 1
       }
     }
   },
@@ -578,6 +602,14 @@
       "2026-12-14": {
         "visits": 7,
         "users": 3
+      },
+      "2026-12-15": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-16": {
+        "visits": 1,
+        "users": 1
       }
     },
     "channels": {
@@ -591,12 +623,20 @@
         "2026-12-14": {
           "visits": 1,
           "users": 1
+        },
+        "2026-12-15": {
+          "visits": 1,
+          "users": 1
         }
       },
       "yt": {},
       "search": {
         "2026-12-14": {
           "visits": 4,
+          "users": 1
+        },
+        "2026-12-16": {
+          "visits": 1,
           "users": 1
         }
       },
@@ -610,9 +650,18 @@
         "2026-12-14": {
           "visits": 7,
           "users": 3
+        },
+        "2026-12-16": {
+          "visits": 1,
+          "users": 1
         }
       },
-      "1490": {}
+      "1490": {
+        "2026-12-15": {
+          "visits": 1,
+          "users": 1
+        }
+      }
     },
     "ab": {
       "ok": true,
@@ -638,8 +687,8 @@
         },
         "1490": {
           "view": 0,
-          "scroll_50": 0,
-          "scroll_75": 0,
+          "scroll_50": 1,
+          "scroll_75": 1,
           "quiz_start": 0,
           "step_1": 0,
           "step_2": 0,
@@ -656,8 +705,8 @@
       },
       "total": {
         "view": 0,
-        "scroll_50": 0,
-        "scroll_75": 0,
+        "scroll_50": 1,
+        "scroll_75": 1,
         "quiz_start": 0,
         "step_1": 0,
         "step_2": 0,
@@ -681,11 +730,31 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2026-12-15": {
+          "view": 0,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        },
+        "2026-12-16": {
+          "view": 0,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
       "users_live": 0,
       "orders_paid": 0,
-      "excluded_admin_events": 58
+      "excluded_admin_events": 69
     }
   },
   "sources_30d": [
@@ -694,8 +763,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 134,
-      "users": 87,
+      "visits": 129,
+      "users": 88,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -704,7 +773,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 20,
+      "visits": 21,
       "users": 3,
       "start_view": 0,
       "tg_clicks": 0
@@ -714,8 +783,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 12,
-      "users": 8,
+      "visits": 13,
+      "users": 9,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -754,8 +823,8 @@
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
       "engine": "spros.work",
-      "visits": 2,
-      "users": 2,
+      "visits": 3,
+      "users": 3,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -786,8 +855,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 184,
-      "users": 122,
+      "visits": 186,
+      "users": 124,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -796,8 +865,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 28,
-      "users": 11,
+      "visits": 29,
+      "users": 12,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -806,7 +875,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 21,
+      "visits": 22,
       "users": 4,
       "start_view": 0,
       "tg_clicks": 0
@@ -846,8 +915,8 @@
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
       "engine": "spros.work",
-      "visits": 2,
-      "users": 2,
+      "visits": 3,
+      "users": 3,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -883,15 +952,15 @@
     },
     {
       "path": "/",
-      "visits": 35,
-      "users": 28,
+      "visits": 32,
+      "users": 30,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
       "path": "/racion/a/",
-      "visits": 12,
+      "visits": 13,
       "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
@@ -914,17 +983,17 @@
       "tg_clicks": 0
     },
     {
-      "path": "/uroki/",
-      "visits": 4,
-      "users": 4,
+      "path": "/#obo-mne",
+      "visits": 3,
+      "users": 1,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
-      "path": "/#obo-mne",
+      "path": "/racion/b/?s=vk",
       "visits": 3,
-      "users": 1,
+      "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -946,6 +1015,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/uroki/",
+      "visits": 3,
+      "users": 3,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/a/?qa=1",
       "visits": 2,
       "users": 1,
@@ -957,14 +1034,6 @@
       "path": "/racion/b/",
       "visits": 2,
       "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=vk",
-      "visits": 2,
-      "users": 2,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1189,15 +1258,15 @@
     },
     {
       "path": "/",
-      "visits": 80,
-      "users": 59,
+      "visits": 83,
+      "users": 62,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
       "path": "/racion/a/",
-      "visits": 12,
+      "visits": 13,
       "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1244,6 +1313,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=vk",
+      "visits": 3,
+      "users": 3,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/start2/",
       "visits": 3,
       "users": 3,
@@ -1279,14 +1356,6 @@
       "path": "/racion/b/",
       "visits": 2,
       "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=vk",
-      "visits": 2,
-      "users": 2,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1510,10 +1579,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-16": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-17": {
         "shows": 0,
         "clicks": 0
@@ -1756,6 +1821,10 @@
         "clicks": 0
       },
       "2026-12-15": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-16": {
         "shows": 0,
         "clicks": 0
       }
