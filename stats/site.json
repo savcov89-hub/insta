@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-16T10:46:36+07:00",
+  "updated_at": "2026-12-17T01:58:34+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -221,7 +221,7 @@
       "users": 4
     },
     "2026-12-16": {
-      "visits": 2,
+      "visits": 4,
       "users": 2
     }
   },
@@ -347,7 +347,7 @@
         "users": 1
       },
       "2026-12-16": {
-        "visits": 1,
+        "visits": 3,
         "users": 1
       }
     },
@@ -383,7 +383,7 @@
         "users": 1
       },
       "2026-12-16": {
-        "visits": 1,
+        "visits": 3,
         "users": 1
       }
     },
@@ -608,7 +608,7 @@
         "users": 1
       },
       "2026-12-16": {
-        "visits": 1,
+        "visits": 2,
         "users": 1
       }
     },
@@ -636,7 +636,7 @@
           "users": 1
         },
         "2026-12-16": {
-          "visits": 1,
+          "visits": 2,
           "users": 1
         }
       },
@@ -652,7 +652,7 @@
           "users": 3
         },
         "2026-12-16": {
-          "visits": 1,
+          "visits": 2,
           "users": 1
         }
       },
@@ -754,7 +754,7 @@
       },
       "users_live": 0,
       "orders_paid": 0,
-      "excluded_admin_events": 69
+      "excluded_admin_events": 91
     }
   },
   "sources_30d": [
@@ -763,8 +763,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 129,
-      "users": 88,
+      "visits": 125,
+      "users": 87,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -773,7 +773,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 21,
+      "visits": 23,
       "users": 3,
       "start_view": 0,
       "tg_clicks": 0
@@ -793,8 +793,8 @@
       "source": "Social network traffic",
       "engine_id": "social.instagram",
       "engine": "instagram.com",
-      "visits": 10,
-      "users": 7,
+      "visits": 9,
+      "users": 6,
       "start_view": 2,
       "tg_clicks": 0
     },
@@ -875,7 +875,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 22,
+      "visits": 24,
       "users": 4,
       "start_view": 0,
       "tg_clicks": 0
@@ -953,14 +953,14 @@
     {
       "path": "/",
       "visits": 32,
-      "users": 30,
+      "users": 29,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
       "path": "/racion/a/",
-      "visits": 13,
+      "visits": 14,
       "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1047,22 +1047,6 @@
       "tg_clicks": 0
     },
     {
-      "path": "/stati/plato-v-trenirovkah-chto-delat/",
-      "visits": 2,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/stati/vypady-tehnika-vypolneniya-vybor-varianta/",
-      "visits": 2,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
       "path": "/assets/tasks-home-v2.png",
       "visits": 1,
       "users": 1,
@@ -1120,14 +1104,6 @@
     },
     {
       "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_fnURyioJXGXS4hQT-r2vmoNjcsNCSIpXaH4SoYa-w6sPkl8UXFVhQfuHXyg_aem_6g0hK5nq7TMQ0jKhZXxw0A",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/seo-nonexistent-check-20261116/",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1199,6 +1175,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/stati/plato-v-trenirovkah-chto-delat/",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/rumynskaya-tyaga-tehnika/",
       "visits": 1,
       "users": 1,
@@ -1207,7 +1191,7 @@
       "tg_clicks": 0
     },
     {
-      "path": "/uroki/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEm1Q88yZR69zXNnbydkUB2g6xiZpRzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeS1iHwJeJ_MMeS3XY5Z9UCdSMvxzY0pKEoPMZCh2B396HKcMFCxREX6f5b3g_aem_8mIOkyr7FOCvyVNt868jPQ",
+      "path": "/stati/vypady-tehnika-vypolneniya-vybor-varianta/",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1249,6 +1233,14 @@
   ],
   "pages_all": [
     {
+      "path": "/",
+      "visits": 84,
+      "users": 62,
+      "start_view": 1,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
       "visits": 84,
       "users": 54,
@@ -1257,16 +1249,8 @@
       "tg_clicks": 0
     },
     {
-      "path": "/",
-      "visits": 83,
-      "users": 62,
-      "start_view": 1,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
       "path": "/racion/a/",
-      "visits": 13,
+      "visits": 14,
       "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1579,10 +1563,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-17": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-18": {
         "shows": 0,
         "clicks": 0
@@ -1825,6 +1805,10 @@
         "clicks": 0
       },
       "2026-12-16": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-17": {
         "shows": 0,
         "clicks": 0
       }
