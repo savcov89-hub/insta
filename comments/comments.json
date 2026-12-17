@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-16T13:20:12+00:00",
+ "updated": "2026-12-17T05:30:31+00:00",
  "username": "fitness_savtsov",
- "waiting": 344,
+ "waiting": 349,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -111,9 +111,81 @@
   "18133067125848180": 21,
   "17977606614158041": 4,
   "17877703977640426": 1,
-  "18354399568252898": 23
+  "18354399568252898": 29
  },
  "comments": {
+  "18024978401972400": {
+   "id": "18024978401972400",
+   "username": "gypak_mapo",
+   "text": "Я в лагере тех кто ждёт нг чтоб дать жару)))",
+   "timestamp": "2026-12-16T21:02:25+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18024978401972400",
+   "last_from": "gypak_mapo",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T05:30:31+00:00"
+  },
+  "17918094963576890": {
+   "id": "17918094963576890",
+   "username": "mephi78ofel",
+   "text": "Шесть пинт это жесткое застолье? 🤣🤣🤣",
+   "timestamp": "2026-12-16T20:50:56+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "17918094963576890",
+   "last_from": "mephi78ofel",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T05:30:31+00:00"
+  },
+  "18126810199981543": {
+   "id": "18126810199981543",
+   "username": "chudinov_ph",
+   "text": "Я в стауте",
+   "timestamp": "2026-12-16T19:13:40+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18126810199981543",
+   "last_from": "chudinov_ph",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T05:30:31+00:00"
+  },
+  "18498658057129649": {
+   "id": "18498658057129649",
+   "username": "rusfatkullin",
+   "text": "Я из серии да пох еще до качаем 😂",
+   "timestamp": "2026-12-16T19:05:14+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18498658057129649",
+   "last_from": "rusfatkullin",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T05:30:31+00:00"
+  },
   "18011253492006661": {
    "id": "18011253492006661",
    "username": "serg_khaus",
@@ -349,7 +421,7 @@
    "username": "melnial",
    "text": "я спортсмен алкаш))",
    "timestamp": "2026-12-14T19:51:25+0000",
-   "like_count": 10,
+   "like_count": 12,
    "hidden": false,
    "replies": [
     {
@@ -359,11 +431,19 @@
      "timestamp": "2026-12-15T03:50:10+0000",
      "like_count": 0,
      "mine": true
+    },
+    {
+     "id": "18135336311476142",
+     "username": "leonid56_",
+     "text": "@melnial Функциональный!",
+     "timestamp": "2026-12-17T02:49:01+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
-   "need_reply": false,
-   "last_id": "18013923956779758",
-   "last_from": "fitness_savtsov",
+   "need_reply": true,
+   "last_id": "18135336311476142",
+   "last_from": "leonid56_",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
    "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
@@ -404,11 +484,19 @@
      "timestamp": "2026-12-14T23:07:46+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18147878194718042",
+     "username": "mephi78ofel",
+     "text": "@leonid56_ синиез то может и на 37%, а вот все остальное как себя чувствует?",
+     "timestamp": "2026-12-16T20:51:27+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
    "need_reply": true,
-   "last_id": "18394250416230493",
-   "last_from": "mihon84t",
+   "last_id": "18147878194718042",
+   "last_from": "mephi78ofel",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
    "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
