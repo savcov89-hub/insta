@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-18T02:04:50+07:00",
+  "updated_at": "2026-12-18T06:40:12+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -342,16 +342,8 @@
         "visits": 13,
         "users": 3
       },
-      "2026-12-14": {
-        "visits": 4,
-        "users": 1
-      },
       "2026-12-15": {
         "visits": 1,
-        "users": 1
-      },
-      "2026-12-16": {
-        "visits": 3,
         "users": 1
       }
     },
@@ -378,16 +370,8 @@
         "visits": 13,
         "users": 3
       },
-      "2026-12-14": {
-        "visits": 4,
-        "users": 1
-      },
       "2026-12-15": {
         "visits": 1,
-        "users": 1
-      },
-      "2026-12-16": {
-        "visits": 3,
         "users": 1
       }
     },
@@ -579,9 +563,17 @@
         "visits": 1,
         "users": 1
       },
+      "2026-12-14": {
+        "visits": 1,
+        "users": 1
+      },
       "2026-12-15": {
         "visits": 2,
         "users": 2
+      },
+      "2026-12-16": {
+        "visits": 2,
+        "users": 1
       }
     },
     "referral": {
@@ -638,19 +630,19 @@
         }
       },
       "yt": {},
-      "search": {
+      "search": {},
+      "search_yandex": {},
+      "search_google": {},
+      "direct": {
         "2026-12-14": {
-          "visits": 4,
+          "visits": 1,
           "users": 1
         },
         "2026-12-16": {
-          "visits": 2,
+          "visits": 1,
           "users": 1
         }
       },
-      "search_yandex": {},
-      "search_google": {},
-      "direct": {},
       "referral": {}
     },
     "variants_metrika": {
@@ -781,19 +773,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 123,
-      "users": 87,
+      "visits": 126,
+      "users": 88,
       "start_view": 9,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "organic",
-      "source": "Search engine traffic",
-      "engine_id": "organic.google",
-      "engine": "Google",
-      "visits": 23,
-      "users": 3,
-      "start_view": 0,
       "tg_clicks": 0
     },
     {
@@ -801,8 +783,18 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 13,
-      "users": 9,
+      "visits": 17,
+      "users": 10,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "organic",
+      "source": "Search engine traffic",
+      "engine_id": "organic.google",
+      "engine": "Google",
+      "visits": 16,
+      "users": 3,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -873,7 +865,7 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 186,
+      "visits": 189,
       "users": 124,
       "start_view": 9,
       "tg_clicks": 0
@@ -883,7 +875,7 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 29,
+      "visits": 33,
       "users": 12,
       "start_view": 0,
       "tg_clicks": 0
@@ -893,7 +885,7 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 24,
+      "visits": 17,
       "users": 4,
       "start_view": 0,
       "tg_clicks": 0
