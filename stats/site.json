@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-17T15:32:24+07:00",
+  "updated_at": "2026-12-18T02:04:50+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -223,6 +223,10 @@
     "2026-12-16": {
       "visits": 4,
       "users": 2
+    },
+    "2026-12-17": {
+      "visits": 1,
+      "users": 1
     }
   },
   "channels": {
@@ -592,6 +596,10 @@
       "2026-12-16": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-17": {
+        "visits": 1,
+        "users": 1
       }
     }
   },
@@ -669,12 +677,12 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 0,
+          "view": 1,
           "scroll_50": 0,
           "scroll_75": 0,
-          "quiz_start": 0,
-          "step_1": 0,
-          "step_2": 0,
+          "quiz_start": 1,
+          "step_1": 1,
+          "step_2": 1,
           "step_3": 0,
           "step_4": 0,
           "calc": 0,
@@ -704,12 +712,12 @@
         }
       },
       "total": {
-        "view": 0,
+        "view": 1,
         "scroll_50": 1,
         "scroll_75": 1,
-        "quiz_start": 0,
-        "step_1": 0,
-        "step_2": 0,
+        "quiz_start": 1,
+        "step_1": 1,
+        "step_2": 1,
         "step_3": 0,
         "step_4": 0,
         "calc": 0,
@@ -750,6 +758,16 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2026-12-17": {
+          "view": 1,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
       "users_live": 0,
@@ -763,7 +781,7 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 125,
+      "visits": 123,
       "users": 87,
       "start_view": 9,
       "tg_clicks": 0
@@ -809,22 +827,22 @@
       "tg_clicks": 0
     },
     {
-      "source_id": "social",
-      "source": "Social network traffic",
-      "engine_id": "social.facebook",
-      "engine": "Facebook",
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.spros.work",
+      "engine": "spros.work",
       "visits": 4,
       "users": 4,
       "start_view": 0,
       "tg_clicks": 0
     },
     {
-      "source_id": "referral",
-      "source": "Link traffic",
-      "engine_id": "referral.spros.work",
-      "engine": "spros.work",
-      "visits": 3,
-      "users": 3,
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.facebook",
+      "engine": "Facebook",
+      "visits": 4,
+      "users": 4,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -915,8 +933,8 @@
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
       "engine": "spros.work",
-      "visits": 3,
-      "users": 3,
+      "visits": 4,
+      "users": 4,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -952,8 +970,8 @@
     },
     {
       "path": "/",
-      "visits": 32,
-      "users": 29,
+      "visits": 33,
+      "users": 30,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1175,23 +1193,7 @@
       "tg_clicks": 0
     },
     {
-      "path": "/stati/plato-v-trenirovkah-chto-delat/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
       "path": "/stati/rumynskaya-tyaga-tehnika/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/stati/vypady-tehnika-vypolneniya-vybor-varianta/",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1234,8 +1236,8 @@
   "pages_all": [
     {
       "path": "/",
-      "visits": 84,
-      "users": 62,
+      "visits": 85,
+      "users": 63,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1563,10 +1565,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-18": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-19": {
         "shows": 0,
         "clicks": 0
@@ -1809,6 +1807,10 @@
         "clicks": 0
       },
       "2026-12-17": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-18": {
         "shows": 0,
         "clicks": 0
       }
