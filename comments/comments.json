@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-17T05:30:31+00:00",
+ "updated": "2026-12-17T08:15:26+00:00",
  "username": "fitness_savtsov",
- "waiting": 349,
+ "waiting": 350,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -114,6 +114,42 @@
   "18354399568252898": 29
  },
  "comments": {
+  "18454822699192042": {
+   "id": "18454822699192042",
+   "username": "jewgeni_russak",
+   "text": "Чушь конечно, но снято красиво.",
+   "timestamp": "2026-12-17T06:07:24+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18454822699192042",
+   "last_from": "jewgeni_russak",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T08:15:26+00:00"
+  },
+  "18127638614056726": {
+   "id": "18127638614056726",
+   "username": "azamat_batyrgalievich",
+   "text": "В неделю раз >6 🍺",
+   "timestamp": "2026-12-17T05:44:15+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18127638614056726",
+   "last_from": "azamat_batyrgalievich",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T08:15:26+00:00"
+  },
   "18024978401972400": {
    "id": "18024978401972400",
    "username": "gypak_mapo",
@@ -139,9 +175,26 @@
    "timestamp": "2026-12-16T20:50:56+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
+   "replies": [
+    {
+     "id": "18037528502855438",
+     "username": "fitness_savtsov",
+     "text": "Для кого-то это только разминка, согласен) Но 3 литра пива сразу после тяжёлой силовой и кардио это приличная нагрузка на сон и восстановление, даже если по ощущениям всё ещё бодро",
+     "timestamp": "2026-12-17T05:56:34+0000",
+     "like_count": 0,
+     "mine": true
+    },
+    {
+     "id": "18106573382378782",
+     "username": "mephi78ofel",
+     "text": "@fitness_savtsov добавить соленого кальмарчика, поначалу даже в плюс будет 🥹",
+     "timestamp": "2026-12-17T05:58:37+0000",
+     "like_count": 0,
+     "mine": false
+    }
+   ],
    "need_reply": true,
-   "last_id": "17918094963576890",
+   "last_id": "18106573382378782",
    "last_from": "mephi78ofel",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
@@ -439,11 +492,19 @@
      "timestamp": "2026-12-17T02:49:01+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18123164426094822",
+     "username": "ketov_sky",
+     "text": "@melnial я такой же😂",
+     "timestamp": "2026-12-17T07:14:49+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
    "need_reply": true,
-   "last_id": "18135336311476142",
-   "last_from": "leonid56_",
+   "last_id": "18123164426094822",
+   "last_from": "ketov_sky",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
    "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
@@ -492,11 +553,19 @@
      "timestamp": "2026-12-16T20:51:27+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "17988193440122667",
+     "username": "fitness_savtsov",
+     "text": "@mephi78ofel Вот в этом и главный нюанс: сам синтез белка там вообще не худшее. По факту сильнее всего проседает сон и общее восстановление, поэтому на следующий день тренировка либо идёт через силу, либо просто вылетает",
+     "timestamp": "2026-12-17T05:56:23+0000",
+     "like_count": 0,
+     "mine": true
     }
    ],
-   "need_reply": true,
-   "last_id": "18147878194718042",
-   "last_from": "mephi78ofel",
+   "need_reply": false,
+   "last_id": "17988193440122667",
+   "last_from": "fitness_savtsov",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
    "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
@@ -2479,7 +2548,7 @@
    "username": "fairteshub",
    "text": "Пять раз пересмотрел. Чёрт пойми, что имеет ввиду автор. Еле понял это объяснение для самого автора",
    "timestamp": "2026-11-27T07:05:56+0000",
-   "like_count": 7,
+   "like_count": 8,
    "hidden": false,
    "replies": [],
    "need_reply": true,
@@ -2674,7 +2743,7 @@
    "username": "aleksand888777",
    "text": "Сумбурно объяснено",
    "timestamp": "2026-11-25T15:06:46+0000",
-   "like_count": 48,
+   "like_count": 49,
    "hidden": false,
    "replies": [
     {
