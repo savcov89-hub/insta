@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-17T08:15:26+00:00",
+ "updated": "2026-12-17T14:33:40+00:00",
  "username": "fitness_savtsov",
- "waiting": 350,
+ "waiting": 352,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -111,9 +111,27 @@
   "18133067125848180": 21,
   "17977606614158041": 4,
   "17877703977640426": 1,
-  "18354399568252898": 29
+  "18354399568252898": 37
  },
  "comments": {
+  "18646202995002268": {
+   "id": "18646202995002268",
+   "username": "rdv39",
+   "text": "После тренировки по регби всегда шел пить пиво с командой и нормально себя чувствовал",
+   "timestamp": "2026-12-17T12:50:44+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18646202995002268",
+   "last_from": "rdv39",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-17T14:33:40+00:00"
+  },
   "18454822699192042": {
    "id": "18454822699192042",
    "username": "jewgeni_russak",
@@ -431,7 +449,7 @@
    "username": "kolianma",
    "text": "Я синий хожу на треньки! 💪",
    "timestamp": "2026-12-14T19:58:36+0000",
-   "like_count": 9,
+   "like_count": 10,
    "hidden": false,
    "replies": [
     {
@@ -457,11 +475,19 @@
      "timestamp": "2026-12-15T03:50:35+0000",
      "like_count": 0,
      "mine": true
+    },
+    {
+     "id": "17886788661534095",
+     "username": "altaiabdilov",
+     "text": "@kolianma а как ещё  ходить 😂",
+     "timestamp": "2026-12-17T13:55:08+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
-   "need_reply": false,
-   "last_id": "17982852084163443",
-   "last_from": "fitness_savtsov",
+   "need_reply": true,
+   "last_id": "17886788661534095",
+   "last_from": "altaiabdilov",
    "media_id": "18354399568252898",
    "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
    "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
@@ -474,7 +500,7 @@
    "username": "melnial",
    "text": "я спортсмен алкаш))",
    "timestamp": "2026-12-14T19:51:25+0000",
-   "like_count": 12,
+   "like_count": 13,
    "hidden": false,
    "replies": [
     {
