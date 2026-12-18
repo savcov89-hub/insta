@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-17T22:31:05+00:00",
+ "updated": "2026-12-18T07:55:38+00:00",
  "username": "fitness_savtsov",
- "waiting": 357,
+ "waiting": 359,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -111,10 +111,46 @@
   "18133067125848180": 21,
   "17977606614158041": 4,
   "17877703977640426": 1,
-  "18354399568252898": 40,
+  "18354399568252898": 42,
   "18113814533252309": 2
  },
  "comments": {
+  "18101892380662003": {
+   "id": "18101892380662003",
+   "username": "chusov5",
+   "text": "Вечером 100гр коньяка. Можно 1 бут. Хорошего бельгийского пива но не залпом. В течении часа.",
+   "timestamp": "2026-12-18T02:35:06+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18101892380662003",
+   "last_from": "chusov5",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-18T07:55:38+00:00"
+  },
+  "18107574176536087": {
+   "id": "18107574176536087",
+   "username": "manechka_up",
+   "text": "Ещё не определилась",
+   "timestamp": "2026-12-18T00:19:55+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18107574176536087",
+   "last_from": "manechka_up",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-18T07:55:38+00:00"
+  },
   "18095541017248025": {
    "id": "18095541017248025",
    "username": "b.nazar",
@@ -540,7 +576,7 @@
    "username": "kolianma",
    "text": "Я синий хожу на треньки! 💪",
    "timestamp": "2026-12-14T19:58:36+0000",
-   "like_count": 12,
+   "like_count": 13,
    "hidden": false,
    "replies": [
     {
@@ -591,7 +627,7 @@
    "username": "melnial",
    "text": "я спортсмен алкаш))",
    "timestamp": "2026-12-14T19:51:25+0000",
-   "like_count": 15,
+   "like_count": 16,
    "hidden": false,
    "replies": [
     {
