@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-18T06:40:12+07:00",
+  "updated_at": "2026-12-18T15:24:30+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -227,6 +227,10 @@
     "2026-12-17": {
       "visits": 1,
       "users": 1
+    },
+    "2026-12-18": {
+      "visits": 3,
+      "users": 3
     }
   },
   "channels": {
@@ -281,6 +285,10 @@
       "2026-12-14": {
         "visits": 2,
         "users": 1
+      },
+      "2026-12-18": {
+        "visits": 2,
+        "users": 2
       }
     },
     "vk": {
@@ -574,6 +582,10 @@
       "2026-12-16": {
         "visits": 2,
         "users": 1
+      },
+      "2026-12-18": {
+        "visits": 1,
+        "users": 1
       }
     },
     "referral": {
@@ -610,6 +622,10 @@
       "2026-12-16": {
         "visits": 2,
         "users": 1
+      },
+      "2026-12-18": {
+        "visits": 2,
+        "users": 2
       }
     },
     "channels": {
@@ -617,6 +633,10 @@
         "2026-12-14": {
           "visits": 2,
           "users": 1
+        },
+        "2026-12-18": {
+          "visits": 2,
+          "users": 2
         }
       },
       "vk": {
@@ -654,10 +674,18 @@
         "2026-12-16": {
           "visits": 2,
           "users": 1
+        },
+        "2026-12-18": {
+          "visits": 1,
+          "users": 1
         }
       },
       "1490": {
         "2026-12-15": {
+          "visits": 1,
+          "users": 1
+        },
+        "2026-12-18": {
           "visits": 1,
           "users": 1
         }
@@ -669,32 +697,32 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 1,
-          "scroll_50": 0,
-          "scroll_75": 0,
-          "quiz_start": 1,
-          "step_1": 1,
-          "step_2": 1,
-          "step_3": 0,
-          "step_4": 0,
-          "calc": 0,
-          "bot_click": 0,
-          "bot_open": 0,
-          "offer_open": 0,
+          "view": 3,
+          "scroll_50": 2,
+          "scroll_75": 1,
+          "quiz_start": 3,
+          "step_1": 3,
+          "step_2": 3,
+          "step_3": 2,
+          "step_4": 2,
+          "calc": 2,
+          "bot_click": 1,
+          "bot_open": 1,
+          "offer_open": 1,
           "pay_click": 0,
           "paid": 0,
           "rev": 0
         },
         "1490": {
-          "view": 0,
+          "view": 2,
           "scroll_50": 1,
           "scroll_75": 1,
-          "quiz_start": 0,
-          "step_1": 0,
-          "step_2": 0,
-          "step_3": 0,
-          "step_4": 0,
-          "calc": 0,
+          "quiz_start": 1,
+          "step_1": 1,
+          "step_2": 1,
+          "step_3": 1,
+          "step_4": 1,
+          "calc": 1,
           "bot_click": 0,
           "bot_open": 0,
           "offer_open": 0,
@@ -704,18 +732,18 @@
         }
       },
       "total": {
-        "view": 1,
-        "scroll_50": 1,
-        "scroll_75": 1,
-        "quiz_start": 1,
-        "step_1": 1,
-        "step_2": 1,
-        "step_3": 0,
-        "step_4": 0,
-        "calc": 0,
-        "bot_click": 0,
-        "bot_open": 0,
-        "offer_open": 0,
+        "view": 5,
+        "scroll_50": 3,
+        "scroll_75": 2,
+        "quiz_start": 4,
+        "step_1": 4,
+        "step_2": 4,
+        "step_3": 3,
+        "step_4": 3,
+        "calc": 3,
+        "bot_click": 1,
+        "bot_open": 1,
+        "offer_open": 1,
         "pay_click": 0,
         "paid": 0,
         "rev": 0
@@ -760,9 +788,19 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2026-12-18": {
+          "view": 4,
+          "calc": 3,
+          "bot_click": 1,
+          "bot_open": 1,
+          "offer_open": 1,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
-      "users_live": 0,
+      "users_live": 1,
       "orders_paid": 0,
       "excluded_admin_events": 91
     }
@@ -773,8 +811,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 126,
-      "users": 88,
+      "visits": 127,
+      "users": 89,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -783,8 +821,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 17,
-      "users": 10,
+      "visits": 19,
+      "users": 12,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -865,8 +903,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 189,
-      "users": 124,
+      "visits": 190,
+      "users": 125,
       "start_view": 9,
       "tg_clicks": 0
     },
@@ -875,8 +913,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 33,
-      "users": 12,
+      "visits": 35,
+      "users": 14,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -962,8 +1000,8 @@
     },
     {
       "path": "/",
-      "visits": 33,
-      "users": 30,
+      "visits": 34,
+      "users": 31,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1097,6 +1135,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFFpTyenK1JMWfDUHHtedCxKBgQDABzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAafcLtaWLXuV86W6fiG5BgeZoL6vq77O2oTBlfeerTcsIhe0pANDy-Zv2AQY6Q_aem_O3HUO0ngt_xn9D9yJErFBQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/a/?s=vk",
       "visits": 1,
       "users": 1,
@@ -1114,6 +1160,14 @@
     },
     {
       "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_fnURyioJXGXS4hQT-r2vmoNjcsNCSIpXaH4SoYa-w6sPkl8UXFVhQfuHXyg_aem_6g0hK5nq7TMQ0jKhZXxw0A",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1228,8 +1282,8 @@
   "pages_all": [
     {
       "path": "/",
-      "visits": 85,
-      "users": 63,
+      "visits": 86,
+      "users": 64,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1427,6 +1481,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFFpTyenK1JMWfDUHHtedCxKBgQDABzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAafcLtaWLXuV86W6fiG5BgeZoL6vq77O2oTBlfeerTcsIhe0pANDy-Zv2AQY6Q_aem_O3HUO0ngt_xn9D9yJErFBQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/a/?s=vk",
       "visits": 1,
       "users": 1,
@@ -1444,6 +1506,14 @@
     },
     {
       "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_fnURyioJXGXS4hQT-r2vmoNjcsNCSIpXaH4SoYa-w6sPkl8UXFVhQfuHXyg_aem_6g0hK5nq7TMQ0jKhZXxw0A",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1524,22 +1594,6 @@
     },
     {
       "path": "/stati/bolit-koleno-posle-prisedaniy/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/stati/bolit-spina-posle-trenirovki/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/stati/deficit-kaloriy-menyu-na-nedelyu/",
       "visits": 1,
       "users": 1,
       "start_view": 0,
