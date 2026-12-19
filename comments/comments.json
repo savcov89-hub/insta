@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-19T04:11:55+00:00",
+ "updated": "2026-12-19T07:38:56+00:00",
  "username": "fitness_savtsov",
- "waiting": 363,
+ "waiting": 360,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -116,6 +116,24 @@
   "17919515436476968": 2
  },
  "comments": {
+  "18125178124991485": {
+   "id": "18125178124991485",
+   "username": "wanek_sid",
+   "text": "А я просто качаюсь и бухаю😄",
+   "timestamp": "2026-12-19T06:50:48+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18125178124991485",
+   "last_from": "wanek_sid",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-19T07:38:56+00:00"
+  },
   "18459943081131182": {
    "id": "18459943081131182",
    "username": "agmaletdinov700",
@@ -159,10 +177,19 @@
    "timestamp": "2026-12-18T12:50:50+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18193014829819858",
-   "last_from": "niskoromnykhigor",
+   "replies": [
+    {
+     "id": "17957925885320525",
+     "username": "fitness_savtsov",
+     "text": "Тоже вариант",
+     "timestamp": "2026-12-19T04:14:02+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "17957925885320525",
+   "last_from": "fitness_savtsov",
    "media_id": "17919515436476968",
    "permalink": "https://www.instagram.com/reel/DhE_YZ6hJRq/",
    "caption": "Умножать вес на два грамма белка при лишнем весе обычно не нужно. Жировая ткань белка почти не требует, аминокислоты нужны мышцам и сухой ма",
@@ -177,10 +204,19 @@
    "timestamp": "2026-12-18T06:31:41+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17921747322556336",
-   "last_from": "40_bai.3",
+   "replies": [
+    {
+     "id": "17916648588481524",
+     "username": "fitness_savtsov",
+     "text": "Конечно, белок из молока или коктейлей тоже спокойно идёт в общий зачёт. На дефиците разница только в сытости: тарелка обычной еды вроде курицы или творога держит голод дольше, чем напиток.",
+     "timestamp": "2026-12-19T04:13:49+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "17916648588481524",
+   "last_from": "fitness_savtsov",
    "media_id": "17919515436476968",
    "permalink": "https://www.instagram.com/reel/DhE_YZ6hJRq/",
    "caption": "Умножать вес на два грамма белка при лишнем весе обычно не нужно. Жировая ткань белка почти не требует, аминокислоты нужны мышцам и сухой ма",
@@ -249,10 +285,19 @@
    "timestamp": "2026-12-17T18:01:02+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18185668309441307",
-   "last_from": "edstar_75",
+   "replies": [
+    {
+     "id": "18437562247199840",
+     "username": "fitness_savtsov",
+     "text": "Ощущения всегда острее в сокращённом положении, но эффект, например для роста мышц, наоборот, меньше. Поэтому конкретно в этом примере ощущения обманчивы.",
+     "timestamp": "2026-12-19T04:14:50+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18437562247199840",
+   "last_from": "fitness_savtsov",
    "media_id": "18113814533252309",
    "permalink": "https://www.instagram.com/reel/DhDRaEDMiIS/",
    "caption": "Округлить спину в гиперэкстензии и «выключить» поясницу физически нельзя.",
@@ -303,10 +348,19 @@
    "timestamp": "2026-12-17T16:04:28+0000",
    "like_count": 0,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17963831922014757",
-   "last_from": "bite_it_you_scum",
+   "replies": [
+    {
+     "id": "18084110768394804",
+     "username": "fitness_savtsov",
+     "text": "Для укрепления разгибателей позвоночника лучше использовать упражнение, в котором позвоночник сгибается и разгибается динамически, а в гиперэкстензии активное движение в большей степени происходит в тазобедренном суставе. Разгибатели позвоночника не участвуют в разгибании этого сустава, они в статическом положении удерживают позвоночник в этом упражнении.",
+     "timestamp": "2026-12-19T04:15:04+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18084110768394804",
+   "last_from": "fitness_savtsov",
    "media_id": "18113814533252309",
    "permalink": "https://www.instagram.com/reel/DhDRaEDMiIS/",
    "caption": "Округлить спину в гиперэкстензии и «выключить» поясницу физически нельзя.",
