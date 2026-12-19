@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-18T14:31:05+00:00",
+ "updated": "2026-12-19T04:11:55+00:00",
  "username": "fitness_savtsov",
- "waiting": 362,
+ "waiting": 363,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -111,11 +111,29 @@
   "18133067125848180": 21,
   "17977606614158041": 4,
   "17877703977640426": 1,
-  "18354399568252898": 42,
+  "18354399568252898": 44,
   "18113814533252309": 2,
   "17919515436476968": 2
  },
  "comments": {
+  "18459943081131182": {
+   "id": "18459943081131182",
+   "username": "agmaletdinov700",
+   "text": "В лагере алкашей",
+   "timestamp": "2026-12-18T20:03:43+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18459943081131182",
+   "last_from": "agmaletdinov700",
+   "media_id": "18354399568252898",
+   "permalink": "https://www.instagram.com/reel/Dg7ObHsAfhj/",
+   "caption": "Алкоголь после тренировки не сжигает результат в ноль, но цена зависит от дозы и белка.",
+   "queue_id": "alkogol-i-myshcy-v3-1412",
+   "reel_time": "2026-12-14T11:00:01+0000",
+   "first_seen": "2026-12-19T04:11:55+00:00"
+  },
   "18025642145732285": {
    "id": "18025642145732285",
    "username": "maksi_m9075",
@@ -631,7 +649,7 @@
    "username": "kolianma",
    "text": "Я синий хожу на треньки! 💪",
    "timestamp": "2026-12-14T19:58:36+0000",
-   "like_count": 13,
+   "like_count": 15,
    "hidden": false,
    "replies": [
     {
@@ -682,7 +700,7 @@
    "username": "melnial",
    "text": "я спортсмен алкаш))",
    "timestamp": "2026-12-14T19:51:25+0000",
-   "like_count": 16,
+   "like_count": 20,
    "hidden": false,
    "replies": [
     {
