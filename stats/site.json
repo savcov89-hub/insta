@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-21T01:31:46+07:00",
+  "updated_at": "2026-12-21T06:39:41+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -239,6 +239,13 @@
     "2026-12-20": {
       "visits": 6,
       "users": 6
+    },
+    "2026-12-21": {
+      "visits": 1,
+      "users": 1,
+      "goals": {
+        "start_view": 1
+      }
     }
   },
   "channels": {
@@ -373,6 +380,13 @@
       "2026-12-20": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-21": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1
+        }
       }
     },
     "search_yandex": {
@@ -405,6 +419,13 @@
       "2026-12-20": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-21": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1
+        }
       }
     },
     "direct": {
@@ -753,15 +774,15 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 6,
+          "view": 9,
           "scroll_50": 3,
           "scroll_75": 2,
           "quiz_start": 3,
           "step_1": 3,
-          "step_2": 4,
-          "step_3": 3,
+          "step_2": 6,
+          "step_3": 5,
           "step_4": 3,
-          "calc": 3,
+          "calc": 5,
           "bot_click": 1,
           "bot_open": 1,
           "offer_open": 1,
@@ -788,15 +809,15 @@
         }
       },
       "total": {
-        "view": 11,
+        "view": 14,
         "scroll_50": 6,
         "scroll_75": 4,
         "quiz_start": 6,
         "step_1": 6,
-        "step_2": 7,
-        "step_3": 6,
+        "step_2": 9,
+        "step_3": 8,
         "step_4": 6,
-        "calc": 6,
+        "calc": 8,
         "bot_click": 1,
         "bot_open": 1,
         "offer_open": 1,
@@ -874,6 +895,16 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2026-12-21": {
+          "view": 3,
+          "calc": 2,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
       "users_live": 1,
@@ -907,9 +938,9 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 17,
+      "visits": 18,
       "users": 3,
-      "start_view": 0,
+      "start_view": 1,
       "tg_clicks": 0
     },
     {
@@ -999,9 +1030,9 @@
       "source": "Search engine traffic",
       "engine_id": "organic.google",
       "engine": "Google",
-      "visits": 18,
+      "visits": 19,
       "users": 4,
-      "start_view": 0,
+      "start_view": 1,
       "tg_clicks": 0
     },
     {
@@ -1092,9 +1123,9 @@
     },
     {
       "path": "/start/",
-      "visits": 5,
-      "users": 5,
-      "start_view": 4,
+      "visits": 6,
+      "users": 6,
+      "start_view": 5,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1413,6 +1444,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/start/",
+      "visits": 6,
+      "users": 6,
+      "start_view": 5,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/stati/",
       "visits": 6,
       "users": 2,
@@ -1425,14 +1464,6 @@
       "visits": 6,
       "users": 6,
       "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/",
-      "visits": 5,
-      "users": 5,
-      "start_view": 4,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
