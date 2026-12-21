@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T11:05:51+00:00",
+ "updated": "2026-12-21T13:54:10+00:00",
  "account": {
   "username": "fitness_savtsov",
-  "followers_count": 3795,
+  "followers_count": 3796,
   "follows_count": 681,
   "media_count": 192
  },
@@ -14,21 +14,21 @@
    "timestamp": "2026-12-21T11:00:01+0000",
    "trial": true,
    "caption": "Пять будних дней с контейнерами легко перечёркиваются одной субботой в формате «чуть расслабился». Допустим, дефицит 400 ккал в день с понедельника по пятницу даёт минус 2 000 ккал. Когда в субботу и ",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "insights": {
-    "views": 35,
-    "reach": 0,
-    "likes": 0,
+    "views": 332,
+    "reach": 261,
+    "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "ig_reels_video_view_total_time": 0,
-    "reels_skip_rate": 0
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 18745,
+    "ig_reels_video_view_total_time": 4967617,
+    "reels_skip_rate": 37.7
    },
-   "follows_est": 0.2
+   "follows_est": 0.6
   },
   "18123607687987716": {
    "id": "18123607687987716",
@@ -40,16 +40,16 @@
    "like_count": 0,
    "comments_count": 0,
    "insights": {
-    "views": 140,
-    "reach": 130,
+    "views": 141,
+    "reach": 131,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8251,
-    "ig_reels_video_view_total_time": 1089208,
-    "reels_skip_rate": 58.3
+    "ig_reels_avg_watch_time": 8198,
+    "ig_reels_video_view_total_time": 1090357,
+    "reels_skip_rate": 58.6
    },
    "follows_est": 0.7
   },
@@ -109,15 +109,15 @@
    "like_count": 14,
    "comments_count": 0,
    "insights": {
-    "views": 1512,
-    "reach": 1305,
+    "views": 1514,
+    "reach": 1306,
     "likes": 14,
     "comments": 0,
     "shares": 11,
     "saved": 5,
     "total_interactions": 30,
-    "ig_reels_avg_watch_time": 21007,
-    "ig_reels_video_view_total_time": 27876836,
+    "ig_reels_avg_watch_time": 21045,
+    "ig_reels_video_view_total_time": 27948634,
     "reels_skip_rate": 29.6
    },
    "follows_est": 1.9
@@ -132,16 +132,16 @@
    "like_count": 17,
    "comments_count": 1,
    "insights": {
-    "views": 2454,
-    "reach": 2011,
+    "views": 2467,
+    "reach": 2022,
     "likes": 17,
     "comments": 1,
     "shares": 8,
     "saved": 4,
     "total_interactions": 30,
-    "ig_reels_avg_watch_time": 27667,
-    "ig_reels_video_view_total_time": 56607970,
-    "reels_skip_rate": 31.5
+    "ig_reels_avg_watch_time": 27665,
+    "ig_reels_video_view_total_time": 56825946,
+    "reels_skip_rate": 31.4
    },
    "follows_est": 2.3
   },
@@ -267,21 +267,21 @@
    "timestamp": "2026-12-18T06:00:01+0000",
    "trial": true,
    "caption": "Умножать вес на два грамма белка при лишнем весе обычно не нужно. Жировая ткань белка почти не требует, аминокислоты нужны мышцам и сухой массе.",
-   "like_count": 36,
-   "comments_count": 4,
+   "like_count": 37,
+   "comments_count": 5,
    "insights": {
-    "views": 3375,
-    "reach": 2670,
-    "likes": 36,
-    "comments": 4,
+    "views": 3389,
+    "reach": 2681,
+    "likes": 37,
+    "comments": 5,
     "shares": 7,
     "saved": 17,
-    "total_interactions": 64,
-    "ig_reels_avg_watch_time": 25790,
-    "ig_reels_video_view_total_time": 71541608,
+    "total_interactions": 66,
+    "ig_reels_avg_watch_time": 25781,
+    "ig_reels_video_view_total_time": 71724932,
     "reels_skip_rate": 28.8
    },
-   "follows_est": 4.0
+   "follows_est": 4.1
   },
   "18435183505158346": {
    "id": "18435183505158346",
@@ -316,16 +316,16 @@
    "like_count": 58,
    "comments_count": 5,
    "insights": {
-    "views": 4189,
-    "reach": 3304,
+    "views": 4210,
+    "reach": 3334,
     "likes": 58,
     "comments": 5,
     "shares": 14,
-    "saved": 48,
-    "total_interactions": 126,
-    "ig_reels_avg_watch_time": 31096,
-    "ig_reels_video_view_total_time": 103860794,
-    "reels_skip_rate": 31.4
+    "saved": 49,
+    "total_interactions": 127,
+    "ig_reels_avg_watch_time": 31133,
+    "ig_reels_video_view_total_time": 104391575,
+    "reels_skip_rate": 31.3
    },
    "follows_est": 4.6
   },
@@ -408,18 +408,18 @@
    "like_count": 356,
    "comments_count": 56,
    "insights": {
-    "views": 54953,
-    "reach": 46429,
+    "views": 55282,
+    "reach": 46791,
     "likes": 356,
     "comments": 56,
-    "shares": 691,
-    "saved": 121,
-    "total_interactions": 1235,
-    "ig_reels_avg_watch_time": 26757,
-    "ig_reels_video_view_total_time": 1257447299,
+    "shares": 693,
+    "saved": 122,
+    "total_interactions": 1238,
+    "ig_reels_avg_watch_time": 26724,
+    "ig_reels_video_view_total_time": 1263863240,
     "reels_skip_rate": 26.8
    },
-   "follows_est": 65.0
+   "follows_est": 65.5
   },
   "18119596406022117": {
    "id": "18119596406022117",
@@ -615,15 +615,15 @@
    "like_count": 90,
    "comments_count": 21,
    "insights": {
-    "views": 7497,
-    "reach": 6109,
+    "views": 7499,
+    "reach": 6112,
     "likes": 90,
     "comments": 21,
     "shares": 14,
     "saved": 26,
     "total_interactions": 154,
-    "ig_reels_avg_watch_time": 25284,
-    "ig_reels_video_view_total_time": 151578846,
+    "ig_reels_avg_watch_time": 25272,
+    "ig_reels_video_view_total_time": 151584407,
     "reels_skip_rate": 33.2
    },
    "follows_est": 10.5
@@ -684,18 +684,18 @@
    "like_count": 59,
    "comments_count": 10,
    "insights": {
-    "views": 5532,
+    "views": 5539,
     "reach": 4307,
     "likes": 59,
     "comments": 10,
     "shares": 10,
     "saved": 19,
     "total_interactions": 100,
-    "ig_reels_avg_watch_time": 26097,
-    "ig_reels_video_view_total_time": 113446529,
+    "ig_reels_avg_watch_time": 26085,
+    "ig_reels_video_view_total_time": 113525792,
     "reels_skip_rate": 25
    },
-   "follows_est": 7.8
+   "follows_est": 7.9
   },
   "18114316157615647": {
    "id": "18114316157615647",
@@ -753,15 +753,15 @@
    "like_count": 29,
    "comments_count": 1,
    "insights": {
-    "views": 2521,
+    "views": 2522,
     "reach": 2141,
     "likes": 29,
     "comments": 1,
     "shares": 26,
     "saved": 7,
     "total_interactions": 63,
-    "ig_reels_avg_watch_time": 21700,
-    "ig_reels_video_view_total_time": 47350047,
+    "ig_reels_avg_watch_time": 21692,
+    "ig_reels_video_view_total_time": 47354849,
     "reels_skip_rate": 28.8
    },
    "follows_est": 3.0
@@ -776,16 +776,16 @@
    "like_count": 75,
    "comments_count": 2,
    "insights": {
-    "views": 3928,
-    "reach": 3381,
+    "views": 3931,
+    "reach": 3386,
     "likes": 75,
     "comments": 2,
     "shares": 17,
     "saved": 35,
     "total_interactions": 130,
-    "ig_reels_avg_watch_time": 40829,
-    "ig_reels_video_view_total_time": 137063930,
-    "reels_skip_rate": 35.5
+    "ig_reels_avg_watch_time": 40871,
+    "ig_reels_video_view_total_time": 137286762,
+    "reels_skip_rate": 35.6
    },
    "follows_est": 8.3
   },
@@ -845,7 +845,7 @@
    "like_count": 15,
    "comments_count": 1,
    "insights": {
-    "views": 1976,
+    "views": 1977,
     "reach": 1630,
     "likes": 15,
     "comments": 1,
@@ -960,15 +960,15 @@
    "like_count": 80,
    "comments_count": 11,
    "insights": {
-    "views": 3552,
-    "reach": 2847,
+    "views": 3553,
+    "reach": 2851,
     "likes": 80,
     "comments": 11,
     "shares": 25,
     "saved": 42,
     "total_interactions": 159,
-    "ig_reels_avg_watch_time": 49896,
-    "ig_reels_video_view_total_time": 139660993,
+    "ig_reels_avg_watch_time": 49879,
+    "ig_reels_video_view_total_time": 139661957,
     "reels_skip_rate": 29.7
    },
    "follows_est": 5.5
@@ -1006,16 +1006,16 @@
    "like_count": 69,
    "comments_count": 16,
    "insights": {
-    "views": 7124,
-    "reach": 5175,
+    "views": 7126,
+    "reach": 5179,
     "likes": 69,
     "comments": 16,
     "shares": 29,
     "saved": 28,
     "total_interactions": 145,
-    "ig_reels_avg_watch_time": 32293,
-    "ig_reels_video_view_total_time": 163374237,
-    "reels_skip_rate": 28
+    "ig_reels_avg_watch_time": 32282,
+    "ig_reels_video_view_total_time": 163447550,
+    "reels_skip_rate": 28.1
    },
    "follows_est": 17.4
   },
@@ -1419,15 +1419,15 @@
    "like_count": 605,
    "comments_count": 43,
    "insights": {
-    "views": 31874,
-    "reach": 25979,
+    "views": 31879,
+    "reach": 25983,
     "likes": 605,
     "comments": 43,
     "shares": 465,
     "saved": 624,
     "total_interactions": 1746,
-    "ig_reels_avg_watch_time": 53678,
-    "ig_reels_video_view_total_time": 1367772473,
+    "ig_reels_avg_watch_time": 53681,
+    "ig_reels_video_view_total_time": 1368065405,
     "reels_skip_rate": 20.3
    },
    "follows_est": 177.1
@@ -1534,15 +1534,15 @@
    "like_count": 52,
    "comments_count": 1,
    "insights": {
-    "views": 3737,
+    "views": 3738,
     "reach": 3032,
     "likes": 52,
     "comments": 1,
     "shares": 10,
     "saved": 14,
     "total_interactions": 78,
-    "ig_reels_avg_watch_time": 26009,
-    "ig_reels_video_view_total_time": 79460081,
+    "ig_reels_avg_watch_time": 26001,
+    "ig_reels_video_view_total_time": 79461013,
     "reels_skip_rate": 34
    },
    "follows_est": 11.9
@@ -1557,16 +1557,16 @@
    "like_count": 34,
    "comments_count": 0,
    "insights": {
-    "views": 2437,
-    "reach": 1925,
+    "views": 2438,
+    "reach": 1928,
     "likes": 34,
     "comments": 0,
     "shares": 6,
     "saved": 2,
     "total_interactions": 43,
-    "ig_reels_avg_watch_time": 19335,
-    "ig_reels_video_view_total_time": 37260013,
-    "reels_skip_rate": 30.4
+    "ig_reels_avg_watch_time": 19326,
+    "ig_reels_video_view_total_time": 37260930,
+    "reels_skip_rate": 30.5
    },
    "follows_est": 9.4
   },
@@ -1879,15 +1879,15 @@
    "like_count": 321,
    "comments_count": 4,
    "insights": {
-    "views": 7908,
-    "reach": 5937,
+    "views": 7914,
+    "reach": 5957,
     "likes": 321,
     "comments": 4,
     "shares": 248,
     "saved": 134,
     "total_interactions": 713,
-    "ig_reels_avg_watch_time": 31599,
-    "ig_reels_video_view_total_time": 187826876,
+    "ig_reels_avg_watch_time": 31584,
+    "ig_reels_video_view_total_time": 187991516,
     "reels_skip_rate": 30.5
    },
    "follows_est": 29.6
@@ -2753,16 +2753,16 @@
    "like_count": 1,
    "comments_count": 0,
    "insights": {
-    "views": 162,
-    "reach": 144,
+    "views": 163,
+    "reach": 145,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 13440,
-    "ig_reels_video_view_total_time": 1975753,
-    "reels_skip_rate": 52.4
+    "ig_reels_avg_watch_time": 13359,
+    "ig_reels_video_view_total_time": 1977269,
+    "reels_skip_rate": 52.7
    },
    "follows_est": 0.3
   },
@@ -2776,15 +2776,15 @@
    "like_count": 9,
    "comments_count": 1,
    "insights": {
-    "views": 1434,
-    "reach": 1207,
+    "views": 1435,
+    "reach": 1208,
     "likes": 9,
     "comments": 1,
     "shares": 7,
     "saved": 4,
     "total_interactions": 21,
-    "ig_reels_avg_watch_time": 19381,
-    "ig_reels_video_view_total_time": 23064348,
+    "ig_reels_avg_watch_time": 19395,
+    "ig_reels_video_view_total_time": 23100195,
     "reels_skip_rate": 39.9
    },
    "follows_est": 3.7
@@ -2799,15 +2799,15 @@
    "like_count": 19,
    "comments_count": 0,
    "insights": {
-    "views": 1402,
-    "reach": 1129,
+    "views": 1403,
+    "reach": 1130,
     "likes": 19,
     "comments": 0,
     "shares": 10,
     "saved": 7,
     "total_interactions": 36,
-    "ig_reels_avg_watch_time": 20691,
-    "ig_reels_video_view_total_time": 22988310,
+    "ig_reels_avg_watch_time": 20725,
+    "ig_reels_video_view_total_time": 23046901,
     "reels_skip_rate": 36.2
    },
    "follows_est": 3.0
@@ -3098,15 +3098,15 @@
    "like_count": 188,
    "comments_count": 18,
    "insights": {
-    "views": 9579,
-    "reach": 6845,
+    "views": 9580,
+    "reach": 6846,
     "likes": 188,
     "comments": 18,
     "shares": 91,
     "saved": 47,
     "total_interactions": 348,
-    "ig_reels_avg_watch_time": 40915,
-    "ig_reels_video_view_total_time": 274423389,
+    "ig_reels_avg_watch_time": 40910,
+    "ig_reels_video_view_total_time": 274426489,
     "reels_skip_rate": 27.4
    },
    "follows_est": 18.9
@@ -3121,15 +3121,15 @@
    "like_count": 58,
    "comments_count": 3,
    "insights": {
-    "views": 2293,
-    "reach": 1751,
+    "views": 2294,
+    "reach": 1753,
     "likes": 58,
     "comments": 3,
     "shares": 4,
     "saved": 11,
     "total_interactions": 77,
-    "ig_reels_avg_watch_time": 28022,
-    "ig_reels_video_view_total_time": 51476426,
+    "ig_reels_avg_watch_time": 28010,
+    "ig_reels_video_view_total_time": 51483514,
     "reels_skip_rate": 25
    },
    "follows_est": 6.2
@@ -3190,15 +3190,15 @@
    "like_count": 1423,
    "comments_count": 48,
    "insights": {
-    "views": 43834,
+    "views": 43837,
     "reach": 34258,
     "likes": 1423,
     "comments": 48,
     "shares": 1548,
     "saved": 512,
     "total_interactions": 3597,
-    "ig_reels_avg_watch_time": 31990,
-    "ig_reels_video_view_total_time": 1133746635,
+    "ig_reels_avg_watch_time": 31993,
+    "ig_reels_video_view_total_time": 1133940070,
     "reels_skip_rate": 41
    },
    "follows_est": 94.8
@@ -3604,15 +3604,15 @@
    "like_count": 82,
    "comments_count": 4,
    "insights": {
-    "views": 4571,
+    "views": 4572,
     "reach": 3630,
     "likes": 82,
     "comments": 4,
     "shares": 60,
     "saved": 43,
     "total_interactions": 194,
-    "ig_reels_avg_watch_time": 41042,
-    "ig_reels_video_view_total_time": 150544369,
+    "ig_reels_avg_watch_time": 41033,
+    "ig_reels_video_view_total_time": 150552005,
     "reels_skip_rate": 23.8
    },
    "follows_est": 12.9
@@ -3662,15 +3662,15 @@
    "like_count": 403,
    "comments_count": 24,
    "insights": {
-    "views": 14299,
+    "views": 14301,
     "reach": 10863,
     "likes": 403,
     "comments": 24,
     "shares": 248,
     "saved": 204,
     "total_interactions": 890,
-    "ig_reels_avg_watch_time": 58741,
-    "ig_reels_video_view_total_time": 645332553,
+    "ig_reels_avg_watch_time": 58736,
+    "ig_reels_video_view_total_time": 645335352,
     "reels_skip_rate": 34.3
    },
    "follows_est": 48.0
@@ -3846,15 +3846,15 @@
    "like_count": 2948,
    "comments_count": 143,
    "insights": {
-    "views": 69714,
+    "views": 69722,
     "reach": 49958,
     "likes": 2948,
     "comments": 143,
     "shares": 1837,
     "saved": 1987,
     "total_interactions": 6990,
-    "ig_reels_avg_watch_time": 68623,
-    "ig_reels_video_view_total_time": 3463884502,
+    "ig_reels_avg_watch_time": 68628,
+    "ig_reels_video_view_total_time": 3464521953,
     "reels_skip_rate": 23.7
    },
    "follows_est": 441.8
@@ -3869,15 +3869,15 @@
    "like_count": 1178,
    "comments_count": 119,
    "insights": {
-    "views": 41357,
+    "views": 41383,
     "reach": 30513,
     "likes": 1178,
     "comments": 119,
-    "shares": 705,
-    "saved": 1423,
-    "total_interactions": 3458,
-    "ig_reels_avg_watch_time": 56285,
-    "ig_reels_video_view_total_time": 1717316352,
+    "shares": 706,
+    "saved": 1425,
+    "total_interactions": 3461,
+    "ig_reels_avg_watch_time": 56283,
+    "ig_reels_video_view_total_time": 1718459094,
     "reels_skip_rate": 25.1
    },
    "follows_est": 138.9
@@ -4007,15 +4007,15 @@
    "like_count": 204,
    "comments_count": 20,
    "insights": {
-    "views": 8411,
+    "views": 8412,
     "reach": 6436,
     "likes": 204,
     "comments": 20,
     "shares": 134,
     "saved": 13,
     "total_interactions": 372,
-    "ig_reels_avg_watch_time": 11988,
-    "ig_reels_video_view_total_time": 77613983,
+    "ig_reels_avg_watch_time": 11985,
+    "ig_reels_video_view_total_time": 77619756,
     "reels_skip_rate": 27.7
    },
    "follows_est": 8.6
@@ -4053,15 +4053,15 @@
    "like_count": 153,
    "comments_count": 20,
    "insights": {
-    "views": 10110,
+    "views": 10111,
     "reach": 7064,
     "likes": 153,
     "comments": 20,
     "shares": 108,
     "saved": 33,
     "total_interactions": 317,
-    "ig_reels_avg_watch_time": 40798,
-    "ig_reels_video_view_total_time": 288645938,
+    "ig_reels_avg_watch_time": 40794,
+    "ig_reels_video_view_total_time": 288659181,
     "reels_skip_rate": 16.6
    },
    "follows_est": 15.4
