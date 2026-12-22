@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-22T16:03:26+07:00",
+  "updated_at": "2026-12-23T03:27:41+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -248,8 +248,11 @@
       }
     },
     "2026-12-22": {
-      "visits": 4,
-      "users": 4
+      "visits": 9,
+      "users": 9,
+      "goals": {
+        "start_view": 3
+      }
     }
   },
   "channels": {
@@ -322,8 +325,8 @@
         "users": 2
       },
       "2026-12-22": {
-        "visits": 2,
-        "users": 2
+        "visits": 3,
+        "users": 3
       }
     },
     "vk": {
@@ -361,6 +364,13 @@
       "2026-12-15": {
         "visits": 1,
         "users": 1
+      },
+      "2026-12-22": {
+        "visits": 3,
+        "users": 3,
+        "goals": {
+          "start_view": 3
+        }
       }
     },
     "yt": {},
@@ -407,7 +417,39 @@
         "users": 1
       }
     },
-    "search_google": {},
+    "search_google": {
+      "2026-11-01": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-10": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-12": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-13": {
+        "visits": 13,
+        "users": 3
+      },
+      "2026-12-15": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-20": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-21": {
+        "visits": 1,
+        "users": 1,
+        "goals": {
+          "start_view": 1
+        }
+      }
+    },
     "direct": {
       "2026-10-24": {
         "visits": 5,
@@ -621,8 +663,11 @@
         "users": 8
       },
       "2026-12-22": {
-        "visits": 2,
-        "users": 2
+        "visits": 4,
+        "users": 4,
+        "goals": {
+          "start_view": 2
+        }
       }
     },
     "referral": {
@@ -639,6 +684,10 @@
         "users": 1
       },
       "2026-12-17": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-22": {
         "visits": 1,
         "users": 1
       }
@@ -677,8 +726,8 @@
         "users": 2
       },
       "2026-12-22": {
-        "visits": 2,
-        "users": 2
+        "visits": 3,
+        "users": 3
       }
     },
     "channels": {
@@ -704,8 +753,8 @@
           "users": 2
         },
         "2026-12-22": {
-          "visits": 2,
-          "users": 2
+          "visits": 3,
+          "users": 3
         }
       },
       "vk": {
@@ -779,8 +828,8 @@
           "users": 1
         },
         "2026-12-22": {
-          "visits": 2,
-          "users": 2
+          "visits": 3,
+          "users": 3
         }
       }
     },
@@ -807,15 +856,15 @@
           "rev": 0
         },
         "1490": {
-          "view": 8,
-          "scroll_50": 3,
+          "view": 9,
+          "scroll_50": 4,
           "scroll_75": 2,
           "quiz_start": 5,
           "step_1": 5,
-          "step_2": 5,
-          "step_3": 5,
+          "step_2": 6,
+          "step_3": 6,
           "step_4": 3,
-          "calc": 5,
+          "calc": 6,
           "bot_click": 0,
           "bot_open": 0,
           "offer_open": 0,
@@ -825,15 +874,15 @@
         }
       },
       "total": {
-        "view": 18,
-        "scroll_50": 7,
+        "view": 19,
+        "scroll_50": 8,
         "scroll_75": 5,
         "quiz_start": 9,
         "step_1": 9,
-        "step_2": 12,
-        "step_3": 11,
+        "step_2": 13,
+        "step_3": 12,
         "step_4": 6,
-        "calc": 11,
+        "calc": 12,
         "bot_click": 1,
         "bot_open": 1,
         "offer_open": 1,
@@ -923,8 +972,8 @@
           "rev": 0
         },
         "2026-12-22": {
-          "view": 2,
-          "calc": 2,
+          "view": 3,
+          "calc": 3,
           "bot_click": 0,
           "bot_open": 0,
           "offer_open": 0,
@@ -944,9 +993,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 136,
-      "users": 97,
-      "start_view": 9,
+      "visits": 134,
+      "users": 99,
+      "start_view": 11,
       "tg_clicks": 0
     },
     {
@@ -954,8 +1003,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 30,
-      "users": 23,
+      "visits": 31,
+      "users": 24,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -984,9 +1033,9 @@
       "source": "Social network traffic",
       "engine_id": "social.vkontakte",
       "engine": "VK",
-      "visits": 5,
-      "users": 4,
-      "start_view": 4,
+      "visits": 6,
+      "users": 5,
+      "start_view": 5,
       "tg_clicks": 0
     },
     {
@@ -994,8 +1043,8 @@
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
       "engine": "spros.work",
-      "visits": 4,
-      "users": 4,
+      "visits": 5,
+      "users": 5,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1046,9 +1095,9 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 202,
-      "users": 136,
-      "start_view": 9,
+      "visits": 204,
+      "users": 138,
+      "start_view": 11,
       "tg_clicks": 0
     },
     {
@@ -1056,8 +1105,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 46,
-      "users": 25,
+      "visits": 47,
+      "users": 26,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1086,9 +1135,19 @@
       "source": "Social network traffic",
       "engine_id": "social.vkontakte",
       "engine": "VK",
+      "visits": 6,
+      "users": 5,
+      "start_view": 5,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.spros.work",
+      "engine": "spros.work",
       "visits": 5,
-      "users": 4,
-      "start_view": 4,
+      "users": 5,
+      "start_view": 0,
       "tg_clicks": 0
     },
     {
@@ -1098,16 +1157,6 @@
       "engine": "Facebook",
       "visits": 5,
       "users": 5,
-      "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "referral",
-      "source": "Link traffic",
-      "engine_id": "referral.spros.work",
-      "engine": "spros.work",
-      "visits": 4,
-      "users": 4,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1145,7 +1194,7 @@
   "pages_30d": [
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 84,
+      "visits": 81,
       "users": 54,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1153,8 +1202,8 @@
     },
     {
       "path": "/",
-      "visits": 46,
-      "users": 42,
+      "visits": 47,
+      "users": 43,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1208,6 +1257,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/start/?s=vk#coaching",
+      "visits": 3,
+      "users": 3,
+      "start_view": 3,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/start2/",
       "visits": 3,
       "users": 3,
@@ -1243,14 +1300,6 @@
       "path": "/trenirovki/a/",
       "visits": 2,
       "users": 2,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/assets/tasks-home-v2.png",
-      "visits": 1,
-      "users": 1,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1360,6 +1409,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJ6c5VWKyxk9QpiFMBXybCCzjqLTZzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadK4G4sj9ppAb0T9kR7R97IwiKf9ydGn4TFPqDw2Tl6Ok-Cd0xjl4a3D1Y9wQ_aem_yiNSpiherqJ5qxgsdw_Hxw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJbFlpN1fqg2u4hK-2IAjIKIdGvuNzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadhJQA4ztdnRYUVlrfWde7VuzK9L5E6-RmDQrLUSA3ozMDodi6_WCMObIoA_A_aem_JBRMIv9Y0-g7fvidPe765A",
       "visits": 1,
       "users": 1,
@@ -1454,21 +1511,13 @@
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
-    },
-    {
-      "path": "/stati/rumynskaya-tyaga-tehnika/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
     }
   ],
   "pages_all": [
     {
       "path": "/",
-      "visits": 99,
-      "users": 76,
+      "visits": 100,
+      "users": 77,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1542,6 +1591,14 @@
       "visits": 3,
       "users": 3,
       "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?s=vk#coaching",
+      "visits": 3,
+      "users": 3,
+      "start_view": 3,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1746,6 +1803,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJ6c5VWKyxk9QpiFMBXybCCzjqLTZzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadK4G4sj9ppAb0T9kR7R97IwiKf9ydGn4TFPqDw2Tl6Ok-Cd0xjl4a3D1Y9wQ_aem_yiNSpiherqJ5qxgsdw_Hxw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJbFlpN1fqg2u4hK-2IAjIKIdGvuNzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadhJQA4ztdnRYUVlrfWde7VuzK9L5E6-RmDQrLUSA3ozMDodi6_WCMObIoA_A_aem_JBRMIv9Y0-g7fvidPe765A",
       "visits": 1,
       "users": 1,
@@ -1768,22 +1833,6 @@
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/seo-nonexistent-check-20261116/",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
     }
   ],
   "webmaster": {
@@ -1796,10 +1845,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-23": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-24": {
         "shows": 0,
         "clicks": 0
@@ -2043,6 +2088,10 @@
         "clicks": 0
       },
       "2026-12-22": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-23": {
         "shows": 0,
         "clicks": 0
       }
