@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2026-12-23T08:34:26+00:00",
+ "updated": "2026-12-23T14:34:53+00:00",
  "username": "fitness_savtsov",
- "waiting": 377,
+ "waiting": 379,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -117,9 +117,46 @@
   "18117228710265271": 1,
   "17974254270208068": 1,
   "18225222520348565": 1,
-  "18117017207229790": 1
+  "18117017207229790": 1,
+  "17881415541635782": 2
  },
  "comments": {
+  "18123557578795662": {
+   "id": "18123557578795662",
+   "username": "gavrilenko.evg",
+   "text": "Чем тогда объяснить спад выносливости после силовых?",
+   "timestamp": "2026-12-23T12:29:11+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18123557578795662",
+   "last_from": "gavrilenko.evg",
+   "media_id": "17881415541635782",
+   "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
+   "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
+   "queue_id": "seluyanov-razbor-tezisov-v3-2312",
+   "reel_time": "2026-12-23T05:00:01+0000",
+   "first_seen": "2026-12-23T14:34:53+00:00"
+  },
+  "18226832572346567": {
+   "id": "18226832572346567",
+   "username": "pride_fit4",
+   "text": "Начал делать «back of set», был а шоке",
+   "timestamp": "2026-12-23T12:14:06+0000",
+   "like_count": 0,
+   "hidden": false,
+   "replies": [],
+   "need_reply": true,
+   "last_id": "18226832572346567",
+   "last_from": "pride_fit4",
+   "media_id": "17881415541635782",
+   "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
+   "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
+   "queue_id": "seluyanov-razbor-tezisov-v3-2312",
+   "reel_time": "2026-12-23T05:00:01+0000",
+   "first_seen": "2026-12-23T14:34:53+00:00"
+  },
   "18003798468049326": {
    "id": "18003798468049326",
    "username": "alexanderpasek",
@@ -15252,24 +15289,6 @@
    "caption": "",
    "queue_id": null,
    "reel_time": "2026-09-27T07:50:44+0000",
-   "first_seen": "2026-11-08T09:14:23+00:00"
-  },
-  "18116305703067802": {
-   "id": "18116305703067802",
-   "username": "vasiliy.kurbatov",
-   "text": "👏😂",
-   "timestamp": "2026-09-24T14:13:50+0000",
-   "like_count": 0,
-   "hidden": false,
-   "replies": [],
-   "need_reply": false,
-   "last_id": "18116305703067802",
-   "last_from": "vasiliy.kurbatov",
-   "media_id": "17958840882219236",
-   "permalink": "https://www.instagram.com/reel/DdixcA8AqAj/",
-   "caption": "#hammerfit",
-   "queue_id": null,
-   "reel_time": "2026-09-21T08:53:18+0000",
    "first_seen": "2026-11-08T09:14:23+00:00"
   },
   "18100398641528095": {
