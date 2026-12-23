@@ -1,12 +1,12 @@
 {
- "t": "2026-12-22T19:35:03+00:00",
- "followers_count": 3806,
+ "t": "2026-12-23T19:15:14+00:00",
+ "followers_count": 3862,
  "followers": {
   "city": {
    "Bishkek, Bishkek": 17,
    "Yekaterinburg, Sverdlovsk Oblast": 54,
-   "Kharkiv, Kharkiv Oblast": 10,
    "Balashikha, Moscow Oblast": 10,
+   "Kharkiv, Kharkiv Oblast": 10,
    "Almaty, Almaty Region": 19,
    "Nizhny Novgorod, Nizhny Novgorod Oblast": 12,
    "Stavropol, Stavropol Krai": 11,
@@ -20,15 +20,15 @@
    "Saratov, Saratov Oblast": 22,
    "Ufa, Bashkortostan": 19,
    "Chelyabinsk, Chelyabinsk Oblast": 30,
-   "Adler, Krasnodar Krai": 9,
+   "Adler, Krasnodar Krai": 10,
    "Voronezh, Voronezh Oblast": 12,
    "Tomsk, Tomsk Oblast": 12,
-   "Moscow, Moscow": 258,
+   "Moscow, Moscow": 259,
    "Pavlodar, Pavlodar Region": 18,
    "Tyumen, Tyumen Oblast": 11,
    "Novyy Urengoy, Yamalo-Nenets Autonomous Okrug": 62,
    "Makhachkala, Dagestan": 11,
-   "Novosibirsk, Novosibirsk Oblast": 556,
+   "Novosibirsk, Novosibirsk Oblast": 558,
    "Novokuznetsk, Kemerovo Oblast": 9,
    "Krasnoyarsk, Krasnoyarsk Krai": 28,
    "Irkutsk, Irkutsk Oblast": 14,
@@ -39,9 +39,9 @@
    "Vladivostok, Primorsky Krai": 22,
    "Krasnodar, Krasnodar Krai": 53,
    "Shymkent, South Kazakhstan Region": 15,
-   "Rostov-on-Don, Rostov Oblast": 31,
+   "Rostov-on-Don, Rostov Oblast": 32,
    "Ryazan, Ryazan Oblast": 16,
-   "Arkhangelsk, Arkhangelsk Oblast": 21,
+   "Arkhangelsk, Arkhangelsk Oblast": 22,
    "Kazan, Tatarstan": 33,
    "Saint Petersburg, Saint Petersburg": 132,
    "Omsk, Omsk Oblast": 11,
@@ -50,18 +50,18 @@
    "Samara, Samara Oblast": 18
   },
   "gender": {
-   "F": 1044,
-   "M": 1282,
-   "U": 737
+   "F": 1046,
+   "M": 1290,
+   "U": 738
   },
   "age": {
    "13-17": 2,
-   "18-24": 95,
+   "18-24": 98,
    "25-34": 695,
-   "35-44": 1286,
-   "45-54": 734,
-   "55-64": 196,
-   "65+": 55
+   "35-44": 1293,
+   "45-54": 732,
+   "55-64": 198,
+   "65+": 56
   }
  },
  "engaged": {
