@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-24T15:56:51+07:00",
+  "updated_at": "2026-12-25T03:00:19+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -255,8 +255,8 @@
       }
     },
     "2026-12-24": {
-      "visits": 2,
-      "users": 2
+      "visits": 9,
+      "users": 9
     }
   },
   "channels": {
@@ -302,8 +302,8 @@
         "users": 5
       },
       "2026-12-13": {
-        "visits": 2,
-        "users": 2,
+        "visits": 6,
+        "users": 6,
         "goals": {
           "start_view": 2
         }
@@ -311,6 +311,30 @@
       "2026-12-14": {
         "visits": 2,
         "users": 1
+      },
+      "2026-12-18": {
+        "visits": 4,
+        "users": 4
+      },
+      "2026-12-19": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-20": {
+        "visits": 1,
+        "users": 1
+      },
+      "2026-12-21": {
+        "visits": 2,
+        "users": 2
+      },
+      "2026-12-22": {
+        "visits": 3,
+        "users": 3
+      },
+      "2026-12-24": {
+        "visits": 7,
+        "users": 7
       }
     },
     "vk": {
@@ -355,6 +379,10 @@
         "goals": {
           "start_view": 3
         }
+      },
+      "2026-12-24": {
+        "visits": 2,
+        "users": 2
       }
     },
     "yt": {},
@@ -714,8 +742,8 @@
         "users": 3
       },
       "2026-12-24": {
-        "visits": 2,
-        "users": 2
+        "visits": 9,
+        "users": 9
       }
     },
     "channels": {
@@ -745,8 +773,8 @@
           "users": 3
         },
         "2026-12-24": {
-          "visits": 2,
-          "users": 2
+          "visits": 7,
+          "users": 7
         }
       },
       "vk": {
@@ -757,6 +785,10 @@
         "2026-12-15": {
           "visits": 1,
           "users": 1
+        },
+        "2026-12-24": {
+          "visits": 2,
+          "users": 2
         }
       },
       "yt": {},
@@ -798,8 +830,8 @@
           "users": 1
         },
         "2026-12-24": {
-          "visits": 2,
-          "users": 2
+          "visits": 7,
+          "users": 7
         }
       },
       "1490": {
@@ -826,6 +858,10 @@
         "2026-12-22": {
           "visits": 3,
           "users": 3
+        },
+        "2026-12-24": {
+          "visits": 2,
+          "users": 2
         }
       }
     },
@@ -835,15 +871,15 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 18,
-          "scroll_50": 11,
-          "scroll_75": 10,
-          "quiz_start": 5,
-          "step_1": 5,
-          "step_2": 8,
-          "step_3": 6,
+          "view": 22,
+          "scroll_50": 13,
+          "scroll_75": 11,
+          "quiz_start": 6,
+          "step_1": 6,
+          "step_2": 9,
+          "step_3": 7,
           "step_4": 3,
-          "calc": 6,
+          "calc": 7,
           "bot_click": 1,
           "bot_open": 1,
           "offer_open": 1,
@@ -852,15 +888,15 @@
           "rev": 0
         },
         "1490": {
-          "view": 12,
-          "scroll_50": 7,
-          "scroll_75": 5,
-          "quiz_start": 5,
-          "step_1": 5,
-          "step_2": 6,
-          "step_3": 6,
+          "view": 13,
+          "scroll_50": 8,
+          "scroll_75": 6,
+          "quiz_start": 6,
+          "step_1": 6,
+          "step_2": 7,
+          "step_3": 7,
           "step_4": 3,
-          "calc": 6,
+          "calc": 7,
           "bot_click": 0,
           "bot_open": 0,
           "offer_open": 0,
@@ -870,15 +906,15 @@
         }
       },
       "total": {
-        "view": 30,
-        "scroll_50": 18,
-        "scroll_75": 15,
-        "quiz_start": 10,
-        "step_1": 10,
-        "step_2": 14,
-        "step_3": 12,
+        "view": 35,
+        "scroll_50": 21,
+        "scroll_75": 17,
+        "quiz_start": 12,
+        "step_1": 12,
+        "step_2": 16,
+        "step_3": 14,
         "step_4": 6,
-        "calc": 12,
+        "calc": 14,
         "bot_click": 1,
         "bot_open": 1,
         "offer_open": 1,
@@ -988,8 +1024,18 @@
           "rev": 0
         },
         "2026-12-24": {
-          "view": 3,
-          "calc": 0,
+          "view": 6,
+          "calc": 1,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        },
+        "2026-12-25": {
+          "view": 2,
+          "calc": 1,
           "bot_click": 0,
           "bot_open": 0,
           "offer_open": 0,
@@ -1009,8 +1055,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 130,
-      "users": 99,
+      "visits": 124,
+      "users": 98,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1019,8 +1065,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 33,
-      "users": 26,
+      "visits": 38,
+      "users": 31,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1075,6 +1121,16 @@
       "tg_clicks": 0
     },
     {
+      "source_id": "ad",
+      "source": "Ad traffic",
+      "engine_id": "ad.Instagram",
+      "engine": "Instagram",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
       "source_id": "referral",
       "source": "Link traffic",
       "engine_id": "referral.addcatalogs.manyweb.ru",
@@ -1121,8 +1177,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 49,
-      "users": 28,
+      "visits": 54,
+      "users": 33,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1177,6 +1233,16 @@
       "tg_clicks": 0
     },
     {
+      "source_id": "ad",
+      "source": "Ad traffic",
+      "engine_id": "ad.Instagram",
+      "engine": "Instagram",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
       "source_id": "referral",
       "source": "Link traffic",
       "engine_id": "referral.addcatalogs.manyweb.ru",
@@ -1210,7 +1276,7 @@
   "pages_30d": [
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 77,
+      "visits": 72,
       "users": 54,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1218,8 +1284,8 @@
     },
     {
       "path": "/",
-      "visits": 47,
-      "users": 43,
+      "visits": 46,
+      "users": 42,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1249,6 +1315,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=vk",
+      "visits": 4,
+      "users": 4,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/#obo-mne",
       "visits": 3,
       "users": 1,
@@ -1260,14 +1334,6 @@
       "path": "/racion/b/",
       "visits": 3,
       "users": 2,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=vk",
-      "visits": 3,
-      "users": 3,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1300,6 +1366,22 @@
       "path": "/racion/a/?qa=1",
       "visits": 2,
       "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=ig&fbclid=PAdGRleAWaEVNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUUvfoMXB2vuoeODTBPBOoLFTywzLHnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4Vk5x8uPQnhJ6LzKYO94Frp15PY9l8_D_uvuWAYSGjziF3rYSBGw4ZWUjzy_aem_Vwt4k6nyfEoubE2vJCMmYQ",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=vk",
+      "visits": 2,
+      "users": 2,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1377,6 +1459,22 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFL36DFwdr7qHjg0wTwTqCxU8sMyx5zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeFZOcfLj0J4Sei8ymDveBa6deT2PZfPw_7r7lgGEho84hd62EgRsOGVlI88g_aem_Vwt4k6nyfEoubE2vJCMmYQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFLNs-ENlQxwZXosLrXKIikN1UO261zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadzhJselncE291cRbURG4yRnmBT6ty7sba0gIy5inhbsAaTnGoRysTloguEUg_aem_Yr8z7UlTEKo_F3ToLxu7iw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFLqeGovIu9ltLwaCGXL1XhCgbuoPdzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAafdMwGdcfeS9MgUGBTmjO5ld79ZK0V1uTtb9pEOh7ccr2uhlmXrVL47v_P2UQ_aem_BxpQ3OLK60uGQyTh8nAv1Q",
       "visits": 1,
       "users": 1,
@@ -1394,14 +1492,6 @@
     },
     {
       "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafLs8q4Y6OCU5O7gDU6TlilkUSmtlDdQvrQ8H-jZX_dMniUCIntiCkgz8_ffg_aem_5nwRb7KowYX-QaXQhFtqug",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/a/?s=vk",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1465,6 +1555,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFLHdwYM8PhERr6cvFixAlxzim_NXpzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAacTnYVb0jw1mFG_zl8vb5N_0XQm-_Ged-HzS5L_0W9IFZLuIyTVimyH1LsULQ_aem__CoE4gj5t61Bh7RrWvw4-g",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbusj-rB1RXALt218qBBwt8wL7ZBr0IODqsE0mNhHWIkG2XaEI7LV-IluKFg_aem_HCq0N0UYWpOaU3Qbkp_JMg",
       "visits": 1,
       "users": 1,
@@ -1493,38 +1591,6 @@
       "visits": 1,
       "users": 1,
       "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9FMsxifQ2K3DTHpBNoNONtLy2NqBIQhuLRkpXatE5pdeMyhuImDHz4XypXBQ_aem_O97Yu6mxwLYjhwR7vCkmSQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_nfq1JcZdmbcABQONWv-I1H3cv48LXfY3ASj83O9qj7joJqbPDz8OLf3VhmQ_aem_UsXg1W33dmW6aQMZpMiFxQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlE9KUDzkvpdBD42nVKzc2OhngLYHENzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeJDkF14Nn576TPOhDlDvWx9cYpj0ecWnd34f4I6XYKenD_KLZnovg6kTfw5w_aem_Vt1Cusmu3PRu35j5D-oYmA",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFAhvYvYZ_8IAnqnvRYf4Y2KwoSOS9zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAade6rPvs5GwMJY4KtZ1GqT0c0nXljqQQ1tR9I7tSRUuSYtxHpBbr2JCJdeIhA_aem_gLf9lcgk0CdZQKQ6mjxCvQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     }
@@ -1595,17 +1661,17 @@
       "tg_clicks": 0
     },
     {
-      "path": "/racion/b/",
-      "visits": 3,
-      "users": 2,
+      "path": "/racion/b/?s=vk",
+      "visits": 4,
+      "users": 4,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
-      "path": "/racion/b/?s=vk",
+      "path": "/racion/b/",
       "visits": 3,
-      "users": 3,
+      "users": 2,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1646,6 +1712,22 @@
       "path": "/racion/a/?qa=1",
       "visits": 2,
       "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=ig&fbclid=PAdGRleAWaEVNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUUvfoMXB2vuoeODTBPBOoLFTywzLHnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4Vk5x8uPQnhJ6LzKYO94Frp15PY9l8_D_uvuWAYSGjziF3rYSBGw4ZWUjzy_aem_Vwt4k6nyfEoubE2vJCMmYQ",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=vk",
+      "visits": 2,
+      "users": 2,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1771,6 +1853,22 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFL36DFwdr7qHjg0wTwTqCxU8sMyx5zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaeFZOcfLj0J4Sei8ymDveBa6deT2PZfPw_7r7lgGEho84hd62EgRsOGVlI88g_aem_Vwt4k6nyfEoubE2vJCMmYQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFLNs-ENlQxwZXosLrXKIikN1UO261zcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadzhJselncE291cRbURG4yRnmBT6ty7sba0gIy5inhbsAaTnGoRysTloguEUg_aem_Yr8z7UlTEKo_F3ToLxu7iw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFLqeGovIu9ltLwaCGXL1XhCgbuoPdzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAafdMwGdcfeS9MgUGBTmjO5ld79ZK0V1uTtb9pEOh7ccr2uhlmXrVL47v_P2UQ_aem_BxpQ3OLK60uGQyTh8nAv1Q",
       "visits": 1,
       "users": 1,
@@ -1788,14 +1886,6 @@
     },
     {
       "path": "/racion/a/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafLs8q4Y6OCU5O7gDU6TlilkUSmtlDdQvrQ8H-jZX_dMniUCIntiCkgz8_ffg_aem_5nwRb7KowYX-QaXQhFtqug",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/a/?s=vk",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1825,30 +1915,6 @@
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFIQFcPKtrFJVyGFKB23BU3wnNIAGpzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadMso7iDHoHlIEO89qM6OEUXxuiF28A2TCb7QCIhLzW0WPTqBw20zE1O9KLVw_aem_zaS887KLxTlRbPIGijqzmQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJ6c5VWKyxk9QpiFMBXybCCzjqLTZzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadK4G4sj9ppAb0T9kR7R97IwiKf9ydGn4TFPqDw2Tl6Ok-Cd0xjl4a3D1Y9wQ_aem_yiNSpiherqJ5qxgsdw_Hxw",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFJbFlpN1fqg2u4hK-2IAjIKIdGvuNzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadhJQA4ztdnRYUVlrfWde7VuzK9L5E6-RmDQrLUSA3ozMDodi6_WCMObIoA_A_aem_JBRMIv9Y0-g7fvidPe765A",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
     }
   ],
   "webmaster": {
@@ -1861,10 +1927,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-25": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-26": {
         "shows": 0,
         "clicks": 0
@@ -2108,6 +2170,10 @@
         "clicks": 0
       },
       "2026-12-24": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-25": {
         "shows": 0,
         "clicks": 0
       }
