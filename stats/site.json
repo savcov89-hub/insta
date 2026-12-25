@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-25T07:20:00+07:00",
+  "updated_at": "2026-12-25T16:07:20+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -257,6 +257,10 @@
     "2026-12-24": {
       "visits": 9,
       "users": 9
+    },
+    "2026-12-25": {
+      "visits": 1,
+      "users": 1
     }
   },
   "channels": {
@@ -335,6 +339,10 @@
       "2026-12-24": {
         "visits": 7,
         "users": 7
+      },
+      "2026-12-25": {
+        "visits": 1,
+        "users": 1
       }
     },
     "vk": {
@@ -744,6 +752,10 @@
       "2026-12-24": {
         "visits": 9,
         "users": 9
+      },
+      "2026-12-25": {
+        "visits": 1,
+        "users": 1
       }
     },
     "channels": {
@@ -775,6 +787,10 @@
         "2026-12-24": {
           "visits": 7,
           "users": 7
+        },
+        "2026-12-25": {
+          "visits": 1,
+          "users": 1
         }
       },
       "vk": {
@@ -862,6 +878,10 @@
         "2026-12-24": {
           "visits": 2,
           "users": 2
+        },
+        "2026-12-25": {
+          "visits": 1,
+          "users": 1
         }
       }
     },
@@ -888,7 +908,7 @@
           "rev": 0
         },
         "1490": {
-          "view": 13,
+          "view": 14,
           "scroll_50": 8,
           "scroll_75": 6,
           "quiz_start": 6,
@@ -906,7 +926,7 @@
         }
       },
       "total": {
-        "view": 35,
+        "view": 36,
         "scroll_50": 21,
         "scroll_75": 17,
         "quiz_start": 12,
@@ -1034,7 +1054,7 @@
           "rev": 0
         },
         "2026-12-25": {
-          "view": 2,
+          "view": 3,
           "calc": 1,
           "bot_click": 0,
           "bot_open": 0,
@@ -1065,8 +1085,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 38,
-      "users": 31,
+      "visits": 39,
+      "users": 32,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1177,8 +1197,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 54,
-      "users": 33,
+      "visits": 55,
+      "users": 34,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1563,6 +1583,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFMyUUI3LE8t4PoEq-OZQ-HYlJTERxzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaf8MVjUai4h5FxjtoHZhtVq3jkvqQCa6Gs11JmTDr3us3l0ImyREwZKX78sGA_aem_OmU05MNx5gfMABqQ00xoHw",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbusj-rB1RXALt218qBBwt8wL7ZBr0IODqsE0mNhHWIkG2XaEI7LV-IluKFg_aem_HCq0N0UYWpOaU3Qbkp_JMg",
       "visits": 1,
       "users": 1,
@@ -1580,14 +1608,6 @@
     },
     {
       "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-oroUlwD3WBkhkQmcE8ZH_gFAEwC4t5HmItQgKNL23zqDAvROw-BU7WO4qiQ_aem_hpPf0JfVmXSvNlvtRzaSQg",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8NutMpUJNl3NvZqauwCWLk4KwUVArmOnpz4ozWkWB-zdVXZzusdyzSHweC8A_aem__R5m9JmYDBSab7JjCyD6Pw",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1923,7 +1943,7 @@
     "host_id": "https:fitness-savtsov.ru:443",
     "verified": true,
     "sqi": 0,
-    "searchable_pages": 8,
+    "searchable_pages": 1,
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
