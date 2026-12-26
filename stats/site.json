@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T15:45:09+07:00",
+  "updated_at": "2026-12-27T01:55:44+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -1075,8 +1075,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 122,
-      "users": 98,
+      "visits": 111,
+      "users": 97,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1085,7 +1085,7 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 39,
+      "visits": 38,
       "users": 33,
       "start_view": 0,
       "tg_clicks": 0
@@ -1103,21 +1103,21 @@
     {
       "source_id": "social",
       "source": "Social network traffic",
-      "engine_id": "social.instagram",
-      "engine": "instagram.com",
-      "visits": 7,
-      "users": 4,
-      "start_view": 2,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "social",
-      "source": "Social network traffic",
       "engine_id": "social.vkontakte",
       "engine": "VK",
       "visits": 6,
       "users": 5,
       "start_view": 5,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.instagram",
+      "engine": "instagram.com",
+      "visits": 6,
+      "users": 3,
+      "start_view": 2,
       "tg_clicks": 0
     },
     {
@@ -1296,7 +1296,7 @@
   "pages_30d": [
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 70,
+      "visits": 63,
       "users": 54,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1367,22 +1367,6 @@
       "tg_clicks": 0
     },
     {
-      "path": "/stati/programma-trenirovok-dlya-nachinayushchih/",
-      "visits": 3,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/#obo-mne",
-      "visits": 2,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
       "path": "/racion/a/?qa=1",
       "visits": 2,
       "users": 1,
@@ -1418,6 +1402,14 @@
       "path": "/trenirovki/a/",
       "visits": 2,
       "users": 2,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/#obo-mne",
+      "visits": 1,
+      "users": 1,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1608,6 +1600,14 @@
     },
     {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/start/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-oroUlwD3WBkhkQmcE8ZH_gFAEwC4t5HmItQgKNL23zqDAvROw-BU7WO4qiQ_aem_hpPf0JfVmXSvNlvtRzaSQg",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1947,10 +1947,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-27": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-28": {
         "shows": 0,
         "clicks": 0
@@ -2194,6 +2190,10 @@
         "clicks": 0
       },
       "2026-12-26": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-27": {
         "shows": 0,
         "clicks": 0
       }
