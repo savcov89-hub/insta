@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-27T18:29:17+07:00",
+  "updated_at": "2026-12-28T01:55:17+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -263,8 +263,8 @@
       "users": 2
     },
     "2026-12-27": {
-      "visits": 2,
-      "users": 2
+      "visits": 6,
+      "users": 6
     }
   },
   "channels": {
@@ -695,8 +695,8 @@
         }
       },
       "2026-12-27": {
-        "visits": 1,
-        "users": 1
+        "visits": 4,
+        "users": 4
       }
     },
     "referral": {
@@ -1095,8 +1095,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 112,
-      "users": 98,
+      "visits": 109,
+      "users": 99,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1105,8 +1105,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 39,
-      "users": 34,
+      "visits": 40,
+      "users": 35,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1207,8 +1207,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 205,
-      "users": 139,
+      "visits": 208,
+      "users": 142,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1217,8 +1217,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 57,
-      "users": 36,
+      "visits": 58,
+      "users": 37,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1316,7 +1316,7 @@
   "pages_30d": [
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 63,
+      "visits": 59,
       "users": 54,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1324,8 +1324,8 @@
     },
     {
       "path": "/",
-      "visits": 46,
-      "users": 42,
+      "visits": 47,
+      "users": 43,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1638,8 +1638,8 @@
   "pages_all": [
     {
       "path": "/",
-      "visits": 100,
-      "users": 77,
+      "visits": 103,
+      "users": 80,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1661,18 +1661,18 @@
       "tg_clicks": 0
     },
     {
-      "path": "/start/",
-      "visits": 6,
-      "users": 6,
-      "start_view": 5,
+      "path": "/stati/",
+      "visits": 7,
+      "users": 3,
+      "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
-      "path": "/stati/",
+      "path": "/start/",
       "visits": 6,
-      "users": 2,
-      "start_view": 0,
+      "users": 6,
+      "start_view": 5,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1967,10 +1967,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-28": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-29": {
         "shows": 0,
         "clicks": 0
@@ -2214,6 +2210,10 @@
         "clicks": 0
       },
       "2026-12-27": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-28": {
         "shows": 0,
         "clicks": 0
       }
