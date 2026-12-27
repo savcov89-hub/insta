@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-27T15:56:53+07:00",
+  "updated_at": "2026-12-27T18:29:17+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -397,6 +397,7 @@
         "users": 2
       }
     },
+    "tt": {},
     "yt": {},
     "search": {
       "2026-11-01": {
@@ -815,6 +816,7 @@
           "users": 2
         }
       },
+      "tt": {},
       "yt": {},
       "search": {},
       "search_yandex": {},
