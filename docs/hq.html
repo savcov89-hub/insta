@@ -16,7 +16,7 @@
   color-scheme: light;
   --bg: #f9f9f7; --panel: #fcfcfb; --fg: #0b0b0b; --fg2: #52514e; --muted: #77756f;
   --line: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,.10); --wash: #f0efec;
-  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #6c5ce7; --gray: #b8b6ae;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #6c5ce7; --s5: #d63384; --gray: #b8b6ae;
   --up: #006300; --down: #b8382b; --warn: #9a6512; --warn-bg: #f9eed8;
   --tip-bg: #0b0b0b; --tip-fg: #f0efec;
 }
@@ -25,7 +25,7 @@
     color-scheme: dark;
     --bg: #0d0d0d; --panel: #1a1a19; --fg: #f0efec; --fg2: #c3c2b7; --muted: #8f8d86;
     --line: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,.10); --wash: #232321;
-    --s1: #3987e5; --s2: #e67443; --s3: #22b882; --s4: #8d7ff0; --gray: #55544f;
+    --s1: #3987e5; --s2: #e67443; --s3: #22b882; --s4: #8d7ff0; --s5: #f06595; --gray: #55544f;
     --up: #2ec25c; --down: #ef8a7d; --warn: #e3b25e; --warn-bg: #382c17;
     --tip-bg: #f0efec; --tip-fg: #0b0b0b;
   }
@@ -191,11 +191,17 @@ details.card[open] summary { margin-bottom: 10px; }
       </section>
 
       <section class="card">
-        <h2>YouTube <span class="pill" id="yt-pill">проверяю…</span></h2>
-        <p class="hint">Канал <code>UC-WLQm8foSSQ_RWp2qGdE6Q</code> — готов к автоподключению после разблокировки.</p>
-        <div id="yt-box"></div>
+        <h2>TikTok <a href="https://www.tiktok.com/@trener_savtsov" target="_blank" rel="noopener">@trener_savtsov ↗</a></h2>
+        <p class="hint">Подписчики, лайки, количество роликов и переходы <code>?s=tt</code> на сайт.</p>
+        <div id="tt-box"></div>
       </section>
     </div>
+
+    <section class="card">
+      <h2>YouTube <span class="pill" id="yt-pill">проверяю…</span></h2>
+      <p class="hint">Канал <code>UC-WLQm8foSSQ_RWp2qGdE6Q</code> — готов к автоподключению после разблокировки.</p>
+      <div id="yt-box"></div>
+    </section>
 
     <details class="card">
       <summary><span>Все источники Яндекс Метрики (сырая разбивка)</span></summary>
@@ -441,6 +447,7 @@ details.card[open] summary { margin-bottom: 10px; }
     var reels = D.reels || {};
     var acc = D.account || {};
     var vk = D.vk || {};
+    var tt = D.tt || {};
     var yt = D.yt || {};
 
     // Site totals & channels
@@ -448,14 +455,15 @@ details.card[open] summary { margin-bottom: 10px; }
     var ch = site.channels || {};
     var igS = sumSiteDays(ch.ig, cut);
     var vkS = sumSiteDays(ch.vk, cut);
+    var ttS = sumSiteDays(ch.tt, cut);
     var ytS = sumSiteDays(ch.yt, cut);
     var srS = sumSiteDays(ch.search, cut);
     var srYa = sumSiteDays(ch.search_yandex, cut);
     var srGo = sumSiteDays(ch.search_google, cut);
     var dirS = sumSiteDays(ch.direct, cut);
-    var otherVisits = Math.max(0, allS.visits - igS.visits - vkS.visits - ytS.visits - srS.visits);
-    var otherSV = Math.max(0, (allS.goals.start_view || 0) - (igS.goals.start_view || 0) - (vkS.goals.start_view || 0) - (ytS.goals.start_view || 0) - (srS.goals.start_view || 0));
-    var otherTG = Math.max(0, allS.tg - igS.tg - vkS.tg - ytS.tg - srS.tg);
+    var otherVisits = Math.max(0, allS.visits - igS.visits - vkS.visits - ttS.visits - ytS.visits - srS.visits);
+    var otherSV = Math.max(0, (allS.goals.start_view || 0) - (igS.goals.start_view || 0) - (vkS.goals.start_view || 0) - (ttS.goals.start_view || 0) - (ytS.goals.start_view || 0) - (srS.goals.start_view || 0));
+    var otherTG = Math.max(0, allS.tg - igS.tg - vkS.tg - ttS.tg - ytS.tg - srS.tg);
 
     // /racion/ metrics (Metrika + Cloudflare D1 A/B split)
     var rac = site.racion || {};
@@ -463,9 +471,10 @@ details.card[open] summary { margin-bottom: 10px; }
     var rAll = sumSimpleDays(rac.days, cut);
     var rIg = sumSimpleDays(rCh.ig, cut);
     var rVk = sumSimpleDays(rCh.vk, cut);
+    var rTt = sumSimpleDays(rCh.tt, cut);
     var rYt = sumSimpleDays(rCh.yt, cut);
     var rSr = sumSimpleDays(rCh.search, cut);
-    var rOther = Math.max(0, rAll.visits - rIg.visits - rVk.visits - rYt.visits - rSr.visits);
+    var rOther = Math.max(0, rAll.visits - rIg.visits - rVk.visits - rTt.visits - rYt.visits - rSr.visits);
     var rVarM = rac.variants_metrika || {};
     var rM490 = sumSimpleDays(rVarM['490'], cut);
     var rM1490 = sumSimpleDays(rVarM['1490'], cut);
@@ -487,6 +496,11 @@ details.card[open] summary { margin-bottom: 10px; }
     var vkDaysKeys = Object.keys(vk.days || {}).filter(function (k) { return k >= cut; }).sort();
     var vkReach = vkDaysKeys.length ? vkDaysKeys.reduce(function (a, k) { return a + ((vk.days[k] || {}).reach || 0); }, 0) : null;
 
+    // TikTok metrics
+    var ttSubs = tt.followers != null ? tt.followers : null;
+    var ttHearts = tt.hearts != null ? tt.hearts : null;
+    var ttVideosCount = tt.videos_count != null ? tt.videos_count : null;
+
     // YT metrics
     var ytActive = yt.status === 'active';
     var ytSubs = ytActive ? yt.subscribers : null;
@@ -494,13 +508,13 @@ details.card[open] summary { margin-bottom: 10px; }
 
     // KPI tiles
     var totalViews = igViews + (vkReach || 0);
-    var totalSubs = (igSubs || 0) + (vkSubs || 0) + (ytSubs || 0);
+    var totalSubs = (igSubs || 0) + (vkSubs || 0) + (ttSubs || 0) + (ytSubs || 0);
     var svCount = allS.goals.start_view || 0;
     var kpi = $('kpi');
     kpi.textContent = '';
     [
       { l: 'Просмотры (IG + VK)', v: compact(totalViews), d: 'В профиль IG: ' + num(igProfileViews) },
-      { l: 'Подписчики всего', v: num(totalSubs), d: 'IG ' + num(igSubs) + ' · VK ' + num(vkSubs) + (ytActive ? ' · YT ' + num(ytSubs) : '') },
+      { l: 'Подписчики всего', v: num(totalSubs), d: 'IG ' + num(igSubs) + ' · VK ' + num(vkSubs) + (ttSubs != null ? ' · TT ' + num(ttSubs) : '') + (ytActive ? ' · YT ' + num(ytSubs) : '') },
       { l: 'Визиты на сайт', v: num(allS.visits), d: 'Уник: ' + num(allS.users) + ' · Поиск: ' + num(srS.visits) },
       { l: 'Переходы на /racion/', v: num(rAll.visits), d: 'IG ' + num(rIg.visits) + ' · VK ' + num(rVk.visits) + ' · A/B: ' + num(rM490.visits) + ' / ' + num(rM1490.visits), cls: rAll.visits ? 'accent' : '' },
       { l: 'В бот (рационы)', v: abOk ? num(abPer.bot_open) : '—', d: abOk ? ('D1 просм.: ' + num(abPer.view) + ' · Расчёт: ' + num(abPer.calc) + ' · Клик: ' + num(abPer.bot_click)) : 'нет связи с D1', cls: abPer.bot_open ? 'accent' : '' },
@@ -526,6 +540,7 @@ details.card[open] summary { margin-bottom: 10px; }
     var rowsCh = [
       { name: 'Instagram*', color: css('--s1'), subs: num(igSubs), reach: compact(igViews), visits: igS.visits, rac: rIg.visits, sv: igS.goals.start_view || 0, tg: igS.tg },
       { name: 'ВКонтакте (savtsov_m)', color: css('--s4'), subs: num(vkSubs), reach: vkReach != null ? compact(vkReach) : 'ключ группы', visits: vkS.visits, rac: rVk.visits, sv: vkS.goals.start_view || 0, tg: vkS.tg },
+      { name: 'TikTok (@trener_savtsov)', color: css('--s5'), subs: num(ttSubs), reach: ttHearts != null ? (num(ttHearts) + ' лайков · ' + num(ttVideosCount) + ' видео') : '—', visits: ttS.visits, rac: rTt.visits, sv: ttS.goals.start_view || 0, tg: ttS.tg },
       { name: 'Поиск (Яндекс ' + srYa.visits + ' + Google ' + srGo.visits + ')', color: css('--s3'), subs: '—', reach: (site.webmaster && site.webmaster.status === 'ok') ? (num(site.webmaster.searchable_pages) + ' стр.') : 'ждёт индекс', visits: srS.visits, rac: rSr.visits, sv: srS.goals.start_view || 0, tg: srS.tg },
       { name: 'Прямые, статьи и прочие', color: css('--gray'), subs: '—', reach: '—', visits: otherVisits, rac: rOther, sv: otherSV, tg: otherTG },
       { name: 'YouTube', color: css('--s2'), subs: ytActive ? num(ytSubs) : 'апелляция', reach: ytActive ? compact(ytViews) : 'кейс 8-8914000042603', visits: ytS.visits, rac: rYt.visits, sv: ytS.goals.start_view || 0, tg: ytS.tg },
@@ -697,6 +712,7 @@ details.card[open] summary { margin-bottom: 10px; }
     var series = [
       { key: 'ig', label: 'Instagram*', color: css('--s1') },
       { key: 'vk', label: 'ВКонтакте', color: css('--s4') },
+      { key: 'tt', label: 'TikTok', color: css('--s5') },
       { key: 'search', label: 'Поиск (SEO)', color: css('--s3') },
       { key: 'other', label: 'Прямые / прочие', color: css('--gray') },
     ];
@@ -711,13 +727,14 @@ details.card[open] summary { margin-bottom: 10px; }
       var tot = ((site.days[k] || {}).visits) || 0;
       var vig = (((ch.ig || {})[k] || {}).visits) || 0;
       var vvk = (((ch.vk || {})[k] || {}).visits) || 0;
+      var vtt = (((ch.tt || {})[k] || {}).visits) || 0;
       var vsr = (((ch.search || {})[k] || {}).visits) || 0;
       var g = (site.days[k] || {}).goals || {};
       var rDay = (rac.days || {})[k] || {};
       var abDay = (ab.daily || {})[k] || {};
       return {
-        total: tot, ig: vig, vk: vvk, search: vsr,
-        other: Math.max(0, tot - vig - vvk - vsr),
+        total: tot, ig: vig, vk: vvk, tt: vtt, search: vsr,
+        other: Math.max(0, tot - vig - vvk - vtt - vsr),
         racion_visits: rDay.visits || 0,
         racion_calc: abDay.calc || 0,
         racion_paid: abDay.paid || 0,
@@ -854,6 +871,61 @@ details.card[open] summary { margin-bottom: 10px; }
       vkBox.appendChild(el('div', { class: 'empty' }, 'Данные ВК пока не загружены.'));
     }
 
+    // TikTok card
+    var ttBox = $('tt-box');
+    ttBox.textContent = '';
+    if (tt && tt.followers != null) {
+      var td = tt.days || {};
+      var tKeys = Object.keys(td).filter(function (k) { return k >= cut; }).sort();
+      var tSubDelta = tKeys.length >= 2 ? ((td[tKeys[tKeys.length - 1]].followers || 0) - (td[tKeys[0]].followers || 0)) : null;
+      var tHeartDelta = tKeys.length >= 2 ? ((td[tKeys[tKeys.length - 1]].hearts || 0) - (td[tKeys[0]].hearts || 0)) : null;
+      var tTiles = el('div', { class: 'tiles', style: 'margin-bottom:10px' });
+      [
+        { l: 'Подписчики', v: num(tt.followers), d: tSubDelta != null ? ((tSubDelta >= 0 ? '+' : '') + tSubDelta + ' за период') : 'копим историю' },
+        { l: 'Лайки / Видео', v: num(tt.hearts), d: 'видео: ' + num(tt.videos_count) + (tHeartDelta != null ? (' · ' + (tHeartDelta >= 0 ? '+' : '') + tHeartDelta) : '') },
+        { l: 'Визиты ?s=tt', v: num(ttS.visits), d: '/racion/: ' + num(rTt.visits) + ' · /start/: ' + num(ttS.goals.start_view || 0) },
+      ].forEach(function (t) {
+        var b = el('div', { class: 'tile' });
+        b.appendChild(el('div', { class: 'l' }, t.l));
+        b.appendChild(el('div', { class: 'v', style: 'font-size:22px' }, t.v));
+        b.appendChild(el('div', { class: 'd' }, t.d));
+        tTiles.appendChild(b);
+      });
+      ttBox.appendChild(tTiles);
+      if (tKeys.length >= 2) {
+        var ttChart = el('div', { class: 'chart' });
+        ttBox.appendChild(ttChart);
+        drawSimpleBars(ttChart, tKeys.map(function (k) { return { k: k, v: (td[k] || {}).hearts || 0 }; }), css('--s5'), 'лайков TikTok всего');
+      }
+      if (tt.videos && tt.videos.length) {
+        var vt = el('table');
+        var vhd = el('thead'), vhr = el('tr');
+        ['Ролики TikTok', 'Просм.', 'Лайки', 'Комм.'].forEach(function (h) { vhr.appendChild(el('th', null, h)); });
+        vhd.appendChild(vhr); vt.appendChild(vhd);
+        var vtb = el('tbody');
+        tt.videos.slice(0, 6).forEach(function (v) {
+          var tr = el('tr');
+          var td0 = el('td', { class: 'wrapcell' });
+          if (v.url) td0.appendChild(el('a', { href: v.url, target: '_blank', rel: 'noopener' }, (v.title || 'Видео').slice(0, 44)));
+          else td0.textContent = (v.title || 'Видео').slice(0, 44);
+          tr.appendChild(td0);
+          tr.appendChild(el('td', null, compact(v.views)));
+          tr.appendChild(el('td', null, num(v.likes)));
+          tr.appendChild(el('td', null, num(v.comments)));
+          vtb.appendChild(tr);
+        });
+        vt.appendChild(vtb);
+        var vw = el('div', { class: 'tablewrap', style: 'margin-top:8px' }); vw.appendChild(vt); ttBox.appendChild(vw);
+      } else {
+        var tbNote = el('div', { class: 'statusbox' });
+        tbNote.appendChild(el('span', { class: 'pill ok' }, 'Подключён автосбор'));
+        tbNote.appendChild(el('p', null, tt.note || 'Подписчики, лайки и число видео обновляются 4 раза в день. Для учёта переходов на сайт ставь в шапке TikTok ссылку с ?s=tt.'));
+        ttBox.appendChild(tbNote);
+      }
+    } else {
+      ttBox.appendChild(el('div', { class: 'empty' }, 'Данные TikTok пока не загружены.'));
+    }
+
     // YouTube card
     var ytPill = $('yt-pill'), ytBox = $('yt-box');
     ytBox.textContent = '';
@@ -924,9 +996,10 @@ details.card[open] summary { margin-bottom: 10px; }
     getJSON('stats/reels.json'),
     getJSON('stats/account.json'),
     getJSON('stats/vk.json'),
+    getJSON('stats/tiktok.json'),
     getJSON('stats/youtube.json'),
   ]).then(function (res) {
-    D.site = res[0]; D.reels = res[1]; D.account = res[2]; D.vk = res[3]; D.yt = res[4];
+    D.site = res[0]; D.reels = res[1]; D.account = res[2]; D.vk = res[3]; D.tt = res[4]; D.yt = res[5];
     var upd = (D.site && D.site.updated_at) || (D.vk && D.vk.updated_at) || (D.reels && D.reels.updated);
     if (upd) {
       var d = new Date(upd);

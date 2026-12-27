@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "publisher"))
 
 import hq_digest  # noqa: E402
 import stats_site  # noqa: E402
+import stats_tt  # noqa: E402
 import stats_vk  # noqa: E402
 import stats_yt  # noqa: E402
 
@@ -52,6 +53,9 @@ class TestSiteStats(unittest.TestCase):
         vk_flt = stats_site.CHANNEL_FILTERS["vk"][1]
         self.assertIn("s=vk", vk_flt)
         self.assertIn("utm_source=vk", vk_flt)
+        tt_flt = stats_site.CHANNEL_FILTERS["tt"][0]
+        self.assertIn("s=tt", tt_flt)
+        self.assertIn("utm_source=tiktok", tt_flt)
 
     def test_racion_stats_collects_metrika_and_ab(self):
         def fake_simple(token, d1, d2, flt=None):
@@ -115,6 +119,31 @@ class TestVKStats(unittest.TestCase):
         self.assertEqual(data["clips"][0]["url"], "https://vk.ru/clip-153032433_99")
 
 
+class TestTTStats(unittest.TestCase):
+    def test_parse_and_collect_tiktok(self):
+        fake_payload = {
+            "__DEFAULT_SCOPE__": {
+                "webapp.user-detail": {
+                    "statusCode": 0,
+                    "userInfo": {
+                        "user": {"id": "7588568458784146454", "uniqueId": "trener_savtsov", "nickname": "Михаил Савцов", "signature": "Про тренировки"},
+                        "stats": {"followerCount": 3, "followingCount": 2, "heartCount": 122, "videoCount": 1},
+                    },
+                }
+            }
+        }
+        fake_html = f'<html><script id="__UNIVERSAL_DATA_FOR_REHYDRATION__">{json.dumps(fake_payload)}</script></html>'
+        with tempfile.TemporaryDirectory() as td:
+            with mock.patch.object(stats_tt, "STATS", pathlib.Path(td)), \
+                 mock.patch.object(stats_tt, "fetch_profile_html", return_value=fake_html):
+                data = stats_tt.collect("trener_savtsov")
+        self.assertEqual(data["status"], "active")
+        self.assertEqual(data["followers"], 3)
+        self.assertEqual(data["hearts"], 122)
+        self.assertEqual(data["videos_count"], 1)
+        self.assertEqual(len(data["days"]), 1)
+
+
 class TestYTStats(unittest.TestCase):
     def test_pending_when_no_key(self):
         with tempfile.TemporaryDirectory() as td:
@@ -142,6 +171,7 @@ class TestDigest(unittest.TestCase):
             (p / "reels.json").write_text(json.dumps({"followers_count": 3200}), encoding="utf-8")
             (p / "account.json").write_text(json.dumps({"days": {"2026-12-09": {"views": 2341, "profile_views": 14}}}), encoding="utf-8")
             (p / "vk.json").write_text(json.dumps({"group": {"members_count": 224}, "members_history": {"2026-12-10": 224}}), encoding="utf-8")
+            (p / "tiktok.json").write_text(json.dumps({"profile": {"username": "trener_savtsov"}, "followers": 3, "hearts": 122, "videos_count": 1, "days": {"2026-12-13": {"followers": 3, "hearts": 122, "videos_count": 1}}}), encoding="utf-8")
             (p / "youtube.json").write_text(json.dumps({"status": "appeal_pending", "appeal_case": "8-8914000042603"}), encoding="utf-8")
             with mock.patch.object(hq_digest, "STATS", p):
                 msg = hq_digest.build_message(dt.datetime(2026, 12, 13, 21, 17, tzinfo=hq_digest.NSK))
@@ -150,6 +180,8 @@ class TestDigest(unittest.TestCase):
         self.assertIn("Воронка /start/", msg)
         self.assertIn("Переходы в TG: <b>1</b>", msg)
         self.assertIn("224", msg)
+        self.assertIn("TikTok (@trener_savtsov)", msg)
+        self.assertIn("122", msg)
         self.assertIn("8-8914000042603", msg)
 
 

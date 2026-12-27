@@ -57,6 +57,10 @@ CHANNEL_FILTERS = {
         "ym:s:lastsignSourceEngine=='social.vkontakte'",
         "ym:s:startURL=@'s=vk' OR ym:s:startURL=@'utm_source=vk'",
     ],
+    "tt": [
+        "ym:s:startURL=@'s=tt' OR ym:s:startURL=@'utm_source=tiktok' OR ym:s:startURL=@'utm_source=tt'",
+        "ym:s:referer=@'tiktok.com'",
+    ],
     "yt": [
         "ym:s:startURL=@'s=yt'",
         "ym:s:referer=@'youtube.com'",

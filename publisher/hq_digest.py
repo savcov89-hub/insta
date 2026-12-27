@@ -95,6 +95,7 @@ def build_message(now=None):
     account = read_json("account.json")
     site = read_json("site.json")
     vk = read_json("vk.json")
+    tt = read_json("tiktok.json")
     yt = read_json("youtube.json")
 
     lines = [f"<b>Штаб @fitness_savtsov · {today:%d.%m.%Y}</b>"]
@@ -108,12 +109,14 @@ def build_message(now=None):
         rch = rac.get("channels") or {}
         rig = sum_site(rch.get("ig"), r_start)[0]
         rvk = sum_site(rch.get("vk"), r_start)[0]
+        rtt = sum_site(rch.get("tt"), r_start)[0]
         rsr = sum_site(rch.get("search"), r_start)[0]
+        tt_part = f" · TT {fmt(rtt)}" if rtt else ""
         lines.append("")
         lines.append("<b>Воронка /racion/ (A/B 490 vs 1 490, с 14.12):</b>")
         lines.append(
             f"• Визиты (Метрика): <b>{fmt(rv_all)}</b> (сегодня +{fmt(rv_today)}) · "
-            f"IG {fmt(rig)} · VK {fmt(rvk)} · Поиск {fmt(rsr)}"
+            f"IG {fmt(rig)} · VK {fmt(rvk)}{tt_part} · Поиск {fmt(rsr)}"
         )
         ab = rac.get("ab") or {}
         if ab.get("ok"):
@@ -181,7 +184,19 @@ def build_message(now=None):
             part += f" · охват {fmt(vk_reach7)}"
         lines.append(part)
 
-    # 4. YouTube
+    # 4. TikTok
+    if tt and tt.get("followers") is not None:
+        td = tt.get("days") or {}
+        tkeys = sorted(k for k in td if k >= d7)
+        tdelta = (td[tkeys[-1]].get("followers", 0) - td[tkeys[0]].get("followers", 0)) if len(tkeys) >= 2 else None
+        uname = (tt.get("profile") or {}).get("username") or "trener_savtsov"
+        tpart = f"<b>TikTok (@{html.escape(uname)}):</b> {fmt(tt.get('followers'))} подп."
+        if tdelta is not None:
+            tpart += f" ({signed(tdelta)} за 7 дн)"
+        tpart += f" · {fmt(tt.get('hearts'))} лайков · {fmt(tt.get('videos_count'))} видео"
+        lines.append(tpart)
+
+    # 5. YouTube
     if yt:
         if yt.get("status") == "active":
             lines.append(f"<b>YouTube:</b> {fmt(yt.get('subscribers'))} подп. · {fmt(yt.get('views_total'))} просм.")

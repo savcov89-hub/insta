@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-27T18:28:44+07:00",
+  "status": "active",
+  "profile": {
+    "id": "7588568458784146454",
+    "username": "trener_savtsov",
+    "nickname": "Михаил Савцов",
+    "signature": "Про тренировки для нормальных людей",
+    "bio_link": "",
+    "url": "https://www.tiktok.com/@trener_savtsov"
+  },
+  "followers": 3,
+  "following": 2,
+  "hearts": 122,
+  "videos_count": 1,
+  "days": {
+    "2026-12-27": {
+      "followers": 3,
+      "hearts": 122,
+      "videos_count": 1
+    }
+  },
+  "videos": [],
+  "note": ""
+}

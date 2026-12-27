@@ -1,4 +1,4 @@
-# Сквозная аналитика (Сайт + Метрика + Вебмастер + ВК + слот YouTube) → stats/{site,vk,youtube}.json
+# Сквозная аналитика (Сайт + Метрика + Вебмастер + ВК + TikTok + слот YouTube) → stats/{site,vk,tiktok,youtube}.json
 # Запускается 4 раза в сутки на публичном репо (Actions бесплатны без лимита минут).
 # В 21:17 НСК (14:17 UTC) шлёт короткую вечернюю сводку в Telegram (@bro_klod_bot).
 name: hq-stats
@@ -29,16 +29,18 @@ jobs:
         with:
           fetch-depth: 20
 
-      - name: Сбор данных (Сайт, ВК, YouTube)
+      - name: Сбор данных (Сайт, ВК, TikTok, YouTube)
         env:
           YANDEX_TOKEN: ${{ secrets.YANDEX_TOKEN }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
           VK_USER_TOKEN: ${{ secrets.VK_USER_TOKEN }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          TT_USERNAME: trener_savtsov
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: |
           python3 publisher/stats_site.py
           python3 publisher/stats_vk.py
+          python3 publisher/stats_tt.py
           python3 publisher/stats_yt.py
 
       - name: Зафиксировать свежие JSON в stats/
@@ -46,9 +48,9 @@ jobs:
         run: |
           git config user.name "reels-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats/site.json stats/vk.json stats/youtube.json 2>/dev/null || true
+          git add stats/site.json stats/vk.json stats/tiktok.json stats/youtube.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "hq-stats: обновление сайта, ВК и YouTube"
+            git commit -m "hq-stats: обновление сайта, ВК, TikTok и YouTube"
             for i in 1 2 3; do
               git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
               sleep 5
