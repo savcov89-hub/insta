@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T06:59:32+07:00",
+  "updated_at": "2026-12-28T16:55:07+07:00",
   "status": "active",
   "profile": {
     "id": "7588568458784146454",
@@ -12,8 +12,8 @@
   },
   "followers": 3,
   "following": 2,
-  "hearts": 135,
-  "videos_count": 1,
+  "hearts": 139,
+  "videos_count": 5,
   "days": {
     "2026-12-27": {
       "followers": 3,
@@ -22,8 +22,8 @@
     },
     "2026-12-28": {
       "followers": 3,
-      "hearts": 135,
-      "videos_count": 1
+      "hearts": 139,
+      "videos_count": 5
     }
   },
   "videos": [],
