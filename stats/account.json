@@ -980,16 +980,29 @@
    "profile_views": 65
   },
   "2026-12-27": {
-   "views": 4392,
-   "reach": 3434,
-   "accounts_engaged": 210,
-   "total_interactions": 298,
-   "likes": 142,
+   "views": 6840,
+   "reach": 5606,
+   "accounts_engaged": 298,
+   "total_interactions": 393,
+   "likes": 187,
    "comments": 8,
-   "shares": 50,
-   "saves": 86,
+   "shares": 64,
+   "saves": 119,
    "profile_links_taps": 0,
-   "profile_views": 37
+   "profile_views": 49
+  },
+  "2026-12-28": {
+   "views": 943,
+   "reach": 791,
+   "accounts_engaged": 53,
+   "total_interactions": 65,
+   "likes": 27,
+   "comments": 2,
+   "shares": 14,
+   "saves": 22,
+   "profile_links_taps": 0,
+   "profile_views": 7,
+   "partial": true
   }
  },
  "online": {
@@ -1382,8 +1395,8 @@
   "2026-12-25": 4158,
   "2026-12-26": 4208,
   "2026-12-27": 4264,
-  "2026-12-28": 4279
+  "2026-12-28": 4293
  },
- "updated": "2026-12-28T01:34:32+00:00",
+ "updated": "2026-12-28T12:17:39+00:00",
  "schema": 2
 }
