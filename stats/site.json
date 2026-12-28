@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-28T16:54:10+07:00",
+  "updated_at": "2026-12-29T06:51:06+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -267,8 +267,8 @@
       "users": 6
     },
     "2026-12-28": {
-      "visits": 1,
-      "users": 1
+      "visits": 4,
+      "users": 4
     }
   },
   "channels": {
@@ -353,8 +353,8 @@
         "users": 2
       },
       "2026-12-28": {
-        "visits": 1,
-        "users": 1
+        "visits": 2,
+        "users": 2
       }
     },
     "vk": {
@@ -705,6 +705,10 @@
       "2026-12-27": {
         "visits": 4,
         "users": 4
+      },
+      "2026-12-28": {
+        "visits": 2,
+        "users": 2
       }
     },
     "referral": {
@@ -775,8 +779,8 @@
         "users": 2
       },
       "2026-12-28": {
-        "visits": 1,
-        "users": 1
+        "visits": 2,
+        "users": 2
       }
     },
     "channels": {
@@ -814,8 +818,8 @@
           "users": 2
         },
         "2026-12-28": {
-          "visits": 1,
-          "users": 1
+          "visits": 2,
+          "users": 2
         }
       },
       "vk": {
@@ -912,6 +916,10 @@
         "2026-12-25": {
           "visits": 2,
           "users": 2
+        },
+        "2026-12-28": {
+          "visits": 1,
+          "users": 1
         }
       }
     },
@@ -938,7 +946,7 @@
           "rev": 0
         },
         "1490": {
-          "view": 16,
+          "view": 17,
           "scroll_50": 9,
           "scroll_75": 7,
           "quiz_start": 6,
@@ -956,7 +964,7 @@
         }
       },
       "total": {
-        "view": 39,
+        "view": 40,
         "scroll_50": 23,
         "scroll_75": 19,
         "quiz_start": 12,
@@ -1104,7 +1112,7 @@
           "rev": 0
         },
         "2026-12-28": {
-          "view": 1,
+          "view": 2,
           "calc": 0,
           "bot_click": 0,
           "bot_open": 0,
@@ -1125,8 +1133,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 109,
-      "users": 99,
+      "visits": 107,
+      "users": 100,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1135,8 +1143,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 41,
-      "users": 36,
+      "visits": 42,
+      "users": 37,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1213,16 +1221,6 @@
     {
       "source_id": "organic",
       "source": "Search engine traffic",
-      "engine_id": "organic.yandex",
-      "engine": "Yandex",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "organic",
-      "source": "Search engine traffic",
       "engine_id": "organic.bing",
       "engine": "Bing",
       "visits": 1,
@@ -1237,8 +1235,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 208,
-      "users": 142,
+      "visits": 210,
+      "users": 144,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1247,8 +1245,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 59,
-      "users": 38,
+      "visits": 60,
+      "users": 39,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1346,7 +1344,7 @@
   "pages_30d": [
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 59,
+      "visits": 56,
       "users": 54,
       "start_view": 0,
       "cta_clicks": 0,
@@ -1577,6 +1575,14 @@
       "tg_clicks": 0
     },
     {
+      "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8TU5BcoUJVuKq0uodFnnR-ep2k8C8j6Zq6wpZ9W8HqcG0ogLV8OvIQkJm4SA_aem_0-666SIwJUv4Lkkmb9OgCQ",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
       "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_fnURyioJXGXS4hQT-r2vmoNjcsNCSIpXaH4SoYa-w6sPkl8UXFVhQfuHXyg_aem_6g0hK5nq7TMQ0jKhZXxw0A",
       "visits": 1,
       "users": 1,
@@ -1655,21 +1661,13 @@
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
     }
   ],
   "pages_all": [
     {
       "path": "/",
-      "visits": 103,
-      "users": 80,
+      "visits": 105,
+      "users": 82,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1979,7 +1977,7 @@
       "tg_clicks": 0
     },
     {
-      "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_fnURyioJXGXS4hQT-r2vmoNjcsNCSIpXaH4SoYa-w6sPkl8UXFVhQfuHXyg_aem_6g0hK5nq7TMQ0jKhZXxw0A",
+      "path": "/racion/b/?s=ig&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8TU5BcoUJVuKq0uodFnnR-ep2k8C8j6Zq6wpZ9W8HqcG0ogLV8OvIQkJm4SA_aem_0-666SIwJUv4Lkkmb9OgCQ",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -1997,10 +1995,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-29": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-10-30": {
         "shows": 0,
         "clicks": 0
@@ -2244,6 +2238,10 @@
         "clicks": 0
       },
       "2026-12-28": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-29": {
         "shows": 0,
         "clicks": 0
       }
