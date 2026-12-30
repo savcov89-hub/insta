@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T04:16:04+07:00",
+  "updated_at": "2026-12-30T16:26:48+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -2009,7 +2009,7 @@
     "host_id": "https:fitness-savtsov.ru:443",
     "verified": true,
     "sqi": 0,
-    "searchable_pages": 1,
+    "searchable_pages": 2,
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
