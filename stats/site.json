@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T16:26:48+07:00",
+  "updated_at": "2026-12-31T03:48:00+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -1151,8 +1151,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 106,
-      "users": 101,
+      "visits": 95,
+      "users": 90,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1161,8 +1161,8 @@
       "source": "Internal traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 42,
-      "users": 37,
+      "visits": 41,
+      "users": 36,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1187,16 +1187,6 @@
       "tg_clicks": 0
     },
     {
-      "source_id": "social",
-      "source": "Social network traffic",
-      "engine_id": "social.instagram",
-      "engine": "instagram.com",
-      "visits": 6,
-      "users": 3,
-      "start_view": 2,
-      "tg_clicks": 0
-    },
-    {
       "source_id": "referral",
       "source": "Link traffic",
       "engine_id": "referral.spros.work",
@@ -1204,6 +1194,16 @@
       "visits": 5,
       "users": 5,
       "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "social",
+      "source": "Social network traffic",
+      "engine_id": "social.instagram",
+      "engine": "instagram.com",
+      "visits": 5,
+      "users": 2,
+      "start_view": 2,
       "tg_clicks": 0
     },
     {
@@ -1223,16 +1223,6 @@
       "engine": "Instagram",
       "visits": 2,
       "users": 2,
-      "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
-      "source_id": "referral",
-      "source": "Link traffic",
-      "engine_id": "referral.addcatalogs.manyweb.ru",
-      "engine": "addcatalogs.manyweb.ru",
-      "visits": 1,
-      "users": 1,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1361,18 +1351,18 @@
   ],
   "pages_30d": [
     {
-      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 53,
-      "users": 53,
-      "start_view": 0,
+      "path": "/",
+      "visits": 47,
+      "users": 43,
+      "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
-      "path": "/",
-      "visits": 49,
-      "users": 45,
-      "start_view": 1,
+      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
+      "visits": 43,
+      "users": 43,
+      "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1468,14 +1458,6 @@
       "path": "/trenirovki/a/",
       "visits": 2,
       "users": 2,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
-    },
-    {
-      "path": "/#obo-mne",
-      "visits": 1,
-      "users": 1,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1674,6 +1656,14 @@
     },
     {
       "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacbusj-rB1RXALt218qBBwt8wL7ZBr0IODqsE0mNhHWIkG2XaEI7LV-IluKFg_aem_HCq0N0UYWpOaU3Qbkp_JMg",
+      "visits": 1,
+      "users": 1,
+      "start_view": 0,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
       "visits": 1,
       "users": 1,
       "start_view": 0,
@@ -2013,10 +2003,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-10-31": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-11-01": {
         "shows": 0,
         "clicks": 0
@@ -2252,14 +2238,19 @@
         "clicks": 0
       },
       "2026-12-28": {
-        "shows": 0,
-        "clicks": 0
+        "shows": 1,
+        "clicks": 0,
+        "pos": 17.0
       },
       "2026-12-29": {
         "shows": 0,
         "clicks": 0
       },
       "2026-12-30": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2026-12-31": {
         "shows": 0,
         "clicks": 0
       }
