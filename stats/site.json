@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-31T03:48:00+07:00",
+  "updated_at": "2026-12-31T16:31:50+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -273,6 +273,10 @@
     "2026-12-29": {
       "visits": 2,
       "users": 2
+    },
+    "2026-12-31": {
+      "visits": 1,
+      "users": 1
     }
   },
   "channels": {
@@ -717,6 +721,10 @@
       "2026-12-29": {
         "visits": 2,
         "users": 2
+      },
+      "2026-12-31": {
+        "visits": 1,
+        "users": 1
       }
     },
     "referral": {
@@ -1151,8 +1159,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 95,
-      "users": 90,
+      "visits": 96,
+      "users": 91,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1243,8 +1251,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 212,
-      "users": 146,
+      "visits": 213,
+      "users": 147,
       "start_view": 11,
       "tg_clicks": 0
     },
