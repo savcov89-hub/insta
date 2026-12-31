@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-31T16:31:50+07:00",
+  "updated_at": "2027-01-01T03:57:00+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -275,8 +275,8 @@
       "users": 2
     },
     "2026-12-31": {
-      "visits": 1,
-      "users": 1
+      "visits": 2,
+      "users": 2
     }
   },
   "channels": {
@@ -723,8 +723,8 @@
         "users": 2
       },
       "2026-12-31": {
-        "visits": 1,
-        "users": 1
+        "visits": 2,
+        "users": 2
       }
     },
     "referral": {
@@ -1159,8 +1159,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 96,
-      "users": 91,
+      "visits": 95,
+      "users": 90,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1251,8 +1251,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 213,
-      "users": 147,
+      "visits": 214,
+      "users": 148,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1360,16 +1360,16 @@
   "pages_30d": [
     {
       "path": "/",
-      "visits": 47,
-      "users": 43,
+      "visits": 46,
+      "users": 42,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 43,
-      "users": 43,
+      "visits": 42,
+      "users": 42,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -2011,10 +2011,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-11-01": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-11-02": {
         "shows": 0,
         "clicks": 0
@@ -2259,6 +2255,10 @@
         "clicks": 0
       },
       "2026-12-31": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2027-01-01": {
         "shows": 0,
         "clicks": 0
       }
