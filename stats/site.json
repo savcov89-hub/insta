@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2027-01-01T16:53:14+07:00",
+  "updated_at": "2027-01-02T04:22:10+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -277,6 +277,10 @@
     "2026-12-31": {
       "visits": 2,
       "users": 2
+    },
+    "2027-01-01": {
+      "visits": 1,
+      "users": 1
     }
   },
   "channels": {
@@ -725,6 +729,10 @@
       "2026-12-31": {
         "visits": 2,
         "users": 2
+      },
+      "2027-01-01": {
+        "visits": 1,
+        "users": 1
       }
     },
     "referral": {
@@ -945,7 +953,7 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 24,
+          "view": 25,
           "scroll_50": 14,
           "scroll_75": 12,
           "quiz_start": 6,
@@ -962,7 +970,7 @@
           "rev": 0
         },
         "1490": {
-          "view": 17,
+          "view": 18,
           "scroll_50": 9,
           "scroll_75": 7,
           "quiz_start": 6,
@@ -980,7 +988,7 @@
         }
       },
       "total": {
-        "view": 41,
+        "view": 43,
         "scroll_50": 23,
         "scroll_75": 19,
         "quiz_start": 12,
@@ -1146,6 +1154,16 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2027-01-01": {
+          "view": 2,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
       "users_live": 1,
@@ -1159,8 +1177,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 95,
-      "users": 90,
+      "visits": 74,
+      "users": 69,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1195,16 +1213,6 @@
       "tg_clicks": 0
     },
     {
-      "source_id": "referral",
-      "source": "Link traffic",
-      "engine_id": "referral.spros.work",
-      "engine": "spros.work",
-      "visits": 5,
-      "users": 5,
-      "start_view": 0,
-      "tg_clicks": 0
-    },
-    {
       "source_id": "social",
       "source": "Social network traffic",
       "engine_id": "social.instagram",
@@ -1221,6 +1229,16 @@
       "engine": "Facebook",
       "visits": 4,
       "users": 4,
+      "start_view": 0,
+      "tg_clicks": 0
+    },
+    {
+      "source_id": "referral",
+      "source": "Link traffic",
+      "engine_id": "referral.spros.work",
+      "engine": "spros.work",
+      "visits": 3,
+      "users": 3,
       "start_view": 0,
       "tg_clicks": 0
     },
@@ -1251,8 +1269,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 214,
-      "users": 148,
+      "visits": 215,
+      "users": 149,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1360,16 +1378,16 @@
   "pages_30d": [
     {
       "path": "/",
-      "visits": 46,
-      "users": 42,
+      "visits": 44,
+      "users": 40,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
       "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 42,
-      "users": 42,
+      "visits": 21,
+      "users": 21,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1682,8 +1700,8 @@
   "pages_all": [
     {
       "path": "/",
-      "visits": 107,
-      "users": 84,
+      "visits": 108,
+      "users": 85,
       "start_view": 1,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -2011,10 +2029,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-11-02": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-11-03": {
         "shows": 0,
         "clicks": 0
@@ -2259,6 +2273,10 @@
         "clicks": 0
       },
       "2027-01-01": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2027-01-02": {
         "shows": 0,
         "clicks": 0
       }
