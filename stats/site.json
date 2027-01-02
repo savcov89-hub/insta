@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2027-01-02T16:16:16+07:00",
+  "updated_at": "2027-01-03T02:29:34+07:00",
   "counter_id": "113764360",
   "host": "fitness-savtsov.ru",
   "goals_map": {
@@ -279,6 +279,10 @@
       "users": 2
     },
     "2027-01-01": {
+      "visits": 1,
+      "users": 1
+    },
+    "2027-01-02": {
       "visits": 1,
       "users": 1
     }
@@ -733,6 +737,10 @@
       "2027-01-01": {
         "visits": 1,
         "users": 1
+      },
+      "2027-01-02": {
+        "visits": 1,
+        "users": 1
       }
     },
     "referral": {
@@ -953,9 +961,9 @@
       "since_date": "2026-12-14",
       "variants": {
         "490": {
-          "view": 25,
-          "scroll_50": 14,
-          "scroll_75": 12,
+          "view": 28,
+          "scroll_50": 16,
+          "scroll_75": 14,
           "quiz_start": 6,
           "step_1": 6,
           "step_2": 9,
@@ -970,9 +978,9 @@
           "rev": 0
         },
         "1490": {
-          "view": 18,
-          "scroll_50": 9,
-          "scroll_75": 7,
+          "view": 24,
+          "scroll_50": 15,
+          "scroll_75": 13,
           "quiz_start": 6,
           "step_1": 6,
           "step_2": 7,
@@ -988,9 +996,9 @@
         }
       },
       "total": {
-        "view": 43,
-        "scroll_50": 23,
-        "scroll_75": 19,
+        "view": 52,
+        "scroll_50": 31,
+        "scroll_75": 27,
         "quiz_start": 12,
         "step_1": 12,
         "step_2": 16,
@@ -1164,6 +1172,26 @@
           "pay_click": 0,
           "paid": 0,
           "rev": 0
+        },
+        "2027-01-02": {
+          "view": 1,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
+        },
+        "2027-01-03": {
+          "view": 8,
+          "calc": 0,
+          "bot_click": 0,
+          "bot_open": 0,
+          "offer_open": 0,
+          "pay_click": 0,
+          "paid": 0,
+          "rev": 0
         }
       },
       "users_live": 1,
@@ -1177,8 +1205,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 74,
-      "users": 69,
+      "visits": 69,
+      "users": 64,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1269,8 +1297,8 @@
       "source": "Direct traffic",
       "engine_id": null,
       "engine": null,
-      "visits": 215,
-      "users": 149,
+      "visits": 216,
+      "users": 150,
       "start_view": 11,
       "tg_clicks": 0
     },
@@ -1385,17 +1413,17 @@
       "tg_clicks": 0
     },
     {
-      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
-      "visits": 21,
-      "users": 21,
+      "path": "/racion/a/",
+      "visits": 15,
+      "users": 4,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
     {
-      "path": "/racion/a/",
+      "path": "/stati/zhim-nogami-tehnika-glubina-ves/",
       "visits": 15,
-      "users": 4,
+      "users": 15,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -1477,6 +1505,14 @@
       "visits": 2,
       "users": 2,
       "start_view": 2,
+      "cta_clicks": 0,
+      "tg_clicks": 0
+    },
+    {
+      "path": "/stati/",
+      "visits": 2,
+      "users": 2,
+      "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
     },
@@ -1687,14 +1723,6 @@
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
-    },
-    {
-      "path": "/racion/b/?s=ig&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafqp6kAt4m1wbLSzJnG-wJWLP8tmpfjVsYgZ7XMxBaBGO0cY_PL1AzeG4_HRw_aem_b8-_DbrJp0PfxJcD8XYwoQ",
-      "visits": 1,
-      "users": 1,
-      "start_view": 0,
-      "cta_clicks": 0,
-      "tg_clicks": 0
     }
   ],
   "pages_all": [
@@ -1724,8 +1752,8 @@
     },
     {
       "path": "/stati/",
-      "visits": 7,
-      "users": 3,
+      "visits": 8,
+      "users": 4,
       "start_view": 0,
       "cta_clicks": 0,
       "tg_clicks": 0
@@ -2029,10 +2057,6 @@
     "excluded_pages": 0,
     "site_problems": {},
     "history": {
-      "2026-11-03": {
-        "shows": 0,
-        "clicks": 0
-      },
       "2026-11-04": {
         "shows": 0,
         "clicks": 0
@@ -2277,6 +2301,10 @@
         "clicks": 0
       },
       "2027-01-02": {
+        "shows": 0,
+        "clicks": 0
+      },
+      "2027-01-03": {
         "shows": 0,
         "clicks": 0
       }
