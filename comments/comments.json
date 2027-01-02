@@ -1,8 +1,8 @@
 {
  "schema": 3,
- "updated": "2027-01-02T03:23:02+00:00",
+ "updated": "2027-01-02T08:55:58+00:00",
  "username": "fitness_savtsov",
- "waiting": 467,
+ "waiting": 462,
  "empty_reels": 0,
  "seen": {
   "18085714175706744": 6,
@@ -118,7 +118,7 @@
   "17974254270208068": 1,
   "18225222520348565": 1,
   "18117017207229790": 7,
-  "17881415541635782": 123,
+  "17881415541635782": 131,
   "17911615008405984": 1,
   "17934919635424353": 8,
   "18399162115236382": 3,
@@ -133,12 +133,21 @@
    "username": "rogachev_aleksandr1",
    "text": "Классный и полезный Рилс.\nКрасавчик. Сразу видно парень в первую очередь тренер, а не качок который передает сугубо личный опыт. Уважуха коллега 🤝",
    "timestamp": "2027-01-01T19:44:41+0000",
-   "like_count": 0,
+   "like_count": 1,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17946596076407493",
-   "last_from": "rogachev_aleksandr1",
+   "replies": [
+    {
+     "id": "17983125143932879",
+     "username": "fitness_savtsov",
+     "text": "@rogachev_aleksandr1 🤝благодарю",
+     "timestamp": "2027-01-02T05:24:29+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "17983125143932879",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -241,12 +250,21 @@
    "username": "alextrenersemenov",
    "text": "🔥",
    "timestamp": "2027-01-01T10:15:20+0000",
-   "like_count": 0,
+   "like_count": 1,
    "hidden": false,
-   "replies": [],
+   "replies": [
+    {
+     "id": "17953064751381763",
+     "username": "fitness_savtsov",
+     "text": "@alextrenersemenov 🤝",
+     "timestamp": "2027-01-02T05:23:32+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
    "need_reply": false,
-   "last_id": "18045881249687012",
-   "last_from": "alextrenersemenov",
+   "last_id": "17953064751381763",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -1224,12 +1242,21 @@
    "username": "valeryzhumadilov",
    "text": "Молодец! Толково растолковал))",
    "timestamp": "2026-12-25T10:28:22+0000",
-   "like_count": 3,
+   "like_count": 4,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18127828823061503",
-   "last_from": "valeryzhumadilov",
+   "replies": [
+    {
+     "id": "18450043519176296",
+     "username": "fitness_savtsov",
+     "text": "@valeryzhumadilov благодарю 🤝",
+     "timestamp": "2027-01-02T05:25:53+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18450043519176296",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -1332,12 +1359,21 @@
    "username": "2002katycweta1970",
    "text": "Статодинамика 🔥для подростков и пожилых людей!",
    "timestamp": "2026-12-24T23:24:34+0000",
-   "like_count": 0,
+   "like_count": 1,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "17917256949605184",
-   "last_from": "2002katycweta1970",
+   "replies": [
+    {
+     "id": "18111432815002928",
+     "username": "fitness_savtsov",
+     "text": "@2002katycweta1970 👍",
+     "timestamp": "2027-01-02T05:25:28+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18111432815002928",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -1933,11 +1969,19 @@
      "timestamp": "2026-12-29T14:56:48+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18132852659514600",
+     "username": "oldrunner95",
+     "text": "@fitness_savtsov а разве статодинамику применяют для гипертрофии? Я думал её используют для развития силы и выносливости без объёмов в циклических видах спорта",
+     "timestamp": "2027-01-02T04:03:22+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
    "need_reply": true,
-   "last_id": "18671643175026341",
-   "last_from": "aleksei67881",
+   "last_id": "18132852659514600",
+   "last_from": "oldrunner95",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -2003,12 +2047,21 @@
    "username": "coach_gadzhiev",
    "text": "Селуянов легенда просто 🔥 многим ума просто не хватило понять его . Хотя он очень доступным языком объяснял сложные штуки",
    "timestamp": "2026-12-23T22:04:15+0000",
-   "like_count": 37,
+   "like_count": 38,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18154401049560812",
-   "last_from": "coach_gadzhiev",
+   "replies": [
+    {
+     "id": "18141226999673526",
+     "username": "fitness_savtsov",
+     "text": "@coach_gadzhiev 👍",
+     "timestamp": "2027-01-02T05:24:57+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18141226999673526",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -2144,7 +2197,7 @@
    "username": "igorhurinoff",
    "text": "Статодинамика оч хороша для физкультурников. Вероятность травматизации практически нулевая, экономия времени... получается, что так тренируюсь больше 10-ти лет, он ещё с нами был....",
    "timestamp": "2026-12-23T20:33:06+0000",
-   "like_count": 3,
+   "like_count": 4,
    "hidden": false,
    "replies": [
     {
@@ -2179,12 +2232,21 @@
    "username": "yuayu346",
    "text": "Статодинамика рулит 👍",
    "timestamp": "2026-12-23T20:15:24+0000",
-   "like_count": 1,
+   "like_count": 2,
    "hidden": false,
-   "replies": [],
-   "need_reply": true,
-   "last_id": "18217693222372918",
-   "last_from": "yuayu346",
+   "replies": [
+    {
+     "id": "18046920866888546",
+     "username": "fitness_savtsov",
+     "text": "@yuayu346 🔥",
+     "timestamp": "2027-01-02T05:24:37+0000",
+     "like_count": 0,
+     "mine": true
+    }
+   ],
+   "need_reply": false,
+   "last_id": "18046920866888546",
+   "last_from": "fitness_savtsov",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
@@ -2287,11 +2349,19 @@
      "timestamp": "2026-12-24T07:54:16+0000",
      "like_count": 0,
      "mine": false
+    },
+    {
+     "id": "18122450855031220",
+     "username": "oldrunner95",
+     "text": "@epeussonofpanopeus  понятно кому? Вам или всем?",
+     "timestamp": "2027-01-02T04:14:31+0000",
+     "like_count": 0,
+     "mine": false
     }
    ],
    "need_reply": true,
-   "last_id": "18405452146166649",
-   "last_from": "epeussonofpanopeus",
+   "last_id": "18122450855031220",
+   "last_from": "oldrunner95",
    "media_id": "17881415541635782",
    "permalink": "https://www.instagram.com/reel/DhRwbJqMzP-/",
    "caption": "Виктор Николаевич Селуянов (1946-2017) в 90-е и 2000-е перевёл разговор о тренировках в России с языка слухов из раздевалки на язык физиолог",
